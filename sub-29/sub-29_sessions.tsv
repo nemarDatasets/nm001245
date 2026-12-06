@@ -1,0 +1,4 @@
+session_id	drug_code	drug_condition	heart_rate_t0	systolic_bp_t0	diastolic_bp_t0	heart_rate_t1	systolic_bp_t1	diastolic_bp_t1	heart_rate_t2	systolic_bp_t2	diastolic_bp_t2	min_pupil_baseline	max_pupil_baseline	pupil_range_baseline
+ses-01	PLC	placebo	84	137	74	50	132	66	52	121	61	3207.59	6402.06	3194.47
+ses-02	DNP	donepezil_5mg	93	139	79	72	130	69	55	128	70	3094.79	6509.18	3414.39
+ses-03	ATX	atomoxetine_40mg	93	136	84	66	139	73	51	144	65	4330.13	7622.96	3292.83

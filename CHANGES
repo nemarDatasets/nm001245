@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG conversion (binary IEEE_FLOAT_32 BrainVision, 28 male participants x 3 pharmacological sessions x 3 tasks = 252 runs, 512 Hz BioSemi ActiveTwo EEG + EOG + ECG with behavioral events and session vitals) from UvA Figshare v1 (10.21942/uva.31297489.v1).

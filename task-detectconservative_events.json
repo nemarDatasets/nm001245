@@ -1,0 +1,76 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of continuous recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Stimulus condition documented in Main.py (doi:10.21942/uva.31305955.v1), or raw BioSemi Status code when not documented upstream",
+    "Levels": {
+      "S 1": "not documented upstream",
+      "S 2": "not documented upstream",
+      "S 3": "not documented upstream",
+      "stim_present_ccw": "Stimulus onset: counter-clockwise Gabor patch + dynamic visual noise (documented as 'stim/present/CCW': 8 in Main.py, doi:10.21942/uva.31305955.v1)",
+      "stim_present_cw": "Stimulus onset: clockwise Gabor patch + dynamic visual noise (documented as 'stim/present/CW': 9 in Main.py, doi:10.21942/uva.31305955.v1)",
+      "stim_absent": "Stimulus onset: dynamic visual noise only, target absent (documented as 'stim/absent': 10 in Main.py, doi:10.21942/uva.31305955.v1)",
+      "S 16": "not documented upstream",
+      "S 17": "not documented upstream",
+      "S 18": "not documented upstream",
+      "S 19": "not documented upstream",
+      "S 24": "not documented upstream",
+      "S 28": "not documented upstream",
+      "S 30": "not documented upstream",
+      "S 32": "not documented upstream",
+      "S 33": "not documented upstream",
+      "S 96": "not documented upstream",
+      "S 100": "not documented upstream",
+      "S 110": "not documented upstream",
+      "S 126": "not documented upstream",
+      "S 127": "not documented upstream",
+      "S 254": "not documented upstream",
+      "S 8192": "not documented upstream",
+      "S 12288": "not documented upstream",
+      "S 65536": "not documented upstream"
+    },
+    "LongName": "Event category"
+  },
+  "trigger_code": {
+    "Description": "Integer BioSemi Status trigger value"
+  },
+  "drug_code": {
+    "Description": "Active pharmacological condition in this session (PLC, DNP, ATX)"
+  },
+  "block": {
+    "Description": "Experimental block index (0-based)"
+  },
+  "miniblock": {
+    "Description": "Mini-block index within block (0-based)"
+  },
+  "trial_nr": {
+    "Description": "Trial index within session/task (0-based)"
+  },
+  "stimulus_present": {
+    "Description": "Target stimulus indicator from behavioral log"
+  },
+  "orientation": {
+    "Description": "Gabor orientation/tilt code from behavioral log"
+  },
+  "response": {
+    "Description": "Participant behavioral button response code (-1 indicates withheld/no response)"
+  },
+  "correct": {
+    "Description": "Trial behavioral accuracy indicator (1=correct, 0=error, -1=unanswered)"
+  },
+  "response_time": {
+    "Description": "Behavioral reaction time from stimulus onset",
+    "Units": "s"
+  },
+  "fix_lost": {
+    "Description": "Whether gaze fixation (>1.5 deg or blink) was lost on this trial (1=yes, 0=no)"
+  }
+}

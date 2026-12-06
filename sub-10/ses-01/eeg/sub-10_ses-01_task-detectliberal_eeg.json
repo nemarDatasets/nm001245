@@ -1,0 +1,27 @@
+{
+  "TaskName": "detectliberal",
+  "TaskDescription": "Visual yes/no Gabor-in-dynamic-noise detection task under liberal criterion manipulation (aversive sound punishment following miss trials; 510 trials across 2 blocks).",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "EEGReference": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 512.0,
+  "EEGChannelCount": 66,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 2,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "AntiAliasingFilter": {
+      "LowCutoffFrequencyHz": 0.0,
+      "HighCutoffFrequencyHz": 104.0,
+      "Description": "BioSemi ActiveTwo DC-coupled 5th-order sinc anti-aliasing filter (-3 dB at 1/5th of 512 Hz)"
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 746.0,
+  "InstitutionName": "University of Amsterdam"
+}

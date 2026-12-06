@@ -1,0 +1,1041 @@
+onset	duration	trial_type	trigger_code	drug_code	block	miniblock	trial_nr	stimulus_present	orientation	response	correct	response_time	fix_lost
+21.5742	0.0000	S 100	100	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+62.5234	0.0000	S 126	126	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+71.2832	0.0000	stim_absent	10	PLC	0	0	0	0	1	1	0	0.5455	0
+71.8164	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+71.8320	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+72.6543	0.0000	stim_present_ccw	8	PLC	0	0	1	1	0	0	0	0.6667	0
+73.3008	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+73.8223	0.0000	stim_absent	10	PLC	0	0	2	0	1	0	1	0.5668	0
+74.3711	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+74.8555	0.0000	stim_absent	10	PLC	0	0	3	0	1	1	0	0.5000	0
+75.3379	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+75.3535	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+76.1895	0.0000	stim_absent	10	PLC	0	0	4	0	1	0	1	0.5222	0
+76.6934	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+77.1875	0.0000	stim_absent	10	PLC	0	0	5	0	0	1	0	0.5503	0
+77.7207	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+77.7363	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+78.5742	0.0000	stim_present_ccw	8	PLC	0	0	6	1	0	1	1	0.9503	0
+79.5039	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+80.0039	0.0000	stim_present_cw	9	PLC	0	0	7	1	1	0	0	0.6669	0
+80.6543	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+81.1387	0.0000	stim_absent	10	PLC	0	0	8	0	1	0	1	0.6499	0
+81.7715	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+82.2539	0.0000	stim_present_cw	9	PLC	0	0	9	1	1	1	1	0.5332	0
+82.7715	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+83.2539	0.0000	stim_present_cw	9	PLC	0	0	10	1	1	0	0	0.6740	0
+83.9180	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+84.4160	0.0000	stim_absent	10	PLC	0	0	11	0	0	0	1	0.6334	0
+85.0332	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+85.4707	0.0000	stim_absent	10	PLC	0	0	12	0	0	1	0	0.5170	0
+85.9707	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+85.9863	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+86.8223	0.0000	stim_absent	10	PLC	0	0	13	0	1	0	1	0.6166	0
+87.4219	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+87.8887	0.0000	stim_present_cw	9	PLC	0	0	14	1	1	0	0	0.6336	0
+88.5059	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+89.0059	0.0000	stim_present_ccw	8	PLC	0	0	15	1	0	1	1	0.5834	0
+89.5703	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+90.0703	0.0000	stim_absent	10	PLC	0	0	16	0	0	0	1	0.6718	0
+90.7266	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+91.2207	0.0000	stim_absent	10	PLC	0	0	17	0	1	0	1	0.6171	0
+91.8203	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+92.2715	0.0000	stim_present_ccw	8	PLC	0	0	18	1	0	0	0	0.7004	0
+92.9551	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+93.4375	0.0000	stim_absent	10	PLC	0	0	19	0	1	0	1	0.6002	0
+94.0215	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+94.4551	0.0000	stim_present_ccw	8	PLC	0	0	20	1	0	1	1	0.5506	0
+94.9863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+95.4707	0.0000	stim_absent	10	PLC	0	0	21	0	1	1	0	0.5332	0
+95.9863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+96.0020	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+96.8379	0.0000	stim_present_ccw	8	PLC	0	0	22	1	0	1	1	0.5741	0
+97.3984	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+97.8320	0.0000	stim_absent	10	PLC	0	0	23	0	0	0	1	0.6835	0
+98.5000	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+98.9707	0.0000	stim_absent	10	PLC	0	0	24	0	0	0	1	0.7831	0
+99.7383	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+100.1543	0.0000	stim_absent	10	PLC	0	0	25	0	1	0	1	0.7837	0
+100.9219	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+101.3535	0.0000	stim_present_cw	9	PLC	0	0	26	1	1	1	1	0.5503	0
+101.8867	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+102.3535	0.0000	stim_present_cw	9	PLC	0	0	27	1	1	1	1	0.5001	0
+102.8359	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+103.2871	0.0000	stim_present_cw	9	PLC	0	0	28	1	1	1	1	0.6503	0
+103.9199	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+104.3359	0.0000	stim_present_cw	9	PLC	0	0	29	1	1	1	1	0.5408	0
+104.8652	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+105.3320	0.0000	stim_absent	10	PLC	0	0	30	0	1	0	1	0.6004	0
+105.9160	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+106.4375	0.0000	stim_present_ccw	8	PLC	0	0	31	1	0	0	0	0.7004	0
+107.1211	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+107.5547	0.0000	stim_present_ccw	8	PLC	0	0	32	1	0	1	1	0.4668	0
+108.0039	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+108.5215	0.0000	stim_present_ccw	8	PLC	0	0	33	1	0	1	1	0.5002	0
+109.0039	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+109.4375	0.0000	stim_present_ccw	8	PLC	0	0	34	1	0	1	1	0.5168	0
+109.9375	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+110.3867	0.0000	stim_present_cw	9	PLC	0	0	35	1	1	0	0	0.6003	0
+110.9707	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+111.4043	0.0000	stim_present_ccw	8	PLC	0	0	36	1	0	1	1	0.6502	0
+112.0371	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+112.5547	0.0000	stim_present_ccw	8	PLC	0	0	37	1	0	1	1	0.5669	0
+113.1035	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+113.5703	0.0000	stim_absent	10	PLC	0	0	38	0	0	1	0	0.6219	0
+114.1738	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+114.1914	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+115.0215	0.0000	stim_present_ccw	8	PLC	0	0	39	1	0	1	1	0.6571	0
+115.6660	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+116.1152	0.0000	stim_absent	10	PLC	0	0	40	0	0	0	1	0.7170	0
+116.8164	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+117.2871	0.0000	stim_absent	10	PLC	0	0	41	0	0	1	0	0.6001	0
+117.8691	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+117.8828	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+118.7227	0.0000	stim_present_ccw	8	PLC	0	0	42	1	0	1	1	0.5334	0
+119.2363	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+119.7383	0.0000	stim_absent	10	PLC	0	0	43	0	0	1	0	0.5666	0
+120.2852	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+120.3008	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+121.1387	0.0000	stim_present_ccw	8	PLC	0	0	44	1	0	1	1	1.2069	0
+122.3320	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+122.8652	0.0000	stim_present_cw	9	PLC	0	0	45	1	1	1	1	0.6376	0
+123.4863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+123.9355	0.0000	stim_present_cw	9	PLC	0	0	46	1	1	1	1	0.5671	0
+124.4863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+125.0039	0.0000	stim_present_cw	9	PLC	0	0	47	1	1	1	1	0.5501	0
+125.5352	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+125.9688	0.0000	stim_absent	10	PLC	0	0	48	0	0	1	0	0.5814	0
+126.5352	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+126.5508	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+127.3691	0.0000	stim_present_cw	9	PLC	0	0	49	1	1	0	0	0.6904	0
+128.0488	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+128.5645	0.0000	stim_absent	10	PLC	0	0	50	0	0	0	1	0.6001	0
+129.1484	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+129.5859	0.0000	stim_absent	10	PLC	0	0	51	0	1	1	0	0.7505	0
+130.3184	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+130.3340	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+131.1699	0.0000	stim_absent	10	PLC	0	0	52	0	1	0	1	0.6834	0
+131.8359	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+132.3184	0.0000	stim_present_cw	9	PLC	0	0	53	1	1	0	0	0.8667	0
+133.1699	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+133.6543	0.0000	stim_present_ccw	8	PLC	0	0	54	1	0	1	1	0.7337	0
+134.3691	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+134.8184	0.0000	stim_absent	10	PLC	0	0	55	0	1	0	1	0.7003	0
+135.5020	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+135.9199	0.0000	stim_present_ccw	8	PLC	0	0	56	1	0	1	1	0.5955	0
+136.4980	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+136.9980	0.0000	stim_present_cw	9	PLC	0	0	57	1	1	1	1	0.5500	0
+137.5312	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+137.9648	0.0000	stim_absent	10	PLC	0	0	58	0	0	0	1	0.6544	0
+138.6016	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+139.0352	0.0000	stim_absent	10	PLC	0	0	59	0	0	0	1	0.6506	0
+139.6680	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+140.1523	0.0000	stim_present_ccw	8	PLC	0	0	60	1	0	0	0	0.7336	0
+140.8691	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+141.2871	0.0000	stim_present_ccw	8	PLC	0	0	61	1	0	1	1	0.6002	0
+141.8691	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+142.3184	0.0000	stim_absent	10	PLC	0	0	62	0	1	0	1	0.5332	0
+142.8359	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+143.2695	0.0000	stim_present_ccw	8	PLC	0	0	63	1	0	1	1	0.6668	0
+143.9180	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+144.4180	0.0000	stim_absent	10	PLC	0	0	64	0	1	0	1	0.5667	0
+144.9688	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+145.4336	0.0000	stim_absent	10	PLC	0	0	65	0	0	0	1	0.5737	0
+145.9980	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+146.4824	0.0000	stim_absent	10	PLC	0	0	66	0	1	0	1	0.7500	0
+147.2148	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+147.7168	0.0000	stim_present_cw	9	PLC	0	0	67	1	1	0	0	0.5508	0
+148.2520	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+148.7188	0.0000	stim_present_cw	9	PLC	0	0	68	1	1	1	1	0.6500	0
+149.3516	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+149.8359	0.0000	stim_present_ccw	8	PLC	0	0	69	1	0	1	1	0.5165	0
+150.3340	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+150.8516	0.0000	stim_absent	10	PLC	0	0	70	0	0	0	1	0.5502	0
+151.3848	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+151.8867	0.0000	stim_present_ccw	8	PLC	0	0	71	1	0	1	1	0.5168	0
+152.3848	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+152.8184	0.0000	stim_present_cw	9	PLC	0	0	72	1	1	1	1	0.4836	0
+153.2852	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+153.7832	0.0000	stim_present_cw	9	PLC	0	0	73	1	1	1	1	0.4908	0
+154.2637	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+154.7637	0.0000	stim_absent	10	PLC	0	0	74	0	0	0	1	0.6169	0
+155.3633	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+155.8184	0.0000	stim_present_cw	9	PLC	0	0	75	1	1	1	1	0.5495	0
+156.3496	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+156.8672	0.0000	stim_absent	10	PLC	0	0	76	0	1	0	1	0.6001	0
+157.4512	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+157.9336	0.0000	stim_absent	10	PLC	0	0	77	0	1	0	1	0.6165	0
+158.5352	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+159.0176	0.0000	stim_absent	10	PLC	0	0	78	0	1	0	1	0.6003	0
+159.6016	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+160.1172	0.0000	stim_present_cw	9	PLC	0	0	79	1	1	1	1	0.6335	0
+160.7344	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+165.7617	0.0000	stim_present_cw	9	PLC	0	1	80	1	1	1	1	0.5454	0
+166.2949	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+166.7461	0.0000	stim_absent	10	PLC	0	1	81	0	1	0	1	0.6666	0
+167.3965	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+167.9180	0.0000	stim_absent	10	PLC	0	1	82	0	0	1	0	0.5003	0
+168.4004	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+168.4141	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+169.2520	0.0000	stim_absent	10	PLC	0	1	83	0	0	0	1	0.5004	0
+169.7344	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+170.2344	0.0000	stim_absent	10	PLC	0	1	84	0	0	0	1	0.4498	0
+170.6660	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+171.1172	0.0000	stim_absent	10	PLC	0	1	85	0	0	0	1	0.6833	0
+171.7832	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+172.2168	0.0000	stim_absent	10	PLC	0	1	86	0	1	0	1	0.5502	0
+172.7500	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+173.2148	0.0000	stim_present_cw	9	PLC	0	1	87	1	1	1	1	0.5410	0
+173.7461	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+174.2480	0.0000	stim_present_ccw	8	PLC	0	1	88	1	0	1	1	0.5335	0
+174.7617	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+175.2461	0.0000	stim_present_cw	9	PLC	0	1	89	1	1	1	1	0.5880	0
+175.8164	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+176.2852	0.0000	stim_present_ccw	8	PLC	0	1	90	1	0	1	1	0.5172	0
+176.7832	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+177.2520	0.0000	stim_present_ccw	8	PLC	0	1	91	1	0	1	1	0.6170	0
+177.8496	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+178.3164	0.0000	stim_absent	10	PLC	0	1	92	0	0	0	1	0.5999	0
+178.9004	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+179.3672	0.0000	stim_present_ccw	8	PLC	0	1	93	1	0	1	1	0.5001	0
+179.8496	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+180.3008	0.0000	stim_present_ccw	8	PLC	0	1	94	1	0	1	1	0.6502	0
+180.9336	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+181.4492	0.0000	stim_present_cw	9	PLC	0	1	95	1	1	1	1	0.4338	0
+181.8672	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+182.3340	0.0000	stim_present_cw	9	PLC	0	1	96	1	1	0	0	0.6335	0
+182.9512	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+183.3652	0.0000	stim_absent	10	PLC	0	1	97	0	1	0	1	0.8239	0
+184.1797	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+184.6797	0.0000	stim_present_cw	9	PLC	0	1	98	1	1	1	1	0.5169	0
+185.1777	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+185.6680	0.0000	stim_present_ccw	8	PLC	0	1	99	1	0	1	1	0.5167	0
+186.1660	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+186.6836	0.0000	stim_absent	10	PLC	0	1	100	0	1	0	1	0.5502	0
+187.2168	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+187.6680	0.0000	stim_present_ccw	8	PLC	0	1	101	1	0	1	1	0.6004	0
+188.2500	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+188.6836	0.0000	stim_absent	10	PLC	0	1	102	0	1	0	1	0.6002	0
+189.2656	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+189.7500	0.0000	stim_absent	10	PLC	0	1	103	0	0	1	0	0.4000	0
+190.1328	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+190.1465	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+190.9824	0.0000	stim_present_cw	9	PLC	0	1	104	1	1	1	1	0.5408	0
+191.5117	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+191.9609	0.0000	stim_absent	10	PLC	0	1	105	0	0	0	1	0.6334	0
+192.5781	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+193.0820	0.0000	stim_absent	10	PLC	0	1	106	0	1	1	0	1.0594	0
+193.5977	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+193.6133	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+194.4492	0.0000	stim_absent	10	PLC	0	1	107	0	0	0	1	0.5334	0
+194.9668	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+195.4648	0.0000	stim_absent	10	PLC	0	1	108	0	1	0	1	0.5501	0
+196.0000	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+196.4160	0.0000	stim_absent	10	PLC	0	1	109	0	1	0	1	0.5501	0
+196.9492	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+197.3984	0.0000	stim_present_cw	9	PLC	0	1	110	1	1	1	1	0.5165	0
+197.8984	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+198.4004	0.0000	stim_present_ccw	8	PLC	0	1	111	1	0	1	1	0.4905	0
+198.8770	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+199.3770	0.0000	stim_absent	10	PLC	0	1	112	0	0	0	1	0.6000	0
+199.9609	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+200.4648	0.0000	stim_absent	10	PLC	0	1	113	0	1	1	0	0.5667	0
+201.0156	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+201.0293	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+201.8672	0.0000	stim_present_ccw	8	PLC	0	1	114	1	0	1	1	0.4333	0
+202.2812	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+202.8008	0.0000	stim_present_ccw	8	PLC	0	1	115	1	0	1	1	0.5329	0
+203.3145	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+203.7656	0.0000	stim_present_cw	9	PLC	0	1	116	1	1	1	1	0.4835	0
+204.2324	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+204.7480	0.0000	stim_absent	10	PLC	0	1	117	0	0	0	1	0.4666	0
+205.1992	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+205.6309	0.0000	stim_absent	10	PLC	0	1	118	0	0	1	0	0.4667	0
+206.0820	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+206.0957	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+206.9141	0.0000	stim_absent	10	PLC	0	1	119	0	0	0	1	0.5738	0
+207.4766	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+207.9785	0.0000	stim_present_ccw	8	PLC	0	1	120	1	0	1	1	0.6170	0
+208.5762	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+209.0820	0.0000	stim_absent	10	PLC	0	1	121	0	1	0	1	0.6171	0
+209.6816	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+210.1484	0.0000	stim_present_cw	9	PLC	0	1	122	1	1	1	1	0.5003	0
+210.6309	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+211.0820	0.0000	stim_absent	10	PLC	0	1	123	0	1	0	1	0.7001	0
+211.7656	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+212.2832	0.0000	stim_present_ccw	8	PLC	0	1	124	1	0	0	0	0.5500	0
+212.8145	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+213.2988	0.0000	stim_absent	10	PLC	0	1	125	0	0	1	0	0.5335	0
+213.8145	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+213.8301	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+214.6660	0.0000	stim_present_ccw	8	PLC	0	1	126	1	0	1	1	0.4572	0
+215.1094	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+215.5430	0.0000	stim_present_cw	9	PLC	0	1	127	1	1	1	1	0.5499	0
+216.0762	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+216.5938	0.0000	stim_absent	10	PLC	0	1	128	0	0	0	1	0.5210	0
+217.0977	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+217.5996	0.0000	stim_present_ccw	8	PLC	0	1	129	1	0	1	1	0.4667	0
+218.0469	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+218.5469	0.0000	stim_present_cw	9	PLC	0	1	130	1	1	1	1	0.5668	0
+219.0977	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+219.6152	0.0000	stim_present_ccw	8	PLC	0	1	131	1	0	1	1	0.5501	0
+220.1465	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+220.5977	0.0000	stim_absent	10	PLC	0	1	132	0	0	0	1	0.7335	0
+221.3145	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+221.7637	0.0000	stim_present_cw	9	PLC	0	1	133	1	1	1	1	0.6001	0
+222.3477	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+222.7812	0.0000	stim_present_ccw	8	PLC	0	1	134	1	0	0	0	0.7000	1
+223.4648	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+223.9473	0.0000	stim_present_cw	9	PLC	0	1	135	1	1	1	1	0.5551	0
+224.4863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+224.9609	0.0000	stim_present_ccw	8	PLC	0	1	136	1	0	1	1	0.5669	0
+225.5098	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+225.9590	0.0000	stim_absent	10	PLC	0	1	137	0	0	1	0	0.5335	0
+226.4766	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+226.4922	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+227.3145	0.0000	stim_present_cw	9	PLC	0	1	138	1	1	1	1	0.4836	0
+227.7793	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+228.2637	0.0000	stim_absent	10	PLC	0	1	139	0	1	1	0	0.5501	0
+228.7969	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+228.8125	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+229.6504	0.0000	stim_present_ccw	8	PLC	0	1	140	1	0	1	1	0.6786	0
+230.3086	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+230.7773	0.0000	stim_present_ccw	8	PLC	0	1	141	1	0	1	1	0.5669	0
+231.3262	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+231.7930	0.0000	stim_present_cw	9	PLC	0	1	142	1	1	1	1	0.5543	0
+232.3301	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+232.7988	0.0000	stim_present_ccw	8	PLC	0	1	143	1	0	1	1	0.5171	0
+233.2969	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+233.7461	0.0000	stim_present_cw	9	PLC	0	1	144	1	1	1	1	0.5000	0
+234.2305	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+234.7305	0.0000	stim_present_cw	9	PLC	0	1	145	1	1	1	1	0.5334	0
+235.2461	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+235.6797	0.0000	stim_absent	10	PLC	0	1	146	0	1	0	1	0.6258	0
+236.2891	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+236.6973	0.0000	stim_absent	10	PLC	0	1	147	0	0	0	1	0.6000	0
+237.2812	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+237.7148	0.0000	stim_present_ccw	8	PLC	0	1	148	1	0	1	1	0.6575	0
+238.3594	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+238.8418	0.0000	stim_absent	10	PLC	0	1	149	0	0	0	1	0.5833	0
+239.4102	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+239.8457	0.0000	stim_absent	10	PLC	0	1	150	0	0	1	0	0.5502	0
+240.3789	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+240.3945	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+241.2305	0.0000	stim_absent	10	PLC	0	1	151	0	1	1	0	0.2503	0
+241.4629	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+241.4785	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+242.3164	0.0000	stim_present_ccw	8	PLC	0	1	152	1	0	0	0	1.0003	0
+243.2969	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+243.7480	0.0000	stim_present_ccw	8	PLC	0	1	153	1	0	1	1	0.5338	0
+244.2637	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+244.7793	0.0000	stim_absent	10	PLC	0	1	154	0	0	0	1	0.6337	0
+245.3965	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+245.8457	0.0000	stim_present_cw	9	PLC	0	1	155	1	1	1	1	0.5334	0
+246.3633	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+246.8809	0.0000	stim_absent	10	PLC	0	1	156	0	1	0	1	0.5500	0
+247.4141	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+247.8965	0.0000	stim_present_cw	9	PLC	0	1	157	1	1	1	1	0.5074	0
+248.3906	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+248.8242	0.0000	stim_present_cw	9	PLC	0	1	158	1	1	1	1	0.6001	0
+249.4082	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+249.8965	0.0000	stim_present_cw	9	PLC	0	1	159	1	1	1	1	0.6002	0
+250.4785	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+258.3066	0.0000	stim_absent	10	PLC	0	2	160	0	0	0	1	0.5450	0
+258.8418	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+259.3574	0.0000	stim_present_cw	9	PLC	0	2	161	1	1	1	1	0.4670	0
+259.8086	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+260.3242	0.0000	stim_absent	10	PLC	0	2	162	0	0	1	0	0.6044	0
+260.9121	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+260.9258	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+261.7637	0.0000	stim_absent	10	PLC	0	2	163	0	0	0	1	0.4667	0
+262.2129	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+262.6973	0.0000	stim_present_ccw	8	PLC	0	2	164	1	0	1	1	0.6006	0
+263.2793	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+263.7285	0.0000	stim_absent	10	PLC	0	2	165	0	0	0	1	0.6002	0
+264.3125	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+264.7949	0.0000	stim_absent	10	PLC	0	2	166	0	0	0	1	0.6568	0
+265.4414	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+265.9590	0.0000	stim_present_ccw	8	PLC	0	2	167	1	0	1	1	0.4668	0
+266.4062	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+266.8457	0.0000	stim_present_cw	9	PLC	0	2	168	1	1	1	1	0.6504	0
+267.4785	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+267.9629	0.0000	stim_present_cw	9	PLC	0	2	169	1	1	1	1	0.4838	0
+268.4277	0.0000	S 18	18	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+268.9121	0.0000	stim_absent	10	PLC	0	2	170	0	0	1	0	0.4668	0
+269.3613	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+269.3770	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+270.2129	0.0000	stim_present_cw	9	PLC	0	2	171	1	1	1	1	0.5167	0
+270.7109	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+271.1621	0.0000	stim_absent	10	PLC	0	2	172	0	0	0	1	0.6251	0
+271.7695	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+272.2441	0.0000	stim_present_cw	9	PLC	0	2	173	1	1	1	1	0.4667	0
+272.6953	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+273.1797	0.0000	stim_present_ccw	8	PLC	0	2	174	1	0	1	1	0.5237	0
+273.6895	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+274.2070	0.0000	stim_absent	10	PLC	0	2	175	0	0	1	0	0.6170	0
+274.8066	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+274.8223	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+275.6445	0.0000	stim_present_cw	9	PLC	0	2	176	1	1	1	1	0.6173	0
+276.2441	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+276.7129	0.0000	stim_present_ccw	8	PLC	0	2	177	1	0	1	1	0.5666	0
+277.2617	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+277.7285	0.0000	stim_absent	10	PLC	0	2	178	0	1	0	1	0.4500	0
+278.1621	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+278.6777	0.0000	stim_absent	10	PLC	0	2	179	0	1	0	1	0.6171	0
+279.2793	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+279.7109	0.0000	stim_absent	10	PLC	0	2	180	0	0	0	1	0.4667	0
+280.1621	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+280.6621	0.0000	stim_absent	10	PLC	0	2	181	0	0	1	0	0.4499	0
+281.0938	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+281.1094	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+281.9434	0.0000	stim_absent	10	PLC	0	2	182	0	1	0	1	0.4781	0
+282.4121	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+282.8613	0.0000	stim_present_cw	9	PLC	0	2	183	1	1	1	1	0.5338	0
+283.3770	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+283.8438	0.0000	stim_absent	10	PLC	0	2	184	0	1	0	1	0.6499	0
+284.4785	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+284.9277	0.0000	stim_present_cw	9	PLC	0	2	185	1	1	1	1	0.6001	0
+285.5098	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+286.0254	0.0000	stim_absent	10	PLC	0	2	186	0	1	0	1	0.9115	0
+286.9277	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+287.4453	0.0000	stim_absent	10	PLC	0	2	187	0	0	0	1	0.6500	0
+288.0781	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+288.5117	0.0000	stim_absent	10	PLC	0	2	188	0	0	1	0	0.6670	0
+289.1602	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+289.1758	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+290.0098	0.0000	stim_absent	10	PLC	0	2	189	0	1	0	1	0.5279	0
+290.5273	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+291.0449	0.0000	stim_absent	10	PLC	0	2	190	0	0	1	0	0.4834	0
+291.5098	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+291.5254	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+292.3594	0.0000	stim_absent	10	PLC	0	2	191	0	0	-1	-1	n/a	0
+293.7734	0.0000	S 33	33	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+294.3945	0.0000	stim_absent	10	PLC	0	2	192	0	0	0	1	0.7671	1
+295.1445	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+295.6270	0.0000	stim_absent	10	PLC	0	2	193	0	0	1	0	0.7500	0
+296.3613	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+296.3750	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+297.2129	0.0000	stim_present_ccw	8	PLC	0	2	194	1	0	1	1	0.8000	0
+297.9941	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+298.4609	0.0000	stim_absent	10	PLC	0	2	195	0	1	0	1	0.5667	0
+299.0098	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+299.4434	0.0000	stim_present_cw	9	PLC	0	2	196	1	1	1	1	0.6667	0
+300.0938	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+300.5430	0.0000	stim_absent	10	PLC	0	2	197	0	0	0	1	0.5502	0
+301.0781	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+301.5762	0.0000	stim_absent	10	PLC	0	2	198	0	0	0	1	0.6000	0
+302.1602	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+302.6777	0.0000	stim_present_cw	9	PLC	0	2	199	1	1	1	1	0.6170	0
+303.2773	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+303.7793	0.0000	stim_present_ccw	8	PLC	0	2	200	1	0	1	1	0.6335	0
+304.3926	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+304.8262	0.0000	stim_absent	10	PLC	0	2	201	0	0	0	1	0.5000	0
+305.3105	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+305.7441	0.0000	stim_absent	10	PLC	0	2	202	0	0	0	1	0.6503	0
+306.3770	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+306.8945	0.0000	stim_present_ccw	8	PLC	0	2	203	1	0	1	1	0.5335	1
+307.4102	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+307.9277	0.0000	stim_absent	10	PLC	0	2	204	0	1	0	1	0.5834	0
+308.4941	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+308.9102	0.0000	stim_present_cw	9	PLC	0	2	205	1	1	1	1	0.5406	0
+309.4395	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+309.9395	0.0000	stim_absent	10	PLC	0	2	206	0	1	0	1	0.5172	0
+310.4395	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+310.8770	0.0000	stim_absent	10	PLC	0	2	207	0	0	0	1	0.5670	0
+311.4258	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+311.9434	0.0000	stim_absent	10	PLC	0	2	208	0	0	1	0	0.5834	0
+312.5098	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+312.5234	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+313.3457	0.0000	stim_present_ccw	8	PLC	0	2	209	1	0	1	1	0.6504	0
+313.9766	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+314.4941	0.0000	stim_absent	10	PLC	0	2	210	0	0	1	0	0.5502	0
+315.0254	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+315.0410	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+315.8770	0.0000	stim_present_cw	9	PLC	0	2	211	1	1	1	1	0.5575	0
+316.4219	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+316.8379	0.0000	stim_absent	10	PLC	0	2	212	0	0	0	1	0.5836	0
+317.4062	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+317.9102	0.0000	stim_present_ccw	8	PLC	0	2	213	1	0	1	1	0.6503	0
+318.5430	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+319.0273	0.0000	stim_present_ccw	8	PLC	0	2	214	1	0	1	1	0.6502	0
+319.6602	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+320.1777	0.0000	stim_present_ccw	8	PLC	0	2	215	1	0	0	0	0.4836	0
+320.6426	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+321.1426	0.0000	stim_present_cw	9	PLC	0	2	216	1	1	1	1	0.7170	0
+321.8418	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+322.2754	0.0000	stim_absent	10	PLC	0	2	217	0	0	0	1	0.5834	1
+322.8418	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+323.2910	0.0000	stim_absent	10	PLC	0	2	218	0	0	0	1	0.6283	0
+323.9102	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+324.3594	0.0000	stim_absent	10	PLC	0	2	219	0	0	0	1	0.5500	0
+324.8926	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+325.3750	0.0000	stim_present_cw	9	PLC	0	2	220	1	1	1	1	0.7336	0
+326.0918	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+326.5254	0.0000	stim_present_cw	9	PLC	0	2	221	1	1	0	0	0.7955	1
+327.3047	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+327.7383	0.0000	stim_present_ccw	8	PLC	0	2	222	1	0	1	1	0.5667	0
+328.2871	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+328.7559	0.0000	stim_present_ccw	8	PLC	0	2	223	1	0	1	1	0.5043	0
+329.2422	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+329.7090	0.0000	stim_absent	10	PLC	0	2	224	0	1	1	0	0.5001	0
+330.1914	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+330.2070	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+331.0430	0.0000	stim_absent	10	PLC	0	2	225	0	1	0	1	0.5833	0
+331.6094	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+332.1094	0.0000	stim_present_ccw	8	PLC	0	2	226	1	0	1	1	0.4837	0
+332.5762	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+332.9922	0.0000	stim_present_ccw	8	PLC	0	2	227	1	0	1	1	0.6407	0
+333.6211	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+334.1035	0.0000	stim_absent	10	PLC	0	2	228	0	0	0	1	0.5333	0
+334.6211	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+335.0586	0.0000	stim_absent	10	PLC	0	2	229	0	0	1	0	0.5839	0
+335.6250	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+335.6406	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+336.4766	0.0000	stim_absent	10	PLC	0	2	230	0	1	0	1	0.4001	0
+336.8594	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+337.3105	0.0000	stim_present_ccw	8	PLC	0	2	231	1	0	0	0	0.5168	0
+337.8086	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+338.3086	0.0000	stim_absent	10	PLC	0	2	232	0	0	0	1	0.4667	0
+338.7578	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+339.1914	0.0000	stim_absent	10	PLC	0	2	233	0	1	1	0	0.6169	0
+339.7910	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+339.8066	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+340.6406	0.0000	stim_absent	10	PLC	0	2	234	0	0	0	1	0.5074	0
+341.1367	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+341.6211	0.0000	stim_present_cw	9	PLC	0	2	235	1	1	0	0	0.4069	0
+342.0098	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+342.4707	0.0000	stim_absent	10	PLC	0	2	236	0	1	0	1	0.5714	0
+343.0254	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+343.4746	0.0000	stim_absent	10	PLC	0	2	237	0	0	1	0	0.7335	0
+344.1914	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+344.2070	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+345.0410	0.0000	stim_absent	10	PLC	0	2	238	0	0	0	1	0.9235	0
+345.9531	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+346.4199	0.0000	stim_absent	10	PLC	0	2	239	0	1	0	1	0.5502	0
+346.9531	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+354.3203	0.0000	stim_present_cw	9	PLC	0	3	240	1	1	1	1	0.6455	0
+354.9531	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+355.4531	0.0000	stim_absent	10	PLC	0	3	241	0	1	0	1	0.4667	0
+355.9023	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+356.3535	0.0000	stim_absent	10	PLC	0	3	242	0	1	0	1	0.5541	0
+356.8906	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+357.3242	0.0000	stim_absent	10	PLC	0	3	243	0	1	0	1	0.4500	0
+357.7578	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+358.1914	0.0000	stim_absent	10	PLC	0	3	244	0	0	0	1	0.5170	0
+358.6914	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+363.8379	0.0000	S 126	126	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+383.4668	0.0000	S 100	100	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+423.7559	0.0000	S 254	254	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+433.7852	0.0000	stim_present_ccw	8	PLC	1	4	245	1	0	1	1	0.5620	0
+434.3320	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+434.8340	0.0000	stim_present_ccw	8	PLC	1	4	246	1	0	1	1	0.5840	0
+435.4004	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+435.8691	0.0000	stim_present_cw	9	PLC	1	4	247	1	1	0	0	0.4502	0
+436.3027	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+436.7363	0.0000	stim_absent	10	PLC	1	4	248	0	0	1	0	0.4834	0
+437.2031	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+437.2188	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+438.0547	0.0000	stim_present_ccw	8	PLC	1	4	249	1	0	1	1	0.5458	0
+438.5820	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+439.0820	0.0000	stim_present_cw	9	PLC	1	4	250	1	1	1	1	0.6170	0
+439.6816	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+440.1328	0.0000	stim_present_cw	9	PLC	1	4	251	1	1	1	1	0.4209	0
+440.5352	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+441.0527	0.0000	stim_absent	10	PLC	1	4	252	0	1	0	1	0.7502	0
+441.7871	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+442.2539	0.0000	stim_absent	10	PLC	1	4	253	0	1	1	0	0.5001	0
+442.7363	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+442.7500	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+443.5859	0.0000	stim_absent	10	PLC	1	4	254	0	1	0	1	0.5957	0
+444.1660	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+444.5977	0.0000	stim_present_cw	9	PLC	1	4	255	1	1	1	1	0.5335	0
+445.1152	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+445.6328	0.0000	stim_present_ccw	8	PLC	1	4	256	1	0	1	1	0.6209	0
+446.2363	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+446.7031	0.0000	stim_present_cw	9	PLC	1	4	257	1	1	0	0	0.6670	0
+447.3535	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+447.8203	0.0000	stim_present_cw	9	PLC	1	4	258	1	1	1	1	0.6001	0
+448.4023	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+448.8711	0.0000	stim_present_ccw	8	PLC	1	4	259	1	0	0	0	0.6171	0
+449.4707	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+449.9863	0.0000	stim_absent	10	PLC	1	4	260	0	0	0	1	0.4832	0
+450.4531	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+450.9023	0.0000	stim_absent	10	PLC	1	4	261	0	0	0	1	0.5499	0
+451.4355	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+451.9531	0.0000	stim_present_cw	9	PLC	1	4	262	1	1	0	0	0.6670	0
+452.6035	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+453.1016	0.0000	stim_absent	10	PLC	1	4	263	0	1	1	0	0.5668	0
+453.6523	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+453.6719	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+454.4844	0.0000	stim_absent	10	PLC	1	4	264	0	0	0	1	0.7072	0
+455.1816	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+455.6836	0.0000	stim_present_ccw	8	PLC	1	4	265	1	0	1	1	0.6710	0
+456.3359	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+456.7852	0.0000	stim_present_cw	9	PLC	1	4	266	1	1	1	1	0.6666	0
+457.4355	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+457.9355	0.0000	stim_present_cw	9	PLC	1	4	267	1	1	1	1	0.5336	0
+458.4512	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+458.9531	0.0000	stim_absent	10	PLC	1	4	268	0	1	0	1	0.5337	0
+459.4688	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+459.9863	0.0000	stim_present_cw	9	PLC	1	4	269	1	1	1	1	0.5499	0
+460.5176	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+460.9844	0.0000	stim_absent	10	PLC	1	4	270	0	1	0	1	0.5668	0
+461.5352	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+462.0352	0.0000	stim_present_cw	9	PLC	1	4	271	1	1	0	0	0.6166	0
+462.6348	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+463.0703	0.0000	stim_present_ccw	8	PLC	1	4	272	1	0	1	1	0.5406	0
+463.5977	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+464.0645	0.0000	stim_present_cw	9	PLC	1	4	273	1	1	1	1	0.5001	0
+464.5469	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+464.9863	0.0000	stim_present_ccw	8	PLC	1	4	274	1	0	1	1	0.5217	0
+465.4863	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+465.9180	0.0000	stim_present_cw	9	PLC	1	4	275	1	1	0	0	0.4834	0
+466.3848	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+466.8848	0.0000	stim_present_cw	9	PLC	1	4	276	1	1	1	1	0.6169	0
+467.4844	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+467.9844	0.0000	stim_absent	10	PLC	1	4	277	0	1	1	0	0.5167	0
+468.4844	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+468.5000	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+469.3340	0.0000	stim_present_cw	9	PLC	1	4	278	1	1	1	1	0.6075	0
+469.9297	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+470.3984	0.0000	stim_present_ccw	8	PLC	1	4	279	1	0	1	1	0.6166	0
+470.9980	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+471.5020	0.0000	stim_present_cw	9	PLC	1	4	280	1	1	0	0	0.6004	0
+472.0859	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+472.5352	0.0000	stim_present_cw	9	PLC	1	4	281	1	1	1	1	0.5832	0
+473.1016	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+473.6348	0.0000	stim_present_cw	9	PLC	1	4	282	1	1	0	0	0.6502	0
+474.2695	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+474.7520	0.0000	stim_absent	10	PLC	1	4	283	0	1	0	1	0.6669	0
+475.4023	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+475.8848	0.0000	stim_present_cw	9	PLC	1	4	284	1	1	1	1	0.6006	0
+476.4688	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+476.8828	0.0000	stim_absent	10	PLC	1	4	285	0	1	1	0	0.5745	0
+477.4473	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+477.4629	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+478.2812	0.0000	stim_absent	10	PLC	1	4	286	0	0	0	1	0.6879	0
+478.9512	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+479.4512	0.0000	stim_absent	10	PLC	1	4	287	0	1	0	1	0.7668	0
+480.2012	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+480.6367	0.0000	stim_present_ccw	8	PLC	1	4	288	1	0	0	0	0.4668	0
+481.0840	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+481.5840	0.0000	stim_absent	10	PLC	1	4	289	0	1	0	1	0.1328	0
+481.6992	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+482.1523	0.0000	stim_present_ccw	8	PLC	1	4	290	1	0	1	1	0.8774	0
+483.0117	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+483.4844	0.0000	stim_present_cw	9	PLC	1	4	291	1	1	1	1	0.5168	0
+483.9844	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+484.5020	0.0000	stim_absent	10	PLC	1	4	292	0	0	1	0	0.5666	0
+485.0508	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+485.0645	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+485.9062	0.0000	stim_absent	10	PLC	1	4	293	0	0	0	1	0.8988	0
+486.7812	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+487.2637	0.0000	stim_present_cw	9	PLC	1	4	294	1	1	1	1	0.5996	0
+487.8457	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+488.3027	0.0000	stim_present_ccw	8	PLC	1	4	295	1	0	1	1	0.5502	0
+488.8340	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+489.3184	0.0000	stim_present_cw	9	PLC	1	4	296	1	1	0	0	0.6503	0
+489.9512	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+490.4004	0.0000	stim_absent	10	PLC	1	4	297	0	1	0	1	0.5835	0
+490.9668	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+491.4688	0.0000	stim_present_cw	9	PLC	1	4	298	1	1	1	1	0.5002	0
+491.9492	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+492.4688	0.0000	stim_present_ccw	8	PLC	1	4	299	1	0	1	1	0.5002	0
+492.9492	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+493.4199	0.0000	stim_present_ccw	8	PLC	1	4	300	1	0	0	0	0.7168	0
+494.1172	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+494.5664	0.0000	stim_absent	10	PLC	1	4	301	0	0	1	0	0.6390	0
+495.1895	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+495.2051	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+496.0352	0.0000	stim_present_ccw	8	PLC	1	4	302	1	0	1	1	0.5284	0
+496.5508	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+497.0508	0.0000	stim_absent	10	PLC	1	4	303	0	1	0	1	0.5832	0
+497.6172	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+498.0332	0.0000	stim_absent	10	PLC	1	4	304	0	0	0	1	0.5835	0
+498.5996	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+499.0508	0.0000	stim_absent	10	PLC	1	4	305	0	1	1	0	0.5168	0
+499.5508	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+499.5645	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+500.4004	0.0000	stim_present_cw	9	PLC	1	4	306	1	1	1	1	0.5576	0
+500.9453	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+501.4297	0.0000	stim_absent	10	PLC	1	4	307	0	1	0	1	0.8502	0
+502.2637	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+502.7168	0.0000	stim_absent	10	PLC	1	4	308	0	1	0	1	0.6169	0
+503.3164	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+503.7832	0.0000	stim_absent	10	PLC	1	4	309	0	1	0	1	0.4337	0
+504.1992	0.0000	S 16	16	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+504.6328	0.0000	stim_present_cw	9	PLC	1	4	310	1	1	1	1	0.5835	0
+505.1992	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+505.6504	0.0000	stim_present_cw	9	PLC	1	4	311	1	1	1	1	0.5331	0
+506.1660	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+506.6191	0.0000	stim_present_ccw	8	PLC	1	4	312	1	0	1	1	0.4333	0
+507.0332	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+507.5176	0.0000	stim_absent	10	PLC	1	4	313	0	0	0	1	0.6671	0
+508.1680	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+508.6328	0.0000	stim_present_cw	9	PLC	1	4	314	1	1	1	1	0.6170	0
+509.2324	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+509.7031	0.0000	stim_absent	10	PLC	1	4	315	0	0	0	1	0.5169	0
+510.1992	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+510.6484	0.0000	stim_absent	10	PLC	1	4	316	0	0	0	1	0.5077	0
+511.1465	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+511.5781	0.0000	stim_present_cw	9	PLC	1	4	317	1	1	1	1	0.5667	0
+512.1289	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+512.6504	0.0000	stim_absent	10	PLC	1	4	318	0	0	0	1	0.4463	0
+513.0820	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+513.5156	0.0000	stim_absent	10	PLC	1	4	319	0	1	0	1	0.4667	0
+513.9668	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+514.4492	0.0000	stim_absent	10	PLC	1	4	320	0	0	0	1	0.4668	0
+514.9004	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+515.3320	0.0000	stim_present_cw	9	PLC	1	4	321	1	1	0	0	0.5169	0
+515.8320	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+516.2676	0.0000	stim_present_ccw	8	PLC	1	4	322	1	0	1	1	0.5336	0
+516.7832	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+517.2500	0.0000	stim_absent	10	PLC	1	4	323	0	1	0	1	0.4668	0
+517.6992	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+518.1328	0.0000	stim_absent	10	PLC	1	4	324	0	1	1	0	0.5167	0
+518.6328	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+518.6465	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+528.0430	0.0000	stim_absent	10	PLC	1	5	325	0	0	0	1	0.4951	0
+528.5273	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+528.9785	0.0000	stim_present_ccw	8	PLC	1	5	326	1	0	0	0	0.4176	0
+529.3789	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+529.8438	0.0000	stim_absent	10	PLC	1	5	327	0	0	0	1	0.5210	0
+530.3496	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+530.8145	0.0000	stim_present_cw	9	PLC	1	5	328	1	1	0	0	0.4837	0
+531.2812	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+531.7148	0.0000	stim_absent	10	PLC	1	5	329	0	0	0	1	0.5832	0
+532.2812	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+532.7832	0.0000	stim_absent	10	PLC	1	5	330	0	0	1	0	0.5335	0
+533.2988	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+533.3125	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+534.1543	0.0000	stim_present_cw	9	PLC	1	5	331	1	1	0	0	0.4289	0
+534.5605	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+535.0293	0.0000	stim_present_ccw	8	PLC	1	5	332	1	0	0	0	0.6667	0
+535.6777	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+536.1445	0.0000	stim_absent	10	PLC	1	5	333	0	0	0	1	0.6043	0
+536.7324	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+537.1816	0.0000	stim_present_cw	9	PLC	1	5	334	1	1	0	0	0.6165	0
+537.7812	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+538.2812	0.0000	stim_present_cw	9	PLC	1	5	335	1	1	1	1	0.6501	0
+538.9141	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+539.3320	0.0000	stim_present_cw	9	PLC	1	5	336	1	1	1	1	0.6668	0
+539.9805	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+540.4141	0.0000	stim_absent	10	PLC	1	5	337	0	0	0	1	0.5500	0
+540.9492	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+541.4141	0.0000	stim_present_cw	9	PLC	1	5	338	1	1	0	0	0.5502	0
+541.9492	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+542.4648	0.0000	stim_absent	10	PLC	1	5	339	0	0	0	1	0.5834	0
+543.0312	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+543.4805	0.0000	stim_absent	10	PLC	1	5	340	0	0	0	1	0.5999	0
+544.0645	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+544.4824	0.0000	stim_present_ccw	8	PLC	1	5	341	1	0	1	1	0.5741	0
+545.0430	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+545.5273	0.0000	stim_absent	10	PLC	1	5	342	0	1	0	1	0.5502	0
+546.0605	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+546.5312	0.0000	stim_absent	10	PLC	1	5	343	0	1	0	1	0.6669	0
+547.1816	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+547.6816	0.0000	stim_absent	10	PLC	1	5	344	0	0	1	0	0.5008	0
+548.1641	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+548.1797	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+549.0156	0.0000	stim_absent	10	PLC	1	5	345	0	0	0	1	0.5291	0
+549.5273	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+549.9590	0.0000	stim_present_cw	9	PLC	1	5	346	1	1	1	1	0.5335	0
+550.4766	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+550.9434	0.0000	stim_present_ccw	8	PLC	1	5	347	1	0	1	1	0.5043	0
+551.4297	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+551.8809	0.0000	stim_present_cw	9	PLC	1	5	348	1	1	1	1	0.6005	0
+552.4648	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+552.9160	0.0000	stim_present_ccw	8	PLC	1	5	349	1	0	0	0	0.5333	0
+553.4316	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+553.9316	0.0000	stim_present_cw	9	PLC	1	5	350	1	1	0	0	0.6337	0
+554.5469	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+555.0469	0.0000	stim_present_cw	9	PLC	1	5	351	1	1	1	1	0.6170	0
+555.6465	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+556.0820	0.0000	stim_present_ccw	8	PLC	1	5	352	1	0	1	1	0.7001	0
+556.7637	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+557.1621	0.0000	stim_absent	10	PLC	1	5	353	0	0	0	1	0.5737	0
+557.7266	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+558.1777	0.0000	stim_present_ccw	8	PLC	1	5	354	1	0	1	1	0.5669	0
+558.7266	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+559.1973	0.0000	stim_present_cw	9	PLC	1	5	355	1	1	1	1	0.5168	0
+559.6973	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+560.2148	0.0000	stim_absent	10	PLC	1	5	356	0	1	0	1	0.5333	0
+560.7305	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+561.1973	0.0000	stim_absent	10	PLC	1	5	357	0	1	0	1	0.5837	0
+561.7637	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+562.1973	0.0000	stim_present_cw	9	PLC	1	5	358	1	1	1	1	0.5335	0
+562.7129	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+563.2305	0.0000	stim_absent	10	PLC	1	5	359	0	1	0	1	0.5334	0
+563.7480	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+564.2148	0.0000	stim_present_ccw	8	PLC	1	5	360	1	0	1	1	0.5503	0
+564.7461	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+565.2305	0.0000	stim_absent	10	PLC	1	5	361	0	0	1	0	0.5833	0
+565.7969	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+565.8125	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+566.6465	0.0000	stim_absent	10	PLC	1	5	362	0	1	0	1	0.5072	0
+567.1426	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+567.6426	0.0000	stim_absent	10	PLC	1	5	363	0	0	0	1	0.7505	0
+568.3770	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+568.8301	0.0000	stim_absent	10	PLC	1	5	364	0	0	1	0	0.6086	0
+569.4219	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+569.4355	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+570.2480	0.0000	stim_absent	10	PLC	1	5	365	0	1	0	1	0.7503	1
+570.9805	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+571.4473	0.0000	stim_present_ccw	8	PLC	1	5	366	1	0	1	1	0.5999	0
+572.0293	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+572.5156	0.0000	stim_present_ccw	8	PLC	1	5	367	1	0	1	1	0.5004	0
+572.9961	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+573.4453	0.0000	stim_absent	10	PLC	1	5	368	0	1	1	0	0.4735	0
+573.9082	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+573.9238	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+574.7422	0.0000	stim_present_cw	9	PLC	1	5	369	1	1	1	1	0.4833	0
+575.2090	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+575.6484	0.0000	stim_present_ccw	8	PLC	1	5	370	1	0	1	1	0.5003	0
+576.1289	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+576.5801	0.0000	stim_present_cw	9	PLC	1	5	371	1	1	1	1	0.4837	0
+577.0469	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+577.4785	0.0000	stim_present_cw	9	PLC	1	5	372	1	1	1	1	0.6002	0
+578.0625	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+578.5469	0.0000	stim_absent	10	PLC	1	5	373	0	1	0	1	0.5669	0
+579.0957	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+579.5625	0.0000	stim_present_cw	9	PLC	1	5	374	1	1	1	1	0.6334	0
+580.1797	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+580.6309	0.0000	stim_present_ccw	8	PLC	1	5	375	1	0	1	1	0.7332	0
+581.3457	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+581.8145	0.0000	stim_present_ccw	8	PLC	1	5	376	1	0	1	1	0.5665	0
+582.3633	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+582.7949	0.0000	stim_absent	10	PLC	1	5	377	0	1	0	1	0.5836	0
+583.3633	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+583.7949	0.0000	stim_absent	10	PLC	1	5	378	0	0	0	1	0.7571	0
+584.5430	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+584.9746	0.0000	stim_absent	10	PLC	1	5	379	0	1	0	1	0.5503	0
+585.5078	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+585.9473	0.0000	stim_present_cw	9	PLC	1	5	380	1	1	1	1	0.5500	0
+586.4785	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+586.9961	0.0000	stim_absent	10	PLC	1	5	381	0	0	0	1	0.9833	0
+587.9629	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+588.3965	0.0000	stim_absent	10	PLC	1	5	382	0	0	0	1	0.5836	0
+588.9629	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+589.4473	0.0000	stim_present_ccw	8	PLC	1	5	383	1	0	1	1	0.5834	0
+590.0117	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+590.4453	0.0000	stim_present_cw	9	PLC	1	5	384	1	1	1	1	0.5667	0
+590.9961	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+591.4297	0.0000	stim_absent	10	PLC	1	5	385	0	0	0	1	0.5291	0
+591.9414	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+592.4570	0.0000	stim_absent	10	PLC	1	5	386	0	0	1	0	1.2429	0
+593.1582	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+593.1719	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+593.9961	0.0000	stim_absent	10	PLC	1	5	387	0	0	0	1	0.4506	0
+594.4297	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+594.9297	0.0000	stim_absent	10	PLC	1	5	388	0	1	0	1	0.5169	0
+595.4297	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+595.8809	0.0000	stim_present_ccw	8	PLC	1	5	389	1	0	0	0	0.6332	0
+596.4961	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+596.9785	0.0000	stim_absent	10	PLC	1	5	390	0	0	1	0	0.8341	0
+597.7949	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+597.8105	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+598.6426	0.0000	stim_absent	10	PLC	1	5	391	0	0	0	1	0.5576	0
+599.1914	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+599.6582	0.0000	stim_present_ccw	8	PLC	1	5	392	1	0	0	0	0.8834	0
+600.5254	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+600.9785	0.0000	stim_present_ccw	8	PLC	1	5	393	1	0	1	1	0.6170	0
+601.5781	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+602.0293	0.0000	stim_present_cw	9	PLC	1	5	394	1	1	1	1	0.4836	0
+602.4941	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+602.9297	0.0000	stim_present_ccw	8	PLC	1	5	395	1	0	1	1	0.5169	0
+603.4277	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+603.8945	0.0000	stim_present_cw	9	PLC	1	5	396	1	1	1	1	0.4837	0
+604.3613	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+604.8457	0.0000	stim_absent	10	PLC	1	5	397	0	1	0	1	0.4669	0
+605.2949	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+605.7773	0.0000	stim_absent	10	PLC	1	5	398	0	0	0	1	0.5168	0
+606.2793	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+606.7012	0.0000	stim_absent	10	PLC	1	5	399	0	0	0	1	0.5403	0
+607.2246	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+607.6895	0.0000	stim_absent	10	PLC	1	5	400	0	1	0	1	0.6668	0
+608.3398	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+608.7773	0.0000	stim_absent	10	PLC	1	5	401	0	0	0	1	0.7671	0
+609.5293	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+610.0117	0.0000	stim_present_ccw	8	PLC	1	5	402	1	0	1	1	0.5835	0
+610.5781	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+611.0469	0.0000	stim_present_ccw	8	PLC	1	5	403	1	0	1	1	0.4334	0
+611.4609	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+611.9453	0.0000	stim_present_ccw	8	PLC	1	5	404	1	0	1	1	0.4833	0
+612.4102	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+622.4531	0.0000	stim_absent	10	PLC	1	6	405	0	0	0	1	0.5127	0
+622.9570	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+623.4570	0.0000	stim_absent	10	PLC	1	6	406	0	0	0	1	0.4002	0
+623.8398	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+624.2715	0.0000	stim_absent	10	PLC	1	6	407	0	1	0	1	0.5876	0
+624.8438	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+625.2930	0.0000	stim_absent	10	PLC	1	6	408	0	0	0	1	0.8673	0
+626.1445	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+626.6602	0.0000	stim_absent	10	PLC	1	6	409	0	1	0	1	0.6002	0
+627.2441	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+627.6777	0.0000	stim_absent	10	PLC	1	6	410	0	0	0	1	0.7002	0
+628.3613	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+628.8105	0.0000	stim_absent	10	PLC	1	6	411	0	0	1	0	0.5832	0
+629.3770	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+629.3906	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+630.2266	0.0000	stim_present_cw	9	PLC	1	6	412	1	1	0	0	0.4735	0
+630.6895	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+631.2070	0.0000	stim_absent	10	PLC	1	6	413	0	0	0	1	0.7336	0
+631.9238	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+632.4277	0.0000	stim_absent	10	PLC	1	6	414	0	0	0	1	0.7171	0
+633.1270	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+633.6270	0.0000	stim_present_cw	9	PLC	1	6	415	1	1	1	1	0.6169	0
+634.2266	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+634.6777	0.0000	stim_absent	10	PLC	1	6	416	0	1	1	0	0.5337	0
+635.1934	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+635.2070	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+636.0430	0.0000	stim_absent	10	PLC	1	6	417	0	0	0	1	0.4697	0
+636.4961	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+637.0117	0.0000	stim_present_ccw	8	PLC	1	6	418	1	0	0	0	0.7006	0
+637.6934	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+638.1602	0.0000	stim_present_cw	9	PLC	1	6	419	1	1	1	1	0.5001	0
+638.6426	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+639.1094	0.0000	stim_absent	10	PLC	1	6	420	0	0	0	1	0.7001	0
+639.7930	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+640.2754	0.0000	stim_absent	10	PLC	1	6	421	0	0	0	1	0.7003	0
+640.9609	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+641.4766	0.0000	stim_absent	10	PLC	1	6	422	0	1	1	0	0.6170	0
+642.0762	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+642.0918	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+642.9160	0.0000	stim_absent	10	PLC	1	6	423	0	0	0	1	0.4953	0
+643.3926	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+643.8086	0.0000	stim_absent	10	PLC	1	6	424	0	1	0	1	0.7168	0
+644.5098	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+645.0273	0.0000	stim_present_ccw	8	PLC	1	6	425	1	0	1	1	0.5501	0
+645.5586	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+646.0625	0.0000	stim_absent	10	PLC	1	6	426	0	0	1	0	0.5169	0
+646.5586	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+646.5742	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+647.3984	0.0000	stim_present_cw	9	PLC	1	6	427	1	1	1	1	0.5240	0
+647.9043	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+648.4062	0.0000	stim_present_ccw	8	PLC	1	6	428	1	0	1	1	0.5168	0
+648.9043	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+649.3555	0.0000	stim_present_ccw	8	PLC	1	6	429	1	0	1	1	0.5044	0
+649.8418	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+650.3418	0.0000	stim_present_cw	9	PLC	1	6	430	1	1	1	1	0.4338	0
+650.7598	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+651.2422	0.0000	stim_absent	10	PLC	1	6	431	0	1	0	1	0.6665	0
+651.8926	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+652.3438	0.0000	stim_present_ccw	8	PLC	1	6	432	1	0	1	1	0.4174	0
+652.7422	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+653.1934	0.0000	stim_absent	10	PLC	1	6	433	0	1	0	1	0.5502	0
+653.7266	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+654.1758	0.0000	stim_absent	10	PLC	1	6	434	0	0	1	0	0.4621	0
+654.6211	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+654.6367	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+655.4551	0.0000	stim_absent	10	PLC	1	6	435	0	1	1	0	0.5333	0
+655.9707	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+655.9863	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+656.7930	0.0000	stim_absent	10	PLC	1	6	436	0	0	0	1	0.6837	0
+657.4590	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+657.9414	0.0000	stim_absent	10	PLC	1	6	437	0	0	0	1	0.6999	0
+658.6250	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+659.1094	0.0000	stim_absent	10	PLC	1	6	438	0	1	0	1	0.6336	0
+659.7266	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+660.1758	0.0000	stim_absent	10	PLC	1	6	439	0	1	0	1	0.6502	0
+660.8086	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+661.2754	0.0000	stim_absent	10	PLC	1	6	440	0	0	0	1	0.6666	0
+661.9258	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+662.3926	0.0000	stim_absent	10	PLC	1	6	441	0	0	0	1	0.4669	0
+662.8418	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+663.3066	0.0000	stim_absent	10	PLC	1	6	442	0	1	0	1	0.7449	0
+664.0430	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+664.5254	0.0000	stim_absent	10	PLC	1	6	443	0	1	0	1	0.6999	0
+665.2090	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+665.6914	0.0000	stim_present_cw	9	PLC	1	6	444	1	1	1	1	0.7667	0
+666.4414	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+666.9082	0.0000	stim_absent	10	PLC	1	6	445	0	0	0	1	0.5334	0
+667.4258	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+667.8750	0.0000	stim_present_cw	9	PLC	1	6	446	1	1	0	0	0.5666	0
+668.4258	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+668.8730	0.0000	stim_absent	10	PLC	1	6	447	0	0	0	1	0.7077	0
+669.5723	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+670.0215	0.0000	stim_absent	10	PLC	1	6	448	0	1	0	1	0.8331	0
+670.8379	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+671.3086	0.0000	stim_present_cw	9	PLC	1	6	449	1	1	1	1	0.6506	0
+671.9414	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+672.3906	0.0000	stim_present_cw	9	PLC	1	6	450	1	1	1	1	0.5169	0
+672.8906	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+673.4102	0.0000	stim_present_ccw	8	PLC	1	6	451	1	0	0	0	0.5500	0
+673.9414	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+674.4414	0.0000	stim_absent	10	PLC	1	6	452	0	1	1	0	0.5667	0
+674.9902	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+675.0059	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+675.8438	0.0000	stim_present_ccw	8	PLC	1	6	453	1	0	0	0	0.4737	0
+676.3047	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+676.8027	0.0000	stim_absent	10	PLC	1	6	454	0	1	0	1	0.8501	0
+677.6367	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+678.1074	0.0000	stim_absent	10	PLC	1	6	455	0	1	0	1	0.6838	0
+678.7754	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+679.2578	0.0000	stim_present_cw	9	PLC	1	6	456	1	1	1	1	0.6501	0
+679.8906	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+680.3574	0.0000	stim_absent	10	PLC	1	6	457	0	1	0	1	0.6002	0
+680.9414	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+681.4590	0.0000	stim_present_cw	9	PLC	1	6	458	1	1	1	1	0.4836	0
+681.9238	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+682.4238	0.0000	stim_present_cw	9	PLC	1	6	459	1	1	1	1	0.5002	0
+682.9082	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+683.3418	0.0000	stim_present_ccw	8	PLC	1	6	460	1	0	0	0	0.5668	0
+683.8906	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+684.3750	0.0000	stim_present_ccw	8	PLC	1	6	461	1	0	1	1	0.4837	0
+684.8398	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+685.2734	0.0000	stim_absent	10	PLC	1	6	462	0	1	0	1	0.5333	0
+685.7910	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+686.2070	0.0000	stim_present_cw	9	PLC	1	6	463	1	1	1	1	0.4743	0
+686.6699	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+687.1191	0.0000	stim_absent	10	PLC	1	6	464	0	0	0	1	0.6168	0
+687.7207	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+688.1719	0.0000	stim_present_ccw	8	PLC	1	6	465	1	0	1	1	0.5374	0
+688.6895	0.0000	S 18	18	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+689.1406	0.0000	stim_absent	10	PLC	1	6	466	0	1	0	1	0.7168	0
+689.8418	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+690.3398	0.0000	stim_absent	10	PLC	1	6	467	0	0	0	1	0.7502	0
+691.0742	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+691.5566	0.0000	stim_absent	10	PLC	1	6	468	0	1	0	1	0.6167	0
+692.1582	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+692.6250	0.0000	stim_absent	10	PLC	1	6	469	0	0	1	0	0.6669	0
+693.2734	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+693.2891	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+694.1074	0.0000	stim_present_cw	9	PLC	1	6	470	1	1	1	1	0.5740	0
+694.6680	0.0000	S 18	18	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+695.1855	0.0000	stim_absent	10	PLC	1	6	471	0	0	0	1	0.5003	0
+695.6699	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+696.1699	0.0000	stim_present_ccw	8	PLC	1	6	472	1	0	1	1	0.5371	0
+696.6895	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+697.1895	0.0000	stim_absent	10	PLC	1	6	473	0	0	0	1	0.5170	0
+697.6895	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+698.1230	0.0000	stim_present_cw	9	PLC	1	6	474	1	1	0	0	0.6667	0
+698.7734	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+699.2578	0.0000	stim_absent	10	PLC	1	6	475	0	0	0	1	0.6836	0
+699.9238	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+700.4258	0.0000	stim_present_ccw	8	PLC	1	6	476	1	0	1	1	0.5838	1
+700.9902	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+701.4727	0.0000	stim_absent	10	PLC	1	6	477	0	1	1	0	0.6500	0
+702.1055	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+702.1211	0.0000	S 32	32	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+702.9570	0.0000	stim_present_ccw	8	PLC	1	6	478	1	0	1	1	0.4580	0
+703.4023	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+703.8359	0.0000	stim_present_cw	9	PLC	1	6	479	1	1	0	0	0.5667	0
+704.3848	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+704.8203	0.0000	stim_present_ccw	8	PLC	1	6	480	1	0	1	1	0.7042	0
+705.5059	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+705.9570	0.0000	stim_present_ccw	8	PLC	1	6	481	1	0	1	1	0.5669	0
+706.5059	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+706.9395	0.0000	stim_present_cw	9	PLC	1	6	482	1	1	1	1	0.5669	0
+707.4902	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+707.9414	0.0000	stim_present_ccw	8	PLC	1	6	483	1	0	1	1	0.6169	0
+708.5391	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+709.0391	0.0000	stim_absent	10	PLC	1	6	484	0	0	0	1	0.5333	0
+709.5566	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+713.4336	0.0000	stim_present_cw	9	PLC	1	7	485	1	1	1	1	0.5456	0
+713.9688	0.0000	S 19	19	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+714.4863	0.0000	stim_absent	10	PLC	1	7	486	0	0	0	1	0.5168	1
+714.9844	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+715.5020	0.0000	stim_absent	10	PLC	1	7	487	0	1	0	1	0.5708	0
+716.0566	0.0000	S 17	17	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+721.2852	0.0000	S 126	126	PLC	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

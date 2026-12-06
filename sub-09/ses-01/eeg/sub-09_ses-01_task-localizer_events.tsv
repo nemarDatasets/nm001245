@@ -1,0 +1,1468 @@
+onset	duration	trial_type	trigger_code	drug_code	block	miniblock	trial_nr	stimulus_present	orientation	response	correct	response_time	fix_lost
+43.3027	0.0000	S 127	127	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+78.2266	0.0000	stim_absent	12	ATX	0	0	0	1	2	-1	1	n/a	0
+80.2598	0.0000	stim_present_cw_ver	10	ATX	0	0	1	0	1	-1	-1	n/a	0
+82.2422	0.0000	stim_present_cw_ver	10	ATX	0	0	2	0	1	-1	-1	n/a	0
+84.2930	0.0000	stim_present_cw_hor	11	ATX	0	0	3	1	1	-1	-1	n/a	0
+86.3105	0.0000	stim_present_ccw_ver	8	ATX	0	0	4	1	0	1	1	1.0310	0
+87.3105	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+87.8848	0.0000	stim_absent	12	ATX	0	0	5	0	2	-1	1	n/a	0
+89.9102	0.0000	stim_present_ccw_hor	9	ATX	0	0	6	0	0	1	0	1.2310	0
+91.1113	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+91.7109	0.0000	stim_absent	12	ATX	0	0	7	0	2	-1	1	n/a	0
+93.7031	0.0000	stim_present_ccw_hor	9	ATX	0	0	8	0	0	0	1	0.9800	0
+94.6523	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+95.3027	0.0000	stim_present_cw_ver	10	ATX	0	0	9	0	1	0	0	0.7550	0
+96.0293	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+96.6113	0.0000	stim_present_ccw_hor	9	ATX	0	0	10	0	0	0	1	0.7300	0
+97.3125	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+97.9453	0.0000	stim_absent	12	ATX	0	0	11	0	2	-1	1	n/a	0
+99.9531	0.0000	stim_present_cw_ver	10	ATX	0	0	12	0	1	0	0	0.8800	0
+100.8047	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+101.3613	0.0000	stim_absent	12	ATX	0	0	13	1	2	-1	1	n/a	0
+103.3867	0.0000	stim_present_cw_hor	11	ATX	0	0	14	1	1	0	1	0.8140	0
+104.1719	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+104.7539	0.0000	stim_present_cw_hor	11	ATX	0	0	15	1	1	0	1	0.6800	0
+105.4043	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+106.0293	0.0000	stim_absent	12	ATX	0	0	16	1	2	-1	1	n/a	0
+108.0293	0.0000	stim_present_ccw_hor	9	ATX	0	0	17	0	0	1	0	0.6640	0
+108.6641	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+109.2461	0.0000	stim_present_ccw_hor	9	ATX	0	0	18	0	0	0	1	0.7880	0
+110.0059	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+110.5879	0.0000	stim_present_cw_ver	10	ATX	0	0	19	0	1	1	1	0.7550	0
+111.3145	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+111.9629	0.0000	stim_present_cw_ver	10	ATX	0	0	20	0	1	1	1	0.7570	0
+112.6895	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+113.3145	0.0000	stim_present_ccw_hor	9	ATX	0	0	21	0	0	0	1	0.6810	0
+113.9648	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+114.5723	0.0000	stim_present_cw_hor	11	ATX	0	0	22	1	1	1	0	0.7130	0
+115.2559	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+115.8555	0.0000	stim_present_cw_hor	11	ATX	0	0	23	1	1	1	0	0.7800	0
+116.6074	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+117.2051	0.0000	stim_present_cw_hor	11	ATX	0	0	24	1	1	0	1	0.8800	0
+118.0566	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+118.6641	0.0000	stim_absent	12	ATX	0	0	25	0	2	-1	1	n/a	0
+120.6484	0.0000	stim_present_ccw_ver	8	ATX	0	0	26	1	0	0	0	0.7550	0
+121.3730	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+121.9980	0.0000	stim_present_ccw_hor	9	ATX	0	0	27	0	0	1	0	0.6280	0
+122.5977	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+123.2578	0.0000	stim_absent	12	ATX	0	0	28	0	2	-1	1	n/a	0
+125.2734	0.0000	stim_present_cw_hor	11	ATX	0	0	29	1	1	0	1	1.0310	0
+126.2734	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+126.9238	0.0000	stim_present_ccw_hor	9	ATX	0	0	30	0	0	0	1	0.6550	0
+127.5488	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+128.1738	0.0000	stim_present_ccw_ver	8	ATX	0	0	31	1	0	1	1	0.6300	0
+128.7734	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+129.3750	0.0000	stim_absent	12	ATX	0	0	32	1	2	-1	1	n/a	0
+131.3984	0.0000	stim_present_ccw_hor	9	ATX	0	0	33	0	0	0	1	0.6560	0
+132.0254	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+132.5820	0.0000	stim_present_cw_ver	10	ATX	0	0	34	0	1	1	1	0.6300	0
+133.1836	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+133.7578	0.0000	stim_present_cw_ver	10	ATX	0	0	35	0	1	1	1	0.7050	0
+134.4336	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+135.0332	0.0000	stim_present_ccw_hor	9	ATX	0	0	36	0	0	0	1	0.5390	0
+135.5430	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+136.1172	0.0000	stim_present_cw_ver	10	ATX	0	0	37	0	1	1	1	0.5310	0
+136.6172	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+137.2168	0.0000	stim_absent	12	ATX	0	0	38	0	2	-1	1	n/a	0
+139.2676	0.0000	stim_present_cw_hor	11	ATX	0	0	39	1	1	0	1	0.9050	0
+140.1426	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+140.7930	0.0000	stim_absent	12	ATX	0	0	40	1	2	-1	1	n/a	0
+142.8418	0.0000	stim_absent	12	ATX	0	0	41	1	2	-1	1	n/a	0
+144.8184	0.0000	stim_present_cw_hor	11	ATX	0	0	42	1	1	0	1	0.7300	0
+145.5195	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+146.0918	0.0000	stim_present_cw_hor	11	ATX	0	0	43	1	1	0	1	0.6060	0
+146.6680	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+147.2676	0.0000	stim_present_ccw_hor	9	ATX	0	0	44	0	0	1	0	0.6560	0
+147.8945	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+148.5176	0.0000	stim_present_cw_hor	11	ATX	0	0	45	1	1	0	1	0.6300	0
+149.1191	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+149.6934	0.0000	stim_present_cw_ver	10	ATX	0	0	46	0	1	0	0	0.7300	0
+150.3945	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+150.9688	0.0000	stim_present_ccw_ver	8	ATX	0	0	47	1	0	1	1	0.5310	0
+151.4688	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+152.0430	0.0000	stim_present_cw_ver	10	ATX	0	0	48	0	1	1	1	0.6300	0
+152.6445	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+153.2441	0.0000	stim_present_cw_hor	11	ATX	0	0	49	1	1	1	0	0.6550	0
+153.8691	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+154.4941	0.0000	stim_present_cw_ver	10	ATX	0	0	50	0	1	0	0	0.5560	0
+155.0195	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+155.6699	0.0000	stim_present_cw_ver	10	ATX	0	0	51	0	1	0	0	0.5570	0
+156.1953	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+156.7949	0.0000	stim_absent	12	ATX	0	0	52	1	2	-1	1	n/a	0
+158.8438	0.0000	stim_absent	12	ATX	0	0	53	0	2	-1	1	n/a	0
+160.8945	0.0000	stim_present_cw_ver	10	ATX	0	0	54	0	1	0	0	0.6310	0
+161.4961	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+162.1445	0.0000	stim_present_ccw_hor	9	ATX	0	0	55	0	0	0	1	0.6550	0
+162.7715	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+163.4043	0.0000	stim_present_cw_hor	11	ATX	0	0	56	1	1	1	0	0.6550	0
+164.0293	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+164.6797	0.0000	stim_absent	12	ATX	0	0	57	1	2	-1	1	n/a	0
+166.6797	0.0000	stim_present_cw_hor	11	ATX	0	0	58	1	1	1	0	0.8890	0
+167.5371	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+168.1133	0.0000	stim_present_ccw_hor	9	ATX	0	0	59	0	0	1	0	0.8310	0
+168.9141	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+169.5215	0.0000	stim_present_cw_hor	11	ATX	0	0	60	1	1	0	1	0.6800	0
+170.1719	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+170.7539	0.0000	stim_present_cw_hor	11	ATX	0	0	61	1	1	0	1	0.8800	0
+171.6055	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+172.2637	0.0000	stim_absent	12	ATX	0	0	62	0	2	-1	1	n/a	0
+174.2383	0.0000	stim_present_ccw_hor	9	ATX	0	0	63	0	0	1	0	0.9550	0
+175.1641	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+175.8145	0.0000	stim_absent	12	ATX	0	0	64	1	2	-1	1	n/a	0
+177.8379	0.0000	stim_present_ccw_ver	8	ATX	0	0	65	1	0	1	1	0.7300	0
+178.5391	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+179.1133	0.0000	stim_present_cw_hor	11	ATX	0	0	66	1	1	1	0	0.8560	0
+179.9395	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+180.5391	0.0000	stim_present_cw_hor	11	ATX	0	0	67	1	1	0	1	0.5560	0
+181.0645	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+181.6387	0.0000	stim_absent	12	ATX	0	0	68	1	2	-1	1	n/a	0
+183.6152	0.0000	stim_present_ccw_ver	8	ATX	0	0	69	1	0	1	1	0.8300	0
+184.4160	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+185.0156	0.0000	stim_present_ccw_hor	9	ATX	0	0	70	0	0	1	0	0.6550	0
+185.6406	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+186.2148	0.0000	stim_present_cw_hor	11	ATX	0	0	71	1	1	0	1	0.5810	0
+186.7656	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+187.3652	0.0000	stim_present_cw_hor	11	ATX	0	0	72	1	1	1	0	0.7800	0
+188.1152	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+188.7148	0.0000	stim_present_cw_ver	10	ATX	0	0	73	0	1	0	0	0.6050	0
+189.2910	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+189.9238	0.0000	stim_present_cw_ver	10	ATX	0	0	74	0	1	0	0	0.7550	0
+190.6504	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+191.2246	0.0000	stim_present_ccw_hor	9	ATX	0	0	75	0	0	0	1	0.5300	0
+191.7246	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+192.2988	0.0000	stim_absent	12	ATX	0	0	76	1	2	-1	1	n/a	0
+194.3496	0.0000	stim_present_cw_hor	11	ATX	0	0	77	1	1	1	0	0.9550	0
+195.2754	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+195.8242	0.0000	stim_present_ccw_hor	9	ATX	0	0	78	0	0	0	1	0.7550	0
+196.5508	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+197.1504	0.0000	stim_absent	12	ATX	0	0	79	1	2	-1	1	n/a	0
+199.1250	0.0000	stim_absent	12	ATX	0	0	80	1	2	-1	1	n/a	0
+201.1250	0.0000	stim_absent	12	ATX	0	0	81	0	2	-1	1	n/a	0
+203.1016	0.0000	stim_absent	12	ATX	0	0	82	1	2	-1	1	n/a	0
+205.1250	0.0000	stim_absent	12	ATX	0	0	83	1	2	-1	1	n/a	0
+214.7031	0.0000	stim_present_cw_ver	10	ATX	0	1	84	0	1	1	1	0.9640	0
+215.6367	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+216.2363	0.0000	stim_present_cw_ver	10	ATX	0	1	85	0	1	1	1	0.8880	0
+217.0957	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+217.6699	0.0000	stim_present_cw_hor	11	ATX	0	1	86	1	1	0	1	0.9550	0
+218.5957	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+219.1699	0.0000	stim_present_ccw_ver	8	ATX	0	1	87	1	0	0	0	0.8560	0
+219.9961	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+220.6191	0.0000	stim_absent	12	ATX	0	1	88	0	2	-1	1	n/a	0
+222.5957	0.0000	stim_absent	12	ATX	0	1	89	1	2	-1	1	n/a	0
+224.5703	0.0000	stim_absent	12	ATX	0	1	90	1	2	-1	1	n/a	0
+226.6211	0.0000	stim_absent	12	ATX	0	1	91	1	2	-1	1	n/a	0
+228.6699	0.0000	stim_present_cw_ver	10	ATX	0	1	92	0	1	1	1	1.0300	0
+229.6719	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+230.2461	0.0000	stim_present_ccw_hor	9	ATX	0	1	93	0	0	0	1	0.8050	0
+231.0215	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+231.7207	0.0000	stim_present_ccw_hor	9	ATX	0	1	94	0	0	0	1	0.9310	0
+232.6211	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+233.1953	0.0000	stim_present_ccw_ver	8	ATX	0	1	95	1	0	0	0	0.7560	0
+233.9219	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+234.5469	0.0000	stim_present_ccw_hor	9	ATX	0	1	96	0	0	0	1	0.8550	0
+235.3730	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+235.9473	0.0000	stim_absent	12	ATX	0	1	97	0	2	-1	1	n/a	0
+237.9961	0.0000	stim_present_ccw_ver	8	ATX	0	1	98	1	0	1	1	0.7060	0
+238.6738	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+239.3223	0.0000	stim_absent	12	ATX	0	1	99	1	2	-1	1	n/a	0
+241.2969	0.0000	stim_present_cw_ver	10	ATX	0	1	100	0	1	1	1	0.8310	0
+242.0977	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+242.7480	0.0000	stim_absent	12	ATX	0	1	101	0	2	-1	1	n/a	0
+244.7734	0.0000	stim_absent	12	ATX	0	1	102	1	2	-1	1	n/a	0
+246.7988	0.0000	stim_absent	12	ATX	0	1	103	1	2	-1	1	n/a	0
+248.8477	0.0000	stim_absent	12	ATX	0	1	104	1	2	-1	1	n/a	0
+250.8730	0.0000	stim_present_cw_hor	11	ATX	0	1	105	1	1	1	0	0.9300	0
+251.7754	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+252.4238	0.0000	stim_present_ccw_ver	8	ATX	0	1	106	1	0	1	1	0.8550	0
+253.2500	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+253.8496	0.0000	stim_present_ccw_ver	8	ATX	0	1	107	1	0	1	1	0.8550	0
+254.6758	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+255.2500	0.0000	stim_absent	12	ATX	0	1	108	1	2	-1	1	n/a	0
+257.2754	0.0000	stim_present_ccw_ver	8	ATX	0	1	109	1	0	1	1	1.2050	0
+258.4512	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+259.0488	0.0000	stim_present_cw_hor	11	ATX	0	1	110	1	1	0	1	0.8040	0
+259.8262	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+260.4258	0.0000	stim_absent	12	ATX	0	1	111	1	2	-1	1	n/a	0
+262.4414	0.0000	stim_present_cw_ver	10	ATX	0	1	112	0	1	1	1	0.7300	0
+263.1426	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+263.7754	0.0000	stim_absent	12	ATX	0	1	113	1	2	-1	1	n/a	0
+265.8262	0.0000	stim_present_cw_ver	10	ATX	0	1	114	0	1	1	1	0.7550	0
+266.5508	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+267.1777	0.0000	stim_absent	12	ATX	0	1	115	0	2	-1	1	n/a	0
+269.2090	0.0000	stim_present_ccw_hor	9	ATX	0	1	116	0	0	0	1	0.9310	0
+270.1113	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+270.7344	0.0000	stim_present_cw_hor	11	ATX	0	1	117	1	1	0	1	0.9300	0
+271.6348	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+272.2598	0.0000	stim_present_ccw_hor	9	ATX	0	1	118	0	0	0	1	0.9050	0
+273.1348	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+273.7852	0.0000	stim_present_cw_hor	11	ATX	0	1	119	1	1	0	1	0.8050	0
+274.5605	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+275.1602	0.0000	stim_present_cw_hor	11	ATX	0	1	120	1	1	0	1	0.7300	0
+275.8613	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+276.5117	0.0000	stim_present_ccw_hor	9	ATX	0	1	121	0	0	0	1	0.7550	0
+277.2363	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+277.8359	0.0000	stim_absent	12	ATX	0	1	122	0	2	-1	1	n/a	0
+279.8359	0.0000	stim_present_cw_hor	11	ATX	0	1	123	1	1	1	0	0.6800	0
+280.4863	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+281.0703	0.0000	stim_present_cw_ver	10	ATX	0	1	124	0	1	0	0	0.6050	0
+281.6445	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+282.2441	0.0000	stim_present_ccw_hor	9	ATX	0	1	125	0	0	1	0	0.7800	0
+282.9961	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+283.5703	0.0000	stim_present_ccw_hor	9	ATX	0	1	126	0	0	0	1	0.5890	0
+284.1289	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+284.7031	0.0000	stim_present_ccw_ver	8	ATX	0	1	127	1	0	1	1	0.9050	0
+285.5801	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+286.2031	0.0000	stim_present_cw_hor	11	ATX	0	1	128	1	1	1	0	0.9050	0
+287.0801	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+287.7031	0.0000	stim_present_ccw_ver	8	ATX	0	1	129	1	0	0	0	0.9060	0
+288.5801	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+289.2285	0.0000	stim_absent	12	ATX	0	1	130	0	2	-1	1	n/a	0
+291.2285	0.0000	stim_present_ccw_ver	8	ATX	0	1	131	1	0	1	1	0.8810	0
+292.0801	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+292.6797	0.0000	stim_absent	12	ATX	0	1	132	0	2	-1	1	n/a	0
+294.6543	0.0000	stim_absent	12	ATX	0	1	133	1	2	-1	1	n/a	0
+296.6797	0.0000	stim_present_cw_ver	10	ATX	0	1	134	0	1	1	1	0.8310	0
+297.4805	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+298.0547	0.0000	stim_present_ccw_hor	9	ATX	0	1	135	0	0	0	1	0.8800	0
+298.9062	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+299.5059	0.0000	stim_absent	12	ATX	0	1	136	1	2	-1	1	n/a	0
+301.5312	0.0000	stim_absent	12	ATX	0	1	137	0	2	-1	1	n/a	0
+303.5566	0.0000	stim_present_ccw_hor	9	ATX	0	1	138	0	0	0	1	0.8800	0
+304.4062	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+305.0566	0.0000	stim_present_cw_hor	11	ATX	0	1	139	1	1	0	1	0.7050	0
+305.7324	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+306.3809	0.0000	stim_present_cw_hor	11	ATX	0	1	140	1	1	0	1	0.8050	0
+307.1562	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+307.7305	0.0000	stim_absent	12	ATX	0	1	141	0	2	-1	1	n/a	0
+309.7559	0.0000	stim_present_ccw_hor	9	ATX	0	1	142	0	0	1	0	0.7550	0
+310.4824	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+311.0820	0.0000	stim_present_cw_hor	11	ATX	0	1	143	1	1	0	1	0.8060	0
+311.8574	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+312.4316	0.0000	stim_present_ccw_hor	9	ATX	0	1	144	0	0	0	1	0.8810	0
+313.2832	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+313.9082	0.0000	stim_absent	12	ATX	0	1	145	0	2	-1	1	n/a	0
+315.9570	0.0000	stim_present_ccw_ver	8	ATX	0	1	146	1	0	1	1	0.7560	0
+316.6836	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+317.3320	0.0000	stim_absent	12	ATX	0	1	147	1	2	-1	1	n/a	0
+319.3828	0.0000	stim_absent	12	ATX	0	1	148	0	2	-1	1	n/a	1
+321.4082	0.0000	stim_present_ccw_ver	8	ATX	0	1	149	1	0	1	1	0.8300	0
+322.2090	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+322.8340	0.0000	stim_present_cw_ver	10	ATX	0	1	150	0	1	0	0	0.8550	0
+323.6602	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+324.3086	0.0000	stim_absent	12	ATX	0	1	151	0	2	-1	1	n/a	0
+326.3594	0.0000	stim_absent	12	ATX	0	1	152	1	2	-1	1	n/a	0
+328.3594	0.0000	stim_present_ccw_ver	8	ATX	0	1	153	1	0	0	0	0.8050	0
+329.1348	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+329.7090	0.0000	stim_present_ccw_ver	8	ATX	0	1	154	1	0	1	1	0.6290	0
+330.3105	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+330.9590	0.0000	stim_present_ccw_hor	9	ATX	0	1	155	0	0	1	0	0.6310	1
+331.5605	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+332.1602	0.0000	stim_absent	12	ATX	0	1	156	1	2	-1	1	n/a	0
+334.2109	0.0000	stim_absent	12	ATX	0	1	157	1	2	-1	1	n/a	0
+336.1855	0.0000	stim_absent	12	ATX	0	1	158	0	2	-1	1	n/a	0
+338.2363	0.0000	stim_absent	12	ATX	0	1	159	0	2	-1	1	n/a	0
+340.2363	0.0000	stim_present_cw_hor	11	ATX	0	1	160	1	1	0	1	0.8560	0
+341.0625	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+341.6367	0.0000	stim_present_cw_ver	10	ATX	0	1	161	0	1	0	0	0.6550	0
+342.2617	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+342.8438	0.0000	stim_present_cw_hor	11	ATX	0	1	162	1	1	1	0	0.6310	0
+343.4453	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+344.0117	0.0000	stim_present_ccw_ver	8	ATX	0	1	163	1	0	1	1	0.8560	0
+344.8379	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+345.4375	0.0000	stim_absent	12	ATX	0	1	164	0	2	-1	1	n/a	0
+347.4375	0.0000	stim_present_ccw_ver	8	ATX	0	1	165	1	0	1	1	0.7640	0
+348.1719	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+348.8203	0.0000	stim_present_cw_hor	11	ATX	0	1	166	1	1	0	1	0.8050	0
+349.5957	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+350.2207	0.0000	stim_present_cw_ver	10	ATX	0	1	167	0	1	0	0	0.5800	0
+350.7715	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+368.1738	0.0000	stim_absent	12	ATX	0	2	168	1	2	-1	1	n/a	0
+370.1309	0.0000	stim_present_ccw_hor	9	ATX	0	2	169	0	0	0	1	1.0050	0
+371.1074	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+371.6816	0.0000	stim_absent	12	ATX	0	2	170	1	2	-1	1	n/a	0
+373.6562	0.0000	stim_present_ccw_ver	8	ATX	0	2	171	1	0	1	1	0.8060	0
+374.4336	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+375.0820	0.0000	stim_present_cw_ver	10	ATX	0	2	172	0	1	1	1	0.7300	0
+375.7832	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+376.4316	0.0000	stim_present_ccw_hor	9	ATX	0	2	173	0	0	0	1	0.6050	0
+377.0078	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+377.6074	0.0000	stim_present_ccw_hor	9	ATX	0	2	174	0	0	0	1	0.6050	0
+378.1836	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+378.8086	0.0000	stim_present_ccw_ver	8	ATX	0	2	175	1	0	0	0	0.5560	0
+379.3340	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+379.9570	0.0000	stim_present_ccw_ver	8	ATX	0	2	176	1	0	0	0	0.6050	0
+380.5332	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+381.1172	0.0000	stim_present_cw_hor	11	ATX	0	2	177	1	1	1	0	1.0560	0
+382.1426	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+382.8164	0.0000	stim_present_ccw_hor	9	ATX	0	2	178	0	0	1	0	0.8300	0
+383.6172	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+384.2168	0.0000	stim_present_cw_hor	11	ATX	0	2	179	1	1	0	1	0.7550	0
+384.9434	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+385.5430	0.0000	stim_present_cw_hor	11	ATX	0	2	180	1	1	0	1	0.6550	0
+386.1680	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+386.7676	0.0000	stim_absent	12	ATX	0	2	181	0	2	-1	1	n/a	0
+388.7676	0.0000	stim_absent	12	ATX	0	2	182	1	2	-1	1	n/a	0
+390.8184	0.0000	stim_present_ccw_ver	8	ATX	0	2	183	1	0	1	1	0.7060	0
+391.4941	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+392.0684	0.0000	stim_present_cw_hor	11	ATX	0	2	184	1	1	1	0	1.0550	0
+393.0938	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+393.7188	0.0000	stim_absent	12	ATX	0	2	185	0	2	-1	1	n/a	0
+395.7441	0.0000	stim_present_cw_hor	11	ATX	0	2	186	1	1	0	1	1.0810	0
+396.7949	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+397.3926	0.0000	stim_present_ccw_hor	9	ATX	0	2	187	0	0	0	1	0.6800	0
+398.0449	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+398.6680	0.0000	stim_present_ccw_ver	8	ATX	0	2	188	1	0	1	1	0.7300	0
+399.3691	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+399.9688	0.0000	stim_absent	12	ATX	0	2	189	1	2	-1	1	n/a	0
+401.9688	0.0000	stim_absent	12	ATX	0	2	190	1	2	-1	1	n/a	0
+403.9941	0.0000	stim_present_ccw_ver	8	ATX	0	2	191	1	0	1	1	0.6800	0
+404.6445	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+405.2695	0.0000	stim_present_cw_ver	10	ATX	0	2	192	0	1	1	1	0.6560	0
+405.8965	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+406.5449	0.0000	stim_present_cw_hor	11	ATX	0	2	193	1	1	0	1	0.5800	0
+407.0957	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+407.6699	0.0000	stim_present_cw_ver	10	ATX	0	2	194	0	1	0	0	0.6550	0
+408.2969	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+408.9199	0.0000	stim_present_ccw_ver	8	ATX	0	2	195	1	0	1	1	0.6560	0
+409.5469	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+410.1953	0.0000	stim_absent	12	ATX	0	2	196	0	2	-1	1	n/a	0
+412.2207	0.0000	stim_absent	12	ATX	0	2	197	1	2	-1	1	n/a	0
+414.2461	0.0000	stim_present_ccw_hor	9	ATX	0	2	198	0	0	1	0	0.6560	0
+414.8711	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+415.4707	0.0000	stim_present_cw_hor	11	ATX	0	2	199	1	1	1	0	0.6300	0
+416.0723	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+416.7207	0.0000	stim_present_ccw_hor	9	ATX	0	2	200	0	0	0	1	0.5300	0
+417.2227	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+417.7969	0.0000	stim_absent	12	ATX	0	2	201	0	2	-1	1	n/a	0
+419.8457	0.0000	stim_present_cw_ver	10	ATX	0	2	202	0	1	1	1	0.6060	0
+420.4219	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+421.0723	0.0000	stim_present_ccw_ver	8	ATX	0	2	203	1	0	1	1	0.5550	0
+421.5977	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+422.2227	0.0000	stim_present_cw_ver	10	ATX	0	2	204	0	1	1	1	0.5050	0
+422.6973	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+423.2715	0.0000	stim_present_cw_hor	11	ATX	0	2	205	1	1	1	0	0.5060	0
+423.7480	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+424.3223	0.0000	stim_absent	12	ATX	0	2	206	1	2	-1	1	n/a	0
+426.3223	0.0000	stim_present_cw_hor	11	ATX	0	2	207	1	1	0	1	0.7800	0
+427.0742	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+427.6484	0.0000	stim_present_cw_hor	11	ATX	0	2	208	1	1	0	1	0.5300	0
+428.1484	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+428.7988	0.0000	stim_present_cw_ver	10	ATX	0	2	209	0	1	0	0	0.5310	0
+429.2988	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+429.9238	0.0000	stim_present_cw_ver	10	ATX	0	2	210	0	1	1	1	0.6550	0
+430.5488	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+431.1309	0.0000	stim_absent	12	ATX	0	2	211	0	2	-1	1	n/a	0
+433.1230	0.0000	stim_present_ccw_hor	9	ATX	0	2	212	0	0	1	0	0.6550	0
+433.7500	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+434.4062	0.0000	stim_present_cw_hor	11	ATX	0	2	213	1	1	0	1	0.5550	0
+434.9336	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+435.5312	0.0000	stim_present_ccw_ver	8	ATX	0	2	214	1	0	0	0	0.5560	0
+436.0586	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+436.6816	0.0000	stim_present_cw_hor	11	ATX	0	2	215	1	1	0	1	0.8810	0
+437.5332	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+438.1074	0.0000	stim_present_cw_hor	11	ATX	0	2	216	1	1	0	1	0.7550	0
+438.8340	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+439.4824	0.0000	stim_absent	12	ATX	0	2	217	0	2	-1	1	n/a	0
+441.4824	0.0000	stim_absent	12	ATX	0	2	218	1	2	-1	1	n/a	0
+443.4590	0.0000	stim_present_ccw_ver	8	ATX	0	2	219	1	0	1	1	0.8800	0
+444.3086	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+444.9336	0.0000	stim_present_ccw_hor	9	ATX	0	2	220	0	0	0	1	0.6560	0
+445.5586	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+446.2090	0.0000	stim_present_cw_ver	10	ATX	0	2	221	0	1	0	0	0.8550	0
+447.0352	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+447.6328	0.0000	stim_present_cw_ver	10	ATX	0	2	222	0	1	0	0	0.7300	0
+448.3340	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+448.9590	0.0000	stim_absent	12	ATX	0	2	223	1	2	-1	1	n/a	0
+450.9590	0.0000	stim_absent	12	ATX	0	2	224	1	2	-1	1	n/a	0
+452.9590	0.0000	stim_present_cw_ver	10	ATX	0	2	225	0	1	1	1	0.7560	0
+453.6855	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+454.2598	0.0000	stim_present_cw_hor	11	ATX	0	2	226	1	1	0	1	0.8310	0
+455.0605	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+455.6348	0.0000	stim_present_cw_ver	10	ATX	0	2	227	0	1	0	0	0.6810	0
+456.2871	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+456.8848	0.0000	stim_absent	12	ATX	0	2	228	0	2	-1	1	n/a	0
+458.9102	0.0000	stim_present_cw_hor	11	ATX	0	2	229	1	1	0	1	1.0800	0
+459.9609	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+460.5859	0.0000	stim_absent	12	ATX	0	2	230	1	2	-1	1	n/a	0
+462.6367	0.0000	stim_absent	12	ATX	0	2	231	1	2	-1	1	n/a	0
+464.6602	0.0000	stim_present_ccw_ver	8	ATX	0	2	232	1	0	1	1	0.7050	0
+465.3359	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+465.9609	0.0000	stim_present_cw_ver	10	ATX	0	2	233	0	1	1	1	0.6300	0
+466.5625	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+467.1855	0.0000	stim_present_cw_hor	11	ATX	0	2	234	1	1	1	0	0.8060	0
+467.9629	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+468.5625	0.0000	stim_absent	12	ATX	0	2	235	0	2	-1	1	n/a	0
+470.5625	0.0000	stim_absent	12	ATX	0	2	236	0	2	-1	1	n/a	0
+472.5371	0.0000	stim_absent	12	ATX	0	2	237	0	2	-1	1	n/a	0
+474.5625	0.0000	stim_absent	12	ATX	0	2	238	0	2	-1	1	n/a	0
+476.5371	0.0000	stim_present_cw_ver	10	ATX	0	2	239	0	1	1	1	0.7060	0
+477.2129	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+477.7871	0.0000	stim_absent	12	ATX	0	2	240	0	2	-1	1	n/a	0
+479.8125	0.0000	stim_absent	12	ATX	0	2	241	1	2	-1	1	n/a	0
+481.8633	0.0000	stim_present_cw_ver	10	ATX	0	2	242	0	1	1	1	0.8810	0
+482.7148	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+483.3379	0.0000	stim_absent	12	ATX	0	2	243	0	2	-1	1	n/a	0
+485.3633	0.0000	stim_present_ccw_ver	8	ATX	0	2	244	1	0	1	1	0.9050	0
+486.2402	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+486.8145	0.0000	stim_present_ccw_ver	8	ATX	0	2	245	1	0	1	1	0.9300	0
+487.7148	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+488.3398	0.0000	stim_present_cw_ver	10	ATX	0	2	246	0	1	0	0	0.5880	0
+488.8984	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+489.5078	0.0000	stim_present_ccw_ver	8	ATX	0	2	247	1	0	0	0	0.7110	0
+490.1914	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+490.7637	0.0000	stim_present_ccw_ver	8	ATX	0	2	248	1	0	1	1	0.5550	0
+491.2910	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+491.9238	0.0000	stim_present_ccw_hor	9	ATX	0	2	249	0	0	1	0	0.5300	0
+492.4238	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+493.0059	0.0000	stim_present_cw_ver	10	ATX	0	2	250	0	1	0	0	0.6640	0
+493.6406	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+494.2656	0.0000	stim_present_cw_ver	10	ATX	0	2	251	0	1	0	0	0.7050	0
+494.9414	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+500.5664	0.0000	stim_absent	12	ATX	0	3	252	1	2	-1	1	n/a	0
+502.6152	0.0000	stim_present_ccw_ver	8	ATX	0	3	253	1	0	1	1	1.0050	0
+503.5918	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+504.1738	0.0000	stim_present_ccw_hor	9	ATX	0	3	254	0	0	0	1	0.7810	0
+504.9258	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+505.5508	0.0000	stim_present_cw_hor	11	ATX	0	3	255	1	1	0	1	0.7300	0
+506.2500	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+506.8594	0.0000	stim_present_ccw_hor	9	ATX	0	3	256	0	0	0	1	0.6890	0
+507.5176	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+508.1680	0.0000	stim_present_cw_ver	10	ATX	0	3	257	0	1	0	0	0.6800	0
+508.8184	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+509.4180	0.0000	stim_present_cw_hor	11	ATX	0	3	258	1	1	1	0	0.6310	0
+510.0176	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+510.6680	0.0000	stim_present_ccw_hor	9	ATX	0	3	259	0	0	0	1	0.7560	0
+511.3926	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+511.9668	0.0000	stim_present_ccw_hor	9	ATX	0	3	260	0	0	1	0	1.1550	0
+513.0938	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+513.6758	0.0000	stim_absent	12	ATX	0	3	261	0	2	-1	1	n/a	0
+515.6855	0.0000	stim_present_ccw_ver	8	ATX	0	3	262	1	0	1	1	0.7310	0
+516.3848	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+517.0098	0.0000	stim_absent	12	ATX	0	3	263	0	2	-1	1	n/a	0
+519.0195	0.0000	stim_present_ccw_ver	8	ATX	0	3	264	1	0	1	1	0.7890	0
+519.7773	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+520.3770	0.0000	stim_present_cw_hor	11	ATX	0	3	265	1	1	1	0	1.1310	0
+521.4785	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+522.1270	0.0000	stim_absent	12	ATX	0	3	266	1	2	-1	1	n/a	0
+524.1270	0.0000	stim_absent	12	ATX	0	3	267	1	2	-1	1	n/a	0
+526.0859	0.0000	stim_present_cw_hor	11	ATX	0	3	268	1	1	1	0	0.9380	0
+526.9961	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+527.6289	0.0000	stim_present_cw_hor	11	ATX	0	3	269	1	1	0	1	0.5630	0
+528.1621	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+528.7617	0.0000	stim_present_ccw_ver	8	ATX	0	3	270	1	0	1	1	0.8310	0
+529.5625	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+530.1621	0.0000	stim_present_ccw_hor	9	ATX	0	3	271	0	0	1	0	0.6810	0
+530.8125	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+531.4121	0.0000	stim_present_ccw_ver	8	ATX	0	3	272	1	0	1	1	0.6810	0
+532.0625	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+532.6699	0.0000	stim_present_ccw_ver	8	ATX	0	3	273	1	0	1	1	0.6640	0
+533.3047	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+533.8633	0.0000	stim_absent	12	ATX	0	3	274	0	2	-1	1	n/a	0
+535.8379	0.0000	stim_present_ccw_hor	9	ATX	0	3	275	0	0	0	1	0.8820	0
+536.6895	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+537.3379	0.0000	stim_present_ccw_ver	8	ATX	0	3	276	1	0	1	1	0.6800	0
+537.9883	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+538.5879	0.0000	stim_present_ccw_hor	9	ATX	0	3	277	0	0	1	0	0.6640	0
+539.2227	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+539.7969	0.0000	stim_present_ccw_ver	8	ATX	0	3	278	1	0	1	1	0.6800	0
+540.4473	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+541.0547	0.0000	stim_present_ccw_ver	8	ATX	0	3	279	1	0	0	0	0.6390	0
+541.6641	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+542.3125	0.0000	stim_present_cw_ver	10	ATX	0	3	280	0	1	1	1	0.6800	0
+542.9648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+543.5879	0.0000	stim_present_ccw_ver	8	ATX	0	3	281	1	0	1	1	0.6810	0
+544.2402	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+544.8379	0.0000	stim_present_cw_hor	11	ATX	0	3	282	1	1	0	1	0.9810	0
+545.7891	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+546.3887	0.0000	stim_absent	12	ATX	0	3	283	1	2	-1	1	n/a	0
+548.3906	0.0000	stim_present_cw_ver	10	ATX	0	3	284	0	1	1	1	1.0140	0
+549.3730	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+549.9473	0.0000	stim_present_ccw_hor	9	ATX	0	3	285	0	0	0	1	1.1560	0
+551.0742	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+551.7070	0.0000	stim_absent	12	ATX	0	3	286	0	2	-1	1	n/a	0
+553.7402	0.0000	stim_present_ccw_hor	9	ATX	0	3	287	0	0	0	1	0.8890	0
+554.5996	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+555.1738	0.0000	stim_present_ccw_ver	8	ATX	0	3	288	1	0	0	0	1.0390	0
+556.1836	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+556.7402	0.0000	stim_absent	12	ATX	0	3	289	0	2	-1	1	n/a	0
+558.7246	0.0000	stim_absent	12	ATX	0	3	290	1	2	-1	1	n/a	0
+560.6992	0.0000	stim_absent	12	ATX	0	3	291	0	2	-1	1	n/a	0
+562.6992	0.0000	stim_present_cw_ver	10	ATX	0	3	292	0	1	1	1	0.8800	0
+563.5508	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+564.1074	0.0000	stim_absent	12	ATX	0	3	293	0	2	-1	1	n/a	0
+566.0918	0.0000	stim_present_cw_hor	11	ATX	0	3	294	1	1	0	1	0.8310	0
+566.8926	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+567.5410	0.0000	stim_present_ccw_ver	8	ATX	0	3	295	1	0	0	0	0.9300	0
+568.4434	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+569.0918	0.0000	stim_present_cw_ver	10	ATX	0	3	296	0	1	1	1	0.9050	0
+569.9688	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+570.6016	0.0000	stim_absent	12	ATX	0	3	297	1	2	-1	1	n/a	0
+572.6504	0.0000	stim_present_ccw_hor	9	ATX	0	3	298	0	0	1	0	0.9890	0
+573.6094	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+574.2090	0.0000	stim_absent	12	ATX	0	3	299	0	2	-1	1	n/a	0
+576.1855	0.0000	stim_absent	12	ATX	0	3	300	0	2	-1	1	n/a	0
+578.2344	0.0000	stim_absent	12	ATX	0	3	301	1	2	-1	1	n/a	0
+580.2852	0.0000	stim_present_cw_ver	10	ATX	0	3	302	0	1	1	1	0.8390	0
+581.0938	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+581.7188	0.0000	stim_present_cw_ver	10	ATX	0	3	303	0	1	1	1	0.7800	0
+582.4688	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+583.0781	0.0000	stim_present_ccw_hor	9	ATX	0	3	304	0	0	1	0	0.7390	0
+583.7871	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+584.4102	0.0000	stim_present_cw_ver	10	ATX	0	3	305	0	1	1	1	0.9800	0
+585.3613	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+585.9863	0.0000	stim_present_cw_ver	10	ATX	0	3	306	0	1	1	1	0.6550	0
+586.6113	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+587.1855	0.0000	stim_absent	12	ATX	0	3	307	0	2	-1	1	n/a	0
+589.2363	0.0000	stim_present_ccw_hor	9	ATX	0	3	308	0	0	1	0	1.0300	0
+590.2383	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+590.9043	0.0000	stim_present_cw_hor	11	ATX	0	3	309	1	1	0	1	0.6300	0
+591.5039	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+592.1113	0.0000	stim_present_cw_hor	11	ATX	0	3	310	1	1	0	1	0.6390	0
+592.7207	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+593.3535	0.0000	stim_present_ccw_hor	9	ATX	0	3	311	0	0	0	1	0.7390	0
+594.0625	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+594.6797	0.0000	stim_present_cw_ver	10	ATX	0	3	312	0	1	0	0	0.6390	0
+595.2891	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+595.9043	0.0000	stim_absent	12	ATX	0	3	313	0	2	-1	1	n/a	0
+597.9297	0.0000	stim_absent	12	ATX	0	3	314	1	2	-1	1	n/a	0
+599.9297	0.0000	stim_absent	12	ATX	0	3	315	0	2	-1	1	n/a	0
+601.9297	0.0000	stim_present_ccw_hor	9	ATX	0	3	316	0	0	0	1	0.9140	0
+602.8145	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+603.4473	0.0000	stim_absent	12	ATX	0	3	317	0	2	-1	1	n/a	1
+605.4727	0.0000	stim_absent	12	ATX	0	3	318	1	2	-1	1	n/a	0
+607.4727	0.0000	stim_present_ccw_hor	9	ATX	0	3	319	0	0	0	1	0.8390	0
+608.2812	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+608.8809	0.0000	stim_absent	12	ATX	0	3	320	1	2	-1	1	n/a	0
+610.8398	0.0000	stim_absent	12	ATX	0	3	321	0	2	-1	1	n/a	0
+612.8652	0.0000	stim_present_ccw_ver	8	ATX	0	3	322	1	0	1	1	0.9800	0
+613.8164	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+614.4141	0.0000	stim_absent	12	ATX	0	3	323	0	2	-1	1	n/a	0
+616.4160	0.0000	stim_absent	12	ATX	0	3	324	1	2	-1	1	n/a	0
+618.3730	0.0000	stim_present_ccw_hor	9	ATX	0	3	325	0	0	0	1	0.8140	0
+619.1582	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+619.8066	0.0000	stim_present_ccw_hor	9	ATX	0	3	326	0	0	0	1	0.7390	0
+620.5156	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+621.1152	0.0000	stim_present_cw_ver	10	ATX	0	3	327	0	1	0	0	0.8380	0
+621.9258	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+622.5254	0.0000	stim_absent	12	ATX	0	3	328	0	2	-1	1	n/a	0
+624.4844	0.0000	stim_absent	12	ATX	0	3	329	1	2	-1	1	n/a	0
+626.4590	0.0000	stim_absent	12	ATX	0	3	330	0	2	-1	1	n/a	0
+628.4668	0.0000	stim_absent	12	ATX	0	3	331	0	2	-1	1	n/a	1
+630.4434	0.0000	stim_absent	12	ATX	0	3	332	0	2	-1	1	n/a	0
+632.4922	0.0000	stim_present_ccw_ver	8	ATX	0	3	333	1	0	1	1	1.0560	0
+633.5176	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+634.1172	0.0000	stim_present_cw_ver	10	ATX	0	3	334	0	1	1	1	0.7810	0
+634.8691	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+635.4766	0.0000	stim_present_ccw_ver	8	ATX	0	3	335	1	0	1	1	0.6390	0
+636.0859	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+640.4941	0.0000	stim_present_ccw_ver	8	ATX	0	4	336	1	0	0	0	0.9650	0
+641.4277	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+642.0781	0.0000	stim_absent	12	ATX	0	4	337	1	2	-1	1	n/a	0
+644.1270	0.0000	stim_present_ccw_hor	9	ATX	0	4	338	0	0	0	1	0.7140	0
+644.8125	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+645.4355	0.0000	stim_absent	12	ATX	0	4	339	1	2	-1	1	n/a	0
+647.4355	0.0000	stim_present_ccw_ver	8	ATX	0	4	340	1	0	1	1	0.8300	0
+648.2363	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+648.8867	0.0000	stim_present_ccw_hor	9	ATX	0	4	341	0	0	0	1	1.0390	0
+649.8965	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+650.5039	0.0000	stim_present_cw_ver	10	ATX	0	4	342	0	1	0	0	0.8640	0
+651.3379	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+651.9453	0.0000	stim_absent	12	ATX	0	4	343	1	2	-1	1	n/a	0
+653.9707	0.0000	stim_absent	12	ATX	0	4	344	0	2	-1	1	n/a	0
+655.9785	0.0000	stim_present_ccw_ver	8	ATX	0	4	345	1	0	1	1	0.9130	0
+656.8633	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+657.5137	0.0000	stim_absent	12	ATX	0	4	346	1	2	-1	1	n/a	0
+659.4707	0.0000	stim_present_ccw_ver	8	ATX	0	4	347	1	0	1	1	0.8390	0
+660.2812	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+660.8555	0.0000	stim_present_cw_ver	10	ATX	0	4	348	0	1	1	1	0.6880	0
+661.5137	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+662.1133	0.0000	stim_absent	12	ATX	0	4	349	0	2	-1	1	n/a	0
+664.1211	0.0000	stim_absent	12	ATX	0	4	350	1	2	-1	1	n/a	0
+666.1465	0.0000	stim_present_cw_ver	10	ATX	0	4	351	0	1	0	0	1.0390	1
+667.1562	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+667.7637	0.0000	stim_absent	12	ATX	0	4	352	1	2	-1	1	n/a	0
+669.8145	0.0000	stim_absent	12	ATX	0	4	353	0	2	-1	1	n/a	0
+671.8652	0.0000	stim_absent	12	ATX	0	4	354	0	2	-1	1	n/a	0
+673.8730	0.0000	stim_absent	12	ATX	0	4	355	0	2	-1	1	n/a	0
+675.8574	0.0000	stim_present_ccw_hor	9	ATX	0	4	356	0	0	0	1	0.7390	0
+676.5664	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+677.2168	0.0000	stim_absent	12	ATX	0	4	357	0	2	-1	1	n/a	0
+679.2246	0.0000	stim_present_cw_ver	10	ATX	0	4	358	0	1	1	1	0.9140	0
+680.1094	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+680.7070	0.0000	stim_present_ccw_hor	9	ATX	0	4	359	0	0	0	1	0.6640	0
+681.3418	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+681.9160	0.0000	stim_present_cw_hor	11	ATX	0	4	360	1	1	1	0	0.6630	0
+682.5508	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+683.1836	0.0000	stim_absent	12	ATX	0	4	361	1	2	-1	1	n/a	0
+685.2090	0.0000	stim_absent	12	ATX	0	4	362	1	2	-1	1	n/a	0
+687.2500	0.0000	stim_absent	12	ATX	0	4	363	1	2	-1	1	n/a	0
+689.2578	0.0000	stim_present_cw_hor	11	ATX	0	4	364	1	1	1	0	1.1390	1
+690.3672	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+690.9023	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+691.5176	0.0000	stim_absent	12	ATX	0	4	365	0	2	1	1	0.0250	0
+692.1094	0.0000	stim_absent	12	ATX	0	4	366	0	2	-1	1	n/a	0
+693.4688	0.0000	stim_absent	12	ATX	0	4	367	1	2	-1	1	n/a	0
+695.4922	0.0000	stim_present_ccw_hor	9	ATX	0	4	368	0	0	0	1	0.8130	0
+696.2773	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+696.8848	0.0000	stim_present_ccw_hor	9	ATX	0	4	369	0	0	0	1	0.6640	0
+697.5195	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+698.1270	0.0000	stim_present_ccw_ver	8	ATX	0	4	370	1	0	0	0	0.9140	0
+699.0117	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+699.5684	0.0000	stim_present_cw_hor	11	ATX	0	4	371	1	1	0	1	0.8640	0
+700.4023	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+701.0527	0.0000	stim_present_ccw_hor	9	ATX	0	4	372	0	0	0	1	0.7140	0
+701.7363	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+702.3613	0.0000	stim_present_cw_ver	10	ATX	0	4	373	0	1	1	1	0.9380	0
+703.2695	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+703.9199	0.0000	stim_present_ccw_ver	8	ATX	0	4	374	1	0	1	1	0.6890	0
+704.5781	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+705.1367	0.0000	stim_present_ccw_hor	9	ATX	0	4	375	0	0	0	1	0.6390	0
+705.7441	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+706.3203	0.0000	stim_absent	12	ATX	0	4	376	0	2	-1	1	n/a	0
+708.3203	0.0000	stim_absent	12	ATX	0	4	377	0	2	-1	1	n/a	0
+710.3281	0.0000	stim_present_ccw_ver	8	ATX	0	4	378	1	0	1	1	0.7380	0
+711.0371	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+711.6113	0.0000	stim_present_ccw_hor	9	ATX	0	4	379	0	0	0	1	0.7140	1
+712.2949	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+712.8789	0.0000	stim_present_cw_hor	11	ATX	0	4	380	1	1	1	0	0.9390	1
+713.7871	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+714.3633	0.0000	stim_present_ccw_ver	8	ATX	0	4	381	1	0	1	1	0.8630	0
+715.1973	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+715.7715	0.0000	stim_present_ccw_ver	8	ATX	0	4	382	1	0	1	1	0.6380	0
+716.3809	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+716.9883	0.0000	stim_present_cw_hor	11	ATX	0	4	383	1	1	0	1	0.6380	0
+717.5957	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+718.1797	0.0000	stim_present_ccw_ver	8	ATX	0	4	384	1	0	1	1	0.8390	0
+718.9883	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+719.5879	0.0000	stim_present_cw_hor	11	ATX	0	4	385	1	1	0	1	0.8140	0
+720.3730	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+720.9551	0.0000	stim_present_ccw_ver	8	ATX	0	4	386	1	0	1	1	0.8640	0
+721.7891	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+722.4395	0.0000	stim_absent	12	ATX	0	4	387	1	2	-1	1	n/a	0
+724.4629	0.0000	stim_present_cw_ver	10	ATX	0	4	388	0	1	1	1	0.6130	0
+725.0469	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+725.6465	0.0000	stim_absent	12	ATX	0	4	389	0	2	-1	1	n/a	0
+727.6973	0.0000	stim_present_cw_ver	10	ATX	0	4	390	0	1	1	1	0.6390	0
+728.3066	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+728.9062	0.0000	stim_present_ccw_ver	8	ATX	0	4	391	1	0	1	1	0.5890	0
+729.4648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+730.0723	0.0000	stim_present_cw_ver	10	ATX	0	4	392	0	1	1	1	0.5890	0
+730.6328	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+731.2148	0.0000	stim_present_ccw_ver	8	ATX	0	4	393	1	0	1	1	0.5390	0
+731.7246	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+732.3223	0.0000	stim_present_ccw_hor	9	ATX	0	4	394	0	0	1	0	0.5380	0
+732.8320	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+733.3906	0.0000	stim_present_ccw_hor	9	ATX	0	4	395	0	0	1	0	0.6390	0
+733.9980	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+734.5820	0.0000	stim_present_cw_ver	10	ATX	0	4	396	0	1	1	1	0.6130	0
+735.1660	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+735.7734	0.0000	stim_present_cw_hor	11	ATX	0	4	397	1	1	0	1	0.9140	0
+736.6582	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+737.2578	0.0000	stim_absent	12	ATX	0	4	398	0	2	-1	1	n/a	0
+739.2656	0.0000	stim_present_ccw_hor	9	ATX	0	4	399	0	0	0	1	0.8380	0
+740.0742	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+740.6836	0.0000	stim_present_ccw_hor	9	ATX	0	4	400	0	0	0	1	0.6130	0
+741.2676	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+741.8750	0.0000	stim_present_ccw_ver	8	ATX	0	4	401	1	0	1	1	0.8380	0
+742.6836	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+743.2578	0.0000	stim_absent	12	ATX	0	4	402	0	2	-1	1	n/a	0
+745.3086	0.0000	stim_present_cw_hor	11	ATX	0	4	403	1	1	0	1	1.1390	0
+746.4180	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+747.0664	0.0000	stim_present_cw_ver	10	ATX	0	4	404	0	1	1	1	0.7890	0
+747.8262	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+748.4258	0.0000	stim_present_cw_hor	11	ATX	0	4	405	1	1	0	1	0.8140	0
+749.2090	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+749.7832	0.0000	stim_absent	12	ATX	0	4	406	0	2	0	0	0.6050	0
+750.3594	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+750.9922	0.0000	stim_present_cw_ver	10	ATX	0	4	407	0	1	1	1	0.8390	0
+751.8008	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+752.4336	0.0000	stim_present_cw_ver	10	ATX	0	4	408	0	1	1	1	0.9390	0
+753.3438	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+753.9434	0.0000	stim_present_cw_hor	11	ATX	0	4	409	1	1	0	1	0.8890	0
+754.8008	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+755.4512	0.0000	stim_present_ccw_ver	8	ATX	0	4	410	1	0	1	1	0.6390	0
+756.0605	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+756.6680	0.0000	stim_present_cw_ver	10	ATX	0	4	411	0	1	1	1	0.7630	0
+757.4023	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+758.0508	0.0000	stim_absent	12	ATX	0	4	412	1	2	-1	1	n/a	0
+760.1016	0.0000	stim_present_ccw_ver	8	ATX	0	4	413	1	0	1	1	0.9630	0
+761.0371	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+761.6016	0.0000	stim_present_ccw_ver	8	ATX	0	4	414	1	0	1	1	0.5890	0
+762.1621	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+762.8281	0.0000	stim_present_ccw_ver	8	ATX	0	4	415	1	0	1	1	0.5390	0
+763.3359	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+763.8945	0.0000	stim_absent	12	ATX	0	4	416	1	2	-1	1	n/a	1
+765.8945	0.0000	stim_present_ccw_ver	8	ATX	0	4	417	1	0	1	1	0.7390	1
+766.6035	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+767.6035	0.0000	stim_present_cw_ver	10	ATX	0	4	418	0	1	-1	-1	n/a	1
+769.5703	0.0000	stim_absent	12	ATX	0	4	419	1	2	-1	1	n/a	0
+775.5039	0.0000	stim_absent	12	ATX	0	5	420	1	2	-1	1	n/a	0
+777.5117	0.0000	stim_absent	12	ATX	0	5	421	0	2	-1	1	n/a	0
+779.5625	0.0000	stim_absent	12	ATX	0	5	422	0	2	-1	1	n/a	0
+781.5137	0.0000	stim_present_ccw_ver	8	ATX	0	5	423	1	0	1	1	1.0640	0
+782.5469	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+783.1211	0.0000	stim_present_cw_hor	11	ATX	0	5	424	1	1	0	1	0.6890	0
+783.7812	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+784.3379	0.0000	stim_absent	12	ATX	0	5	425	1	2	-1	1	n/a	0
+786.3145	0.0000	stim_present_ccw_hor	9	ATX	0	5	426	0	0	0	1	0.7630	0
+787.0488	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+787.6309	0.0000	stim_present_cw_hor	11	ATX	0	5	427	1	1	0	1	0.8140	0
+788.4141	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+789.0137	0.0000	stim_present_cw_ver	10	ATX	0	5	428	0	1	0	0	0.6390	0
+789.6230	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+790.1816	0.0000	stim_present_cw_ver	10	ATX	0	5	429	0	1	1	1	0.5390	0
+790.6895	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+791.4727	0.0000	stim_absent	12	ATX	0	5	430	1	2	-1	1	n/a	0
+798.4844	0.0000	S 126	126	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+879.1504	0.0000	S 127	127	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+880.8438	0.0000	stim_absent	12	ATX	1	6	431	1	2	-1	1	n/a	0
+882.8516	0.0000	stim_present_cw_ver	10	ATX	1	6	432	0	1	1	1	0.7890	0
+883.6113	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+884.2520	0.0000	stim_present_cw_ver	10	ATX	1	6	433	0	1	1	1	0.6550	0
+884.8770	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+885.4512	0.0000	stim_absent	12	ATX	1	6	434	1	2	-1	1	n/a	0
+887.4766	0.0000	stim_present_cw_ver	10	ATX	1	6	435	0	1	1	1	0.7060	0
+888.1523	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+888.8027	0.0000	stim_present_cw_ver	10	ATX	1	6	436	0	1	1	1	0.7800	0
+889.5527	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+890.1270	0.0000	stim_present_ccw_hor	9	ATX	1	6	437	0	0	0	1	0.7050	0
+890.8027	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+891.4609	0.0000	stim_absent	12	ATX	1	6	438	0	2	-1	1	n/a	0
+893.4531	0.0000	stim_present_ccw_hor	9	ATX	1	6	439	0	0	1	0	0.7050	0
+894.1289	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+894.7617	0.0000	stim_present_ccw_hor	9	ATX	1	6	440	0	0	1	0	0.5630	0
+895.2949	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+895.8945	0.0000	stim_absent	12	ATX	1	6	441	1	2	-1	1	n/a	0
+897.9453	0.0000	stim_present_ccw_hor	9	ATX	1	6	442	0	0	0	1	0.8810	0
+898.7949	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+899.3691	0.0000	stim_absent	12	ATX	1	6	443	1	2	-1	1	n/a	0
+901.4043	0.0000	stim_present_cw_ver	10	ATX	1	6	444	0	1	0	0	1.2810	0
+902.6543	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+903.2539	0.0000	stim_present_cw_hor	11	ATX	1	6	445	1	1	0	1	0.6050	0
+903.8301	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+904.3867	0.0000	stim_present_cw_hor	11	ATX	1	6	446	1	1	1	0	0.6320	0
+904.9883	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+905.6367	0.0000	stim_present_ccw_hor	9	ATX	1	6	447	0	0	1	0	0.8810	0
+906.4883	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+907.0625	0.0000	stim_present_ccw_hor	9	ATX	1	6	448	0	0	0	1	0.6310	0
+907.6641	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+908.2383	0.0000	stim_present_ccw_hor	9	ATX	1	6	449	0	0	1	0	0.6300	0
+908.8379	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+909.4707	0.0000	stim_present_cw_hor	11	ATX	1	6	450	1	1	0	1	0.6050	0
+910.0469	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+910.6289	0.0000	stim_absent	12	ATX	1	6	451	1	2	-1	1	n/a	0
+912.6543	0.0000	stim_present_cw_ver	10	ATX	1	6	452	0	1	1	1	0.6550	0
+913.2812	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+913.9062	0.0000	stim_present_cw_hor	11	ATX	1	6	453	1	1	0	1	0.6050	0
+914.4805	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+915.1309	0.0000	stim_present_ccw_ver	8	ATX	1	6	454	1	0	1	1	0.6310	0
+915.7324	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+916.3633	0.0000	stim_present_ccw_ver	8	ATX	1	6	455	1	0	0	0	0.7050	0
+917.0391	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+917.6133	0.0000	stim_present_cw_hor	11	ATX	1	6	456	1	1	0	1	0.7800	0
+918.3652	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+918.9395	0.0000	stim_present_ccw_ver	8	ATX	1	6	457	1	0	1	1	0.5890	0
+919.4980	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+920.1309	0.0000	stim_present_ccw_hor	9	ATX	1	6	458	0	0	0	1	0.8300	0
+920.9316	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+921.5312	0.0000	stim_absent	12	ATX	1	6	459	0	2	-1	1	n/a	0
+923.5059	0.0000	stim_absent	12	ATX	1	6	460	0	2	-1	1	n/a	0
+925.4902	0.0000	stim_present_cw_hor	11	ATX	1	6	461	1	1	1	0	0.9550	0
+926.4160	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+926.9902	0.0000	stim_absent	12	ATX	1	6	462	1	2	-1	1	n/a	0
+928.9648	0.0000	stim_absent	12	ATX	1	6	463	1	2	-1	1	n/a	0
+931.0156	0.0000	stim_present_ccw_ver	8	ATX	1	6	464	1	0	1	1	0.6800	0
+931.6660	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+932.2988	0.0000	stim_present_ccw_hor	9	ATX	1	6	465	0	0	0	1	0.6310	0
+932.9004	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+933.5000	0.0000	stim_absent	12	ATX	1	6	466	1	2	-1	1	n/a	0
+935.5000	0.0000	stim_present_ccw_hor	9	ATX	1	6	467	0	0	0	1	1.1810	0
+936.6504	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+937.2578	0.0000	stim_absent	12	ATX	1	6	468	0	2	-1	1	n/a	0
+939.2832	0.0000	stim_present_ccw_ver	8	ATX	1	6	469	1	0	1	1	0.5810	0
+939.8340	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+940.4590	0.0000	stim_present_cw_ver	10	ATX	1	6	470	0	1	1	1	0.7550	0
+941.1855	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+941.8340	0.0000	stim_absent	12	ATX	1	6	471	0	2	-1	1	n/a	0
+943.8086	0.0000	stim_absent	12	ATX	1	6	472	0	2	-1	1	n/a	0
+945.7852	0.0000	stim_present_ccw_ver	8	ATX	1	6	473	1	0	1	1	0.6300	0
+946.3848	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+946.9590	0.0000	stim_present_cw_hor	11	ATX	1	6	474	1	1	0	1	0.8550	0
+947.7852	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+948.4102	0.0000	stim_absent	12	ATX	1	6	475	0	2	-1	1	n/a	0
+950.3926	0.0000	stim_present_cw_ver	10	ATX	1	6	476	0	1	1	1	0.6800	0
+951.0449	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+951.6426	0.0000	stim_present_cw_ver	10	ATX	1	6	477	0	1	1	1	0.6810	0
+952.2949	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+952.9180	0.0000	stim_present_ccw_hor	9	ATX	1	6	478	0	0	0	1	0.6300	0
+953.5195	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+954.0938	0.0000	stim_present_ccw_hor	9	ATX	1	6	479	0	0	0	1	0.6800	0
+954.7441	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+955.3789	0.0000	stim_present_cw_ver	10	ATX	1	6	480	0	1	1	1	0.5380	0
+955.8867	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+956.4453	0.0000	stim_present_ccw_ver	8	ATX	1	6	481	1	0	1	1	0.7060	0
+957.1211	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+957.7188	0.0000	stim_absent	12	ATX	1	6	482	1	2	-1	1	n/a	0
+959.7031	0.0000	stim_present_ccw_hor	9	ATX	1	6	483	0	0	0	1	0.7310	0
+960.4043	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+961.0293	0.0000	stim_present_ccw_ver	8	ATX	1	6	484	1	0	0	0	0.6800	0
+961.6797	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+962.3027	0.0000	stim_present_cw_ver	10	ATX	1	6	485	0	1	1	1	0.6300	0
+962.9043	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+963.5371	0.0000	stim_present_cw_hor	11	ATX	1	6	486	1	1	0	1	0.6800	0
+964.1875	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+964.7461	0.0000	stim_present_cw_hor	11	ATX	1	6	487	1	1	0	1	0.6310	0
+965.3457	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+965.9043	0.0000	stim_present_cw_hor	11	ATX	1	6	488	1	1	0	1	0.6050	0
+966.4805	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+967.0547	0.0000	stim_present_ccw_hor	9	ATX	1	6	489	0	0	0	1	0.7050	0
+967.7305	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+968.3125	0.0000	stim_present_cw_ver	10	ATX	1	6	490	0	1	1	1	0.7060	0
+968.9883	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+969.6035	0.0000	stim_present_cw_ver	10	ATX	1	6	491	0	1	1	1	0.5800	0
+970.1543	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+970.7637	0.0000	stim_absent	12	ATX	1	6	492	0	2	-1	1	n/a	0
+972.7637	0.0000	stim_present_cw_hor	11	ATX	1	6	493	1	1	1	0	0.7300	0
+973.4648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+974.1133	0.0000	stim_absent	12	ATX	1	6	494	1	2	-1	1	n/a	0
+976.1211	0.0000	stim_absent	12	ATX	1	6	495	0	2	-1	1	n/a	0
+978.1562	0.0000	stim_absent	12	ATX	1	6	496	0	2	-1	1	n/a	0
+980.1309	0.0000	stim_present_cw_hor	11	ATX	1	6	497	1	1	0	1	0.7800	0
+980.8828	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+981.5312	0.0000	stim_present_cw_hor	11	ATX	1	6	498	1	1	0	1	0.7560	0
+982.2578	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+982.8906	0.0000	stim_absent	12	ATX	1	6	499	1	2	-1	1	n/a	0
+984.9395	0.0000	stim_present_ccw_hor	9	ATX	1	6	500	0	0	0	1	0.9060	0
+985.8164	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+986.4648	0.0000	stim_present_cw_hor	11	ATX	1	6	501	1	1	1	0	1.1310	0
+987.5664	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+988.1406	0.0000	stim_present_cw_hor	11	ATX	1	6	502	1	1	0	1	0.6300	0
+988.7402	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+989.3242	0.0000	stim_absent	12	ATX	1	6	503	1	2	-1	1	n/a	0
+991.3750	0.0000	stim_present_cw_hor	11	ATX	1	6	504	1	1	0	1	0.7140	0
+992.0586	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+992.6406	0.0000	stim_present_ccw_hor	9	ATX	1	6	505	0	0	1	0	1.0050	0
+993.6172	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+994.2676	0.0000	stim_present_ccw_hor	9	ATX	1	6	506	0	0	1	0	0.8640	0
+995.0996	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+995.7090	0.0000	stim_absent	12	ATX	1	6	507	1	2	-1	1	n/a	0
+997.6660	0.0000	stim_present_ccw_ver	8	ATX	1	6	508	1	0	1	1	0.5550	0
+998.1914	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+998.8008	0.0000	stim_present_cw_hor	11	ATX	1	6	509	1	1	0	1	0.7050	0
+999.4766	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1000.1094	0.0000	stim_absent	12	ATX	1	6	510	0	2	-1	1	n/a	0
+1002.1094	0.0000	stim_absent	12	ATX	1	6	511	0	2	-1	1	n/a	0
+1004.0840	0.0000	stim_absent	12	ATX	1	6	512	0	2	-1	1	n/a	0
+1006.1094	0.0000	stim_present_ccw_hor	9	ATX	1	6	513	0	0	0	1	1.2310	0
+1007.3105	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1007.9355	0.0000	stim_present_cw_ver	10	ATX	1	6	514	0	1	1	1	0.6550	0
+1008.5605	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1011.0195	0.0000	stim_present_ccw_ver	8	ATX	1	7	515	1	0	1	1	0.7380	0
+1011.7285	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1012.3027	0.0000	stim_absent	12	ATX	1	7	516	0	2	-1	1	n/a	0
+1014.3281	0.0000	stim_present_cw_hor	11	ATX	1	7	517	1	1	0	1	1.2050	0
+1015.5039	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1016.0605	0.0000	stim_present_cw_ver	10	ATX	1	7	518	0	1	1	1	0.8140	0
+1016.8457	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1017.4688	0.0000	stim_present_cw_hor	11	ATX	1	7	519	1	1	0	1	0.6050	0
+1018.0449	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1018.6953	0.0000	stim_present_ccw_ver	8	ATX	1	7	520	1	0	0	0	0.7550	0
+1019.4199	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1020.0020	0.0000	stim_present_cw_ver	10	ATX	1	7	521	0	1	1	1	0.7060	0
+1020.6797	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1021.2617	0.0000	stim_present_cw_ver	10	ATX	1	7	522	0	1	1	1	0.6540	0
+1021.8867	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1022.4961	0.0000	stim_present_ccw_ver	8	ATX	1	7	523	1	0	1	1	0.5810	0
+1023.0449	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1023.6699	0.0000	stim_absent	12	ATX	1	7	524	1	2	-1	1	n/a	0
+1025.7031	0.0000	stim_present_ccw_hor	9	ATX	1	7	525	0	0	0	1	0.8800	0
+1026.5547	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1027.2031	0.0000	stim_absent	12	ATX	1	7	526	0	2	-1	1	n/a	0
+1029.1797	0.0000	stim_present_ccw_ver	8	ATX	1	7	527	1	0	0	0	0.7060	0
+1029.8555	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1030.4551	0.0000	stim_present_ccw_ver	8	ATX	1	7	528	1	0	1	1	0.5560	0
+1030.9805	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1031.6289	0.0000	stim_present_cw_ver	10	ATX	1	7	529	0	1	1	1	0.7300	0
+1032.3301	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1032.9043	0.0000	stim_absent	12	ATX	1	7	530	1	2	-1	1	n/a	0
+1034.8809	0.0000	stim_present_cw_ver	10	ATX	1	7	531	0	1	1	1	0.6560	0
+1035.5059	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1036.0801	0.0000	stim_absent	12	ATX	1	7	532	0	2	-1	1	n/a	0
+1038.0645	0.0000	stim_present_ccw_ver	8	ATX	1	7	533	1	0	1	1	0.7310	0
+1038.7637	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1039.3730	0.0000	stim_present_cw_hor	11	ATX	1	7	534	1	1	0	1	0.7300	0
+1040.0723	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1040.7227	0.0000	stim_present_cw_hor	11	ATX	1	7	535	1	1	0	1	0.6800	0
+1041.3730	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1041.9570	0.0000	stim_absent	12	ATX	1	7	536	1	2	-1	1	n/a	0
+1044.0059	0.0000	stim_present_ccw_hor	9	ATX	1	7	537	0	0	0	1	1.0310	0
+1045.0078	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1045.5820	0.0000	stim_present_ccw_hor	9	ATX	1	7	538	0	0	0	1	0.7630	0
+1046.3164	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1046.9648	0.0000	stim_present_cw_hor	11	ATX	1	7	539	1	1	0	1	0.6560	0
+1047.5918	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1048.1484	0.0000	stim_absent	12	ATX	1	7	540	0	2	-1	1	n/a	0
+1050.1738	0.0000	stim_present_ccw_hor	9	ATX	1	7	541	0	0	0	1	0.7050	0
+1050.8496	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1051.5156	0.0000	stim_absent	12	ATX	1	7	542	1	2	-1	1	n/a	0
+1053.5000	0.0000	stim_present_ccw_hor	9	ATX	1	7	543	0	0	0	1	0.6800	0
+1054.1504	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1054.7324	0.0000	stim_present_ccw_ver	8	ATX	1	7	544	1	0	1	1	1.0300	0
+1055.7344	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1056.3164	0.0000	stim_present_cw_hor	11	ATX	1	7	545	1	1	0	1	0.9060	0
+1057.1914	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1057.7754	0.0000	stim_absent	12	ATX	1	7	546	1	2	-1	1	n/a	0
+1059.8242	0.0000	stim_absent	12	ATX	1	7	547	1	2	-1	1	n/a	0
+1061.8594	0.0000	stim_absent	12	ATX	1	7	548	1	2	-1	1	n/a	0
+1063.8340	0.0000	stim_absent	12	ATX	1	7	549	0	2	-1	1	n/a	0
+1065.8340	0.0000	stim_absent	12	ATX	1	7	550	0	2	-1	1	n/a	0
+1067.8672	0.0000	stim_present_cw_ver	10	ATX	1	7	551	0	1	1	1	1.1910	0
+1069.0293	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1069.5938	0.0000	stim_absent	12	ATX	1	7	552	1	2	-1	1	n/a	0
+1071.5762	0.0000	stim_present_ccw_ver	8	ATX	1	7	553	1	0	1	1	0.6630	0
+1072.2109	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1072.8945	0.0000	stim_present_ccw_hor	9	ATX	1	7	554	0	0	0	1	0.8480	0
+1073.7031	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1074.3535	0.0000	stim_absent	12	ATX	1	7	555	0	2	-1	1	n/a	0
+1076.3691	0.0000	stim_present_cw_ver	10	ATX	1	7	556	0	1	1	1	0.6560	0
+1076.9941	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1077.6445	0.0000	stim_present_cw_hor	11	ATX	1	7	557	1	1	1	0	0.9050	0
+1078.5195	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1079.1523	0.0000	stim_present_ccw_hor	9	ATX	1	7	558	0	0	0	1	0.7310	0
+1079.8535	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1080.4355	0.0000	stim_present_ccw_hor	9	ATX	1	7	559	0	0	0	1	0.6800	0
+1081.0879	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1081.6621	0.0000	stim_present_ccw_ver	8	ATX	1	7	560	1	0	0	0	0.6800	0
+1082.3125	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1082.8691	0.0000	stim_present_cw_hor	11	ATX	1	7	561	1	1	0	1	0.7050	0
+1083.5449	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1084.1953	0.0000	stim_absent	12	ATX	1	7	562	0	2	-1	1	n/a	0
+1086.1543	0.0000	stim_absent	12	ATX	1	7	563	0	2	-1	1	n/a	0
+1088.1367	0.0000	stim_absent	12	ATX	1	7	564	1	2	-1	1	n/a	0
+1090.1211	0.0000	stim_present_cw_hor	11	ATX	1	7	565	1	1	0	1	0.9690	0
+1091.0605	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1091.7305	0.0000	stim_present_cw_ver	10	ATX	1	7	566	0	1	1	1	0.8300	0
+1092.5293	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1093.1387	0.0000	stim_absent	12	ATX	1	7	567	0	2	-1	1	n/a	0
+1095.1133	0.0000	stim_absent	12	ATX	1	7	568	0	2	-1	1	n/a	0
+1097.0723	0.0000	stim_present_cw_ver	10	ATX	1	7	569	0	1	1	1	0.7800	0
+1097.8223	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1098.4473	0.0000	stim_present_cw_hor	11	ATX	1	7	570	1	1	0	1	0.8560	0
+1099.2734	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1099.8555	0.0000	stim_absent	12	ATX	1	7	571	1	2	-1	1	n/a	0
+1101.8633	0.0000	stim_present_ccw_ver	8	ATX	1	7	572	1	0	1	1	0.6300	0
+1102.4648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1103.0469	0.0000	stim_present_cw_ver	10	ATX	1	7	573	0	1	1	1	0.9300	0
+1103.9492	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1104.5820	0.0000	stim_absent	12	ATX	1	7	574	0	2	-1	1	n/a	0
+1106.5566	0.0000	stim_absent	12	ATX	1	7	575	0	2	-1	1	n/a	0
+1108.5645	0.0000	stim_present_ccw_ver	8	ATX	1	7	576	1	0	1	1	0.7550	0
+1109.2910	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1109.8477	0.0000	stim_present_cw_hor	11	ATX	1	7	577	1	1	0	1	0.6300	0
+1110.4492	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1111.0820	0.0000	stim_present_cw_hor	11	ATX	1	7	578	1	1	0	1	0.6060	0
+1111.6582	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1112.2148	0.0000	stim_present_cw_ver	10	ATX	1	7	579	0	1	1	1	0.7300	0
+1112.9160	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1113.5664	0.0000	stim_present_ccw_hor	9	ATX	1	7	580	0	0	1	0	0.7560	0
+1114.2910	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1114.9238	0.0000	stim_absent	12	ATX	1	7	581	0	2	-1	1	n/a	0
+1116.9590	0.0000	stim_present_cw_ver	10	ATX	1	7	582	0	1	1	1	0.6800	0
+1117.6094	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1118.2422	0.0000	stim_present_cw_ver	10	ATX	1	7	583	0	1	1	1	1.0300	1
+1119.2422	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1119.8496	0.0000	stim_present_cw_ver	10	ATX	1	7	584	0	1	1	1	0.7300	0
+1120.5508	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1121.1836	0.0000	stim_absent	12	ATX	1	7	585	0	2	-1	1	n/a	0
+1123.2090	0.0000	stim_present_cw_ver	10	ATX	1	7	586	0	1	1	1	0.6800	0
+1123.8594	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1124.4414	0.0000	stim_present_cw_ver	10	ATX	1	7	587	0	1	1	1	0.6310	0
+1125.0430	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1125.6680	0.0000	stim_present_cw_ver	10	ATX	1	7	588	0	1	1	1	0.5800	0
+1126.2188	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1126.8262	0.0000	stim_absent	12	ATX	1	7	589	1	2	-1	1	n/a	0
+1128.8008	0.0000	stim_absent	12	ATX	1	7	590	1	2	-1	1	n/a	0
+1130.7852	0.0000	stim_absent	12	ATX	1	7	591	1	2	-1	1	n/a	1
+1132.7441	0.0000	stim_present_ccw_ver	8	ATX	1	7	592	1	0	1	1	0.6310	0
+1133.3438	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1134.0098	0.0000	stim_present_cw_ver	10	ATX	1	7	593	0	1	1	1	0.8810	0
+1134.8613	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1135.4512	0.0000	stim_present_ccw_hor	9	ATX	1	7	594	0	0	0	1	0.9310	0
+1136.3535	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1136.9863	0.0000	stim_present_cw_hor	11	ATX	1	7	595	1	1	0	1	0.6800	0
+1137.6367	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1138.2441	0.0000	stim_present_ccw_hor	9	ATX	1	7	596	0	0	1	0	1.0050	0
+1139.2207	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1139.8535	0.0000	stim_present_cw_ver	10	ATX	1	7	597	0	1	1	1	0.6310	0
+1140.4531	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1141.0605	0.0000	stim_present_cw_ver	10	ATX	1	7	598	0	1	1	1	0.6300	0
+1141.6621	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1143.9961	0.0000	stim_present_cw_ver	10	ATX	1	8	599	0	1	1	1	0.6640	0
+1144.6289	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1145.2871	0.0000	stim_absent	12	ATX	1	8	600	1	2	-1	1	n/a	0
+1147.2715	0.0000	stim_present_cw_hor	11	ATX	1	8	601	1	1	0	1	0.7630	0
+1148.0039	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1148.5879	0.0000	stim_present_ccw_hor	9	ATX	1	8	602	0	0	0	1	0.7310	0
+1149.2891	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1149.8711	0.0000	stim_present_ccw_ver	8	ATX	1	8	603	1	0	1	1	0.7560	0
+1150.5977	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1151.2051	0.0000	stim_absent	12	ATX	1	8	604	1	2	-1	1	n/a	0
+1153.1621	0.0000	stim_absent	12	ATX	1	8	605	0	2	-1	1	n/a	0
+1155.1719	0.0000	stim_absent	12	ATX	1	8	606	1	2	-1	1	n/a	0
+1157.1797	0.0000	stim_present_cw_ver	10	ATX	1	8	607	0	1	1	1	0.6800	0
+1157.8320	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1158.4629	0.0000	stim_present_ccw_hor	9	ATX	1	8	608	0	0	0	1	0.8550	0
+1159.2891	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1159.8965	0.0000	stim_present_ccw_ver	8	ATX	1	8	609	1	0	0	0	0.6810	1
+1160.5488	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1161.2051	0.0000	stim_present_cw_hor	11	ATX	1	8	610	1	1	0	1	0.6800	0
+1161.8574	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1162.4141	0.0000	stim_present_ccw_hor	9	ATX	1	8	611	0	0	1	0	0.6810	0
+1163.0645	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1163.7227	0.0000	stim_absent	12	ATX	1	8	612	1	2	-1	1	n/a	1
+1165.7559	0.0000	stim_present_cw_ver	10	ATX	1	8	613	0	1	1	1	0.6050	0
+1166.3320	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1166.9648	0.0000	stim_present_ccw_ver	8	ATX	1	8	614	1	0	1	1	0.6560	0
+1167.5898	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1168.1738	0.0000	stim_absent	12	ATX	1	8	615	0	2	-1	1	n/a	0
+1170.1562	0.0000	stim_absent	12	ATX	1	8	616	0	2	-1	1	n/a	0
+1172.1895	0.0000	stim_present_ccw_ver	8	ATX	1	8	617	1	0	1	1	0.5800	0
+1172.7422	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1173.3164	0.0000	stim_present_cw_ver	10	ATX	1	8	618	0	1	1	1	0.6800	0
+1173.9668	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1174.5488	0.0000	stim_present_ccw_ver	8	ATX	1	8	619	1	0	1	1	0.5810	0
+1175.0996	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1175.7324	0.0000	stim_present_ccw_hor	9	ATX	1	8	620	0	0	1	0	0.5810	0
+1176.2832	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1176.8418	0.0000	stim_absent	12	ATX	1	8	621	1	2	-1	1	n/a	0
+1178.7988	0.0000	stim_present_ccw_hor	9	ATX	1	8	622	0	0	1	0	0.6060	0
+1179.3750	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1179.9590	0.0000	stim_present_ccw_ver	8	ATX	1	8	623	1	0	1	1	0.5800	0
+1180.5098	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1181.0664	0.0000	stim_absent	12	ATX	1	8	624	0	2	-1	1	n/a	0
+1183.0762	0.0000	stim_absent	12	ATX	1	8	625	0	2	-1	1	n/a	0
+1185.0332	0.0000	stim_present_ccw_hor	9	ATX	1	8	626	0	0	0	1	0.8550	0
+1185.8594	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1186.4434	0.0000	stim_present_ccw_hor	9	ATX	1	8	627	0	0	0	1	0.6150	1
+1187.0273	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1188.0352	0.0000	stim_present_ccw_ver	8	ATX	1	8	628	1	0	1	1	0.7300	0
+1188.7344	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1189.3691	0.0000	stim_absent	12	ATX	1	8	629	1	2	-1	1	n/a	0
+1191.3516	0.0000	stim_present_ccw_ver	8	ATX	1	8	630	1	0	1	1	0.6050	0
+1191.9277	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1192.4844	0.0000	stim_present_cw_hor	11	ATX	1	8	631	1	1	0	1	0.6630	1
+1193.1191	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1193.7520	0.0000	stim_present_cw_hor	11	ATX	1	8	632	1	1	0	1	0.6310	0
+1194.3516	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1194.9355	0.0000	stim_present_cw_hor	11	ATX	1	8	633	1	1	0	1	0.6140	0
+1195.5195	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1196.1523	0.0000	stim_present_cw_ver	10	ATX	1	8	634	0	1	1	1	1.0300	0
+1197.1523	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1197.7266	0.0000	stim_present_ccw_ver	8	ATX	1	8	635	1	0	1	1	0.6060	0
+1198.3027	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1198.8867	0.0000	stim_present_cw_ver	10	ATX	1	8	636	0	1	1	1	0.7300	1
+1199.5859	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1200.2188	0.0000	stim_absent	12	ATX	1	8	637	1	2	-1	1	n/a	0
+1202.2285	0.0000	stim_absent	12	ATX	1	8	638	1	2	-1	1	n/a	0
+1204.2031	0.0000	stim_present_ccw_ver	8	ATX	1	8	639	1	0	1	1	0.5800	0
+1204.7539	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1205.3867	0.0000	stim_present_cw_hor	11	ATX	1	8	640	1	1	0	1	0.6560	0
+1206.0117	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1206.6621	0.0000	stim_absent	12	ATX	1	8	641	0	2	-1	1	n/a	0
+1208.6699	0.0000	stim_absent	12	ATX	1	8	642	1	2	-1	1	n/a	1
+1210.6543	0.0000	stim_present_ccw_ver	8	ATX	1	8	643	1	0	1	1	0.6050	1
+1211.2305	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1212.2129	0.0000	stim_present_ccw_ver	8	ATX	1	8	644	1	0	1	1	0.6050	0
+1212.7891	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1213.4219	0.0000	stim_present_cw_ver	10	ATX	1	8	645	0	1	1	1	0.6810	0
+1214.0723	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1214.7383	0.0000	stim_present_ccw_ver	8	ATX	1	8	646	1	0	1	1	0.6060	0
+1215.3145	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1215.9297	0.0000	stim_absent	12	ATX	1	8	647	1	2	-1	1	n/a	1
+1217.9141	0.0000	stim_absent	12	ATX	1	8	648	1	2	-1	1	n/a	0
+1219.8887	0.0000	stim_present_ccw_ver	8	ATX	1	8	649	1	0	1	1	0.6060	1
+1220.4648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1221.9727	0.0000	stim_present_ccw_hor	9	ATX	1	8	650	0	0	0	1	0.6560	0
+1222.5977	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1223.2051	0.0000	stim_absent	12	ATX	1	8	651	0	2	-1	1	n/a	0
+1225.2305	0.0000	stim_present_ccw_hor	9	ATX	1	8	652	0	0	0	1	0.7810	0
+1225.9824	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1226.5898	0.0000	stim_present_cw_hor	11	ATX	1	8	653	1	1	0	1	0.7050	1
+1227.2656	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1227.8223	0.0000	stim_absent	12	ATX	1	8	654	1	2	-1	1	n/a	0
+1229.8066	0.0000	stim_present_cw_ver	10	ATX	1	8	655	0	1	0	0	0.8050	0
+1230.5820	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1231.1816	0.0000	stim_absent	12	ATX	1	8	656	0	2	-1	1	n/a	0
+1233.2324	0.0000	stim_present_cw_ver	10	ATX	1	8	657	0	1	1	1	0.5800	0
+1233.7832	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1234.3652	0.0000	stim_present_ccw_ver	8	ATX	1	8	658	1	0	1	1	0.7060	0
+1235.0410	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1235.6406	0.0000	stim_present_cw_ver	10	ATX	1	8	659	0	1	1	1	0.6800	1
+1236.2910	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1236.8750	0.0000	stim_present_ccw_hor	9	ATX	1	8	660	0	0	1	0	0.5050	1
+1237.3496	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1237.9570	0.0000	stim_present_cw_hor	11	ATX	1	8	661	1	1	0	1	0.6800	0
+1238.6094	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1239.1836	0.0000	stim_present_ccw_ver	8	ATX	1	8	662	1	0	0	0	0.7050	0
+1239.8594	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1240.4414	0.0000	stim_present_ccw_ver	8	ATX	1	8	663	1	0	1	1	0.6310	0
+1241.0430	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1241.6172	0.0000	stim_absent	12	ATX	1	8	664	1	2	-1	1	n/a	1
+1243.6250	0.0000	stim_absent	12	ATX	1	8	665	1	2	-1	1	n/a	1
+1245.6172	0.0000	stim_present_cw_ver	10	ATX	1	8	666	0	1	1	1	0.8300	0
+1246.4180	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1247.0508	0.0000	stim_present_cw_ver	10	ATX	1	8	667	0	1	1	1	0.6300	0
+1247.6523	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1248.2090	0.0000	stim_absent	12	ATX	1	8	668	1	2	-1	1	n/a	1
+1250.1934	0.0000	stim_absent	12	ATX	1	8	669	1	2	-1	1	n/a	1
+1252.2266	0.0000	stim_present_ccw_hor	9	ATX	1	8	670	0	0	0	1	0.8550	1
+1253.0527	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1253.6855	0.0000	stim_present_ccw_ver	8	ATX	1	8	671	1	0	1	1	0.8060	1
+1254.4609	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1255.0684	0.0000	stim_absent	12	ATX	1	8	672	1	2	-1	1	n/a	1
+1257.0762	0.0000	stim_present_ccw_ver	8	ATX	1	8	673	1	0	1	1	0.6800	0
+1257.7285	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1258.3105	0.0000	stim_absent	12	ATX	1	8	674	0	2	-1	1	n/a	0
+1260.2949	0.0000	stim_absent	12	ATX	1	8	675	0	2	-1	1	n/a	1
+1262.3027	0.0000	stim_absent	12	ATX	1	8	676	1	2	-1	1	n/a	1
+1264.3359	0.0000	stim_present_ccw_ver	8	ATX	1	8	677	1	0	1	1	0.8050	1
+1265.1113	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1266.1113	0.0000	stim_absent	12	ATX	1	8	678	1	2	-1	1	n/a	1
+1268.1211	0.0000	stim_absent	12	ATX	1	8	679	0	2	-1	1	n/a	0
+1270.1289	0.0000	stim_present_cw_ver	10	ATX	1	8	680	0	1	1	1	0.7060	0
+1270.8047	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1271.4121	0.0000	stim_present_cw_ver	10	ATX	1	8	681	0	1	0	0	0.8310	0
+1272.2129	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1272.8379	0.0000	stim_present_cw_hor	11	ATX	1	8	682	1	1	0	1	0.6810	0
+1273.4883	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1279.4219	0.0000	stim_present_ccw_ver	8	ATX	1	9	683	1	0	1	1	0.6630	0
+1280.0547	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1280.6543	0.0000	stim_present_ccw_ver	8	ATX	1	9	684	1	0	1	1	0.5800	0
+1281.2051	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1281.8555	0.0000	stim_present_ccw_hor	9	ATX	1	9	685	0	0	0	1	0.7550	0
+1282.5820	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1283.2148	0.0000	stim_absent	12	ATX	1	9	686	1	2	-1	1	n/a	0
+1285.1895	0.0000	stim_present_ccw_ver	8	ATX	1	9	687	1	0	1	1	0.6300	0
+1285.7891	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1286.4395	0.0000	stim_present_ccw_ver	8	ATX	1	9	688	1	0	1	1	0.6560	0
+1287.0664	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1287.6484	0.0000	stim_absent	12	ATX	1	9	689	0	2	-1	1	n/a	0
+1289.6230	0.0000	stim_present_cw_ver	10	ATX	1	9	690	0	1	1	1	0.6050	0
+1290.1992	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1290.8223	0.0000	stim_present_ccw_ver	8	ATX	1	9	691	1	0	1	1	0.5800	0
+1291.3750	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1292.0059	0.0000	stim_present_ccw_ver	8	ATX	1	9	692	1	0	1	1	0.5800	0
+1292.5566	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1293.2148	0.0000	stim_present_ccw_hor	9	ATX	1	9	693	0	0	0	1	0.7800	0
+1293.9668	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1294.5742	0.0000	stim_absent	12	ATX	1	9	694	1	2	-1	1	n/a	0
+1296.6074	0.0000	stim_absent	12	ATX	1	9	695	0	2	-1	1	n/a	0
+1298.5664	0.0000	stim_present_cw_ver	10	ATX	1	9	696	0	1	1	1	0.6550	0
+1299.1914	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1299.7754	0.0000	stim_absent	12	ATX	1	9	697	1	2	-1	1	n/a	0
+1301.8164	0.0000	stim_absent	12	ATX	1	9	698	0	2	-1	1	n/a	0
+1303.8086	0.0000	stim_present_ccw_ver	8	ATX	1	9	699	1	0	1	1	0.6550	0
+1304.4336	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1305.0996	0.0000	stim_absent	12	ATX	1	9	700	0	2	-1	1	n/a	0
+1307.1348	0.0000	stim_absent	12	ATX	1	9	701	0	2	-1	1	n/a	0
+1309.1426	0.0000	stim_absent	12	ATX	1	9	702	0	2	-1	1	n/a	0
+1311.1504	0.0000	stim_present_ccw_hor	9	ATX	1	9	703	0	0	0	1	1.0390	0
+1312.1602	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1312.7930	0.0000	stim_present_ccw_ver	8	ATX	1	9	704	1	0	0	0	1.1300	0
+1313.8945	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1314.5176	0.0000	stim_present_ccw_hor	9	ATX	1	9	705	0	0	0	1	0.5810	0
+1315.0684	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1315.6523	0.0000	stim_present_cw_hor	11	ATX	1	9	706	1	1	0	1	1.0300	0
+1316.6523	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1317.2852	0.0000	stim_present_cw_ver	10	ATX	1	9	707	0	1	0	0	0.6550	0
+1317.9102	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1318.5605	0.0000	stim_present_cw_hor	11	ATX	1	9	708	1	1	0	1	0.7300	0
+1319.2617	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1319.8438	0.0000	stim_absent	12	ATX	1	9	709	0	2	-1	1	n/a	0
+1321.8281	0.0000	stim_present_cw_hor	11	ATX	1	9	710	1	1	1	0	0.7550	0
+1322.5527	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1323.1621	0.0000	stim_present_cw_hor	11	ATX	1	9	711	1	1	0	1	0.5890	0
+1323.7207	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1324.3281	0.0000	stim_present_ccw_ver	8	ATX	1	9	712	1	0	1	1	0.7300	0
+1325.0293	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1325.6113	0.0000	stim_present_ccw_hor	9	ATX	1	9	713	0	0	1	0	0.7810	0
+1326.3613	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1326.9863	0.0000	stim_present_ccw_ver	8	ATX	1	9	714	1	0	0	0	0.6050	0
+1327.5625	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1328.1699	0.0000	stim_absent	12	ATX	1	9	715	1	2	-1	1	n/a	0
+1330.1543	0.0000	stim_present_cw_hor	11	ATX	1	9	716	1	1	0	1	0.7300	0
+1330.8535	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1331.4629	0.0000	stim_present_ccw_ver	8	ATX	1	9	717	1	0	1	1	0.7800	0
+1332.2129	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1332.7949	0.0000	stim_absent	12	ATX	1	9	718	0	2	-1	1	n/a	0
+1334.8047	0.0000	stim_absent	12	ATX	1	9	719	0	2	-1	1	n/a	0
+1336.7871	0.0000	stim_present_cw_ver	10	ATX	1	9	720	0	1	1	1	0.7550	0
+1337.5137	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1338.0957	0.0000	stim_absent	12	ATX	1	9	721	0	2	-1	1	n/a	0
+1340.0547	0.0000	stim_present_cw_hor	11	ATX	1	9	722	1	1	0	1	0.6300	0
+1340.6562	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1341.2383	0.0000	stim_present_ccw_hor	9	ATX	1	9	723	0	0	0	1	0.6560	0
+1341.8633	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1342.4219	0.0000	stim_absent	12	ATX	1	9	724	1	2	-1	1	n/a	0
+1344.4297	0.0000	stim_present_cw_ver	10	ATX	1	9	725	0	1	1	1	0.7800	0
+1345.1816	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1345.7891	0.0000	stim_present_ccw_ver	8	ATX	1	9	726	1	0	1	1	0.7050	0
+1346.4648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1347.0977	0.0000	stim_present_ccw_ver	8	ATX	1	9	727	1	0	1	1	0.5810	0
+1347.6484	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1348.2812	0.0000	stim_absent	12	ATX	1	9	728	1	2	-1	1	n/a	0
+1350.2402	0.0000	stim_present_ccw_ver	8	ATX	1	9	729	1	0	1	1	0.5800	0
+1350.7910	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1351.3477	0.0000	stim_present_ccw_hor	9	ATX	1	9	730	0	0	0	1	0.7550	0
+1352.0742	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1352.6562	0.0000	stim_absent	12	ATX	1	9	731	1	2	-1	1	n/a	0
+1354.6152	0.0000	stim_absent	12	ATX	1	9	732	0	2	-1	1	n/a	0
+1356.6230	0.0000	stim_present_ccw_ver	8	ATX	1	9	733	1	0	1	1	0.7560	0
+1357.3496	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1357.9824	0.0000	stim_present_ccw_ver	8	ATX	1	9	734	1	0	0	0	0.9050	0
+1358.8574	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1359.4902	0.0000	stim_absent	12	ATX	1	9	735	1	2	-1	1	n/a	0
+1361.5156	0.0000	stim_absent	12	ATX	1	9	736	1	2	-1	1	n/a	1
+1363.4746	0.0000	stim_present_cw_hor	11	ATX	1	9	737	1	1	0	1	0.6810	1
+1364.1250	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1364.7832	0.0000	stim_absent	12	ATX	1	9	738	0	2	-1	1	n/a	0
+1366.7676	0.0000	stim_present_ccw_hor	9	ATX	1	9	739	0	0	0	1	0.7300	0
+1367.4688	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1368.0508	0.0000	stim_present_cw_hor	11	ATX	1	9	740	1	1	0	1	0.7800	0
+1368.8008	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1369.3594	0.0000	stim_present_ccw_hor	9	ATX	1	9	741	0	0	0	1	0.6560	0
+1369.9844	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1370.5430	0.0000	stim_present_cw_hor	11	ATX	1	9	742	1	1	0	1	0.6050	0
+1371.1191	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1371.6758	0.0000	stim_absent	12	ATX	1	9	743	0	2	-1	1	n/a	0
+1373.6855	0.0000	stim_absent	12	ATX	1	9	744	1	2	-1	1	n/a	0
+1375.6680	0.0000	stim_present_cw_ver	10	ATX	1	9	745	0	1	1	1	0.6050	1
+1376.2441	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1376.8926	0.0000	stim_absent	12	ATX	1	9	746	0	2	-1	1	n/a	0
+1378.8770	0.0000	stim_present_cw_hor	11	ATX	1	9	747	1	1	0	1	0.6800	0
+1379.5273	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1380.1602	0.0000	stim_present_cw_hor	11	ATX	1	9	748	1	1	0	1	0.7550	0
+1380.8867	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1381.5527	0.0000	stim_present_cw_hor	11	ATX	1	9	749	1	1	0	1	0.5550	0
+1382.0781	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1382.6934	0.0000	stim_absent	12	ATX	1	9	750	1	2	-1	1	n/a	0
+1384.7285	0.0000	stim_absent	12	ATX	1	9	751	1	2	-1	1	n/a	0
+1386.7109	0.0000	stim_absent	12	ATX	1	9	752	0	2	-1	1	n/a	0
+1388.6875	0.0000	stim_present_cw_ver	10	ATX	1	9	753	0	1	1	1	0.7310	0
+1389.3867	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1389.9707	0.0000	stim_present_cw_hor	11	ATX	1	9	754	1	1	0	1	0.6550	0
+1390.5957	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1391.1543	0.0000	stim_present_ccw_hor	9	ATX	1	9	755	0	0	1	0	0.9060	0
+1392.0293	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1392.6289	0.0000	stim_absent	12	ATX	1	9	756	0	2	-1	1	n/a	0
+1394.6133	0.0000	stim_present_ccw_hor	9	ATX	1	9	757	0	0	1	0	0.8800	0
+1395.4629	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1396.0879	0.0000	stim_present_ccw_ver	8	ATX	1	9	758	1	0	1	1	0.7560	0
+1396.8125	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1397.4707	0.0000	stim_present_ccw_ver	8	ATX	1	9	759	1	0	0	0	0.6050	0
+1398.0469	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1398.6543	0.0000	stim_present_ccw_hor	9	ATX	1	9	760	0	0	0	1	0.6300	0
+1399.2559	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1399.8887	0.0000	stim_present_cw_hor	11	ATX	1	9	761	1	1	0	1	0.9560	0
+1400.8145	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1401.4219	0.0000	stim_present_cw_hor	11	ATX	1	9	762	1	1	0	1	0.5810	0
+1401.9727	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1402.6309	0.0000	stim_present_ccw_ver	8	ATX	1	9	763	1	0	1	1	0.7300	0
+1403.3301	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1403.9805	0.0000	stim_present_cw_ver	10	ATX	1	9	764	0	1	1	1	0.8810	0
+1404.8320	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1405.4648	0.0000	stim_present_ccw_hor	9	ATX	1	9	765	0	0	1	0	0.7310	0
+1406.1641	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1406.7715	0.0000	stim_present_cw_hor	11	ATX	1	9	766	1	1	1	0	0.6550	0
+1407.3984	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1411.3066	0.0000	stim_present_ccw_hor	9	ATX	1	10	767	0	0	1	0	0.6650	0
+1411.9414	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1412.5723	0.0000	stim_present_ccw_ver	8	ATX	1	10	768	1	0	1	1	0.6550	0
+1413.1992	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1413.8574	0.0000	stim_present_cw_ver	10	ATX	1	10	769	0	1	1	1	0.6060	0
+1414.4316	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1415.0898	0.0000	stim_present_ccw_hor	9	ATX	1	10	770	0	0	0	1	0.9060	0
+1415.9668	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1416.5742	0.0000	stim_present_ccw_hor	9	ATX	1	10	771	0	0	0	1	0.6790	0
+1417.2246	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1417.8574	0.0000	stim_absent	12	ATX	1	10	772	0	2	-1	1	n/a	0
+1419.8652	0.0000	stim_absent	12	ATX	1	10	773	0	2	-1	1	n/a	0
+1421.9238	0.0000	stim_present_cw_hor	11	ATX	1	10	774	1	1	0	1	0.8060	0
+1422.7012	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1423.3086	0.0000	stim_present_ccw_ver	8	ATX	1	10	775	1	0	1	1	0.6800	0
+1423.9590	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1424.5918	0.0000	stim_present_cw_hor	11	ATX	1	10	776	1	1	0	1	0.7140	0
+1425.2754	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1425.8594	0.0000	stim_absent	12	ATX	1	10	777	1	2	-1	1	n/a	0
+1427.8926	0.0000	stim_present_cw_ver	10	ATX	1	10	778	0	1	1	1	0.6560	0
+1428.5176	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1429.1250	0.0000	stim_present_cw_hor	11	ATX	1	10	779	1	1	1	0	0.9140	0
+1430.0098	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1430.5684	0.0000	stim_present_cw_ver	10	ATX	1	10	780	0	1	1	1	0.6390	0
+1431.1758	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1431.8340	0.0000	stim_present_cw_hor	11	ATX	1	10	781	1	1	0	1	0.5800	0
+1432.3848	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1433.0430	0.0000	stim_present_ccw_ver	8	ATX	1	10	782	1	0	1	1	0.6390	0
+1433.6523	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1434.2852	0.0000	stim_present_ccw_hor	9	ATX	1	10	783	0	0	0	1	0.8390	0
+1435.0938	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1435.7520	0.0000	stim_present_cw_hor	11	ATX	1	10	784	1	1	1	0	0.5880	0
+1436.3105	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1436.8926	0.0000	stim_present_ccw_ver	8	ATX	1	10	785	1	0	1	1	0.5810	0
+1437.4434	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1438.0273	0.0000	stim_present_cw_ver	10	ATX	1	10	786	0	1	1	1	0.9380	0
+1438.9355	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1439.5684	0.0000	stim_absent	12	ATX	1	10	787	0	2	-1	1	n/a	0
+1441.5273	0.0000	stim_present_ccw_hor	9	ATX	1	10	788	0	0	1	0	0.6390	0
+1442.1367	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1442.6934	0.0000	stim_present_ccw_hor	9	ATX	1	10	789	0	0	0	1	0.8390	0
+1443.5039	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1444.1602	0.0000	stim_absent	12	ATX	1	10	790	1	2	-1	1	n/a	1
+1446.2188	0.0000	stim_present_cw_ver	10	ATX	1	10	791	0	1	1	1	0.5800	0
+1446.7695	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1447.4023	0.0000	stim_present_ccw_ver	8	ATX	1	10	792	1	0	1	1	0.6300	0
+1448.0039	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1448.6367	0.0000	stim_present_cw_hor	11	ATX	1	10	793	1	1	0	1	0.8640	0
+1449.4707	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1450.1289	0.0000	stim_present_cw_ver	10	ATX	1	10	794	0	1	0	0	0.8390	0
+1450.9375	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1451.5195	0.0000	stim_absent	12	ATX	1	10	795	0	2	-1	1	n/a	0
+1453.5039	0.0000	stim_present_ccw_ver	8	ATX	1	10	796	1	0	1	1	0.6390	0
+1454.1133	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1454.6953	0.0000	stim_present_ccw_hor	9	ATX	1	10	797	0	0	0	1	0.7890	0
+1455.4551	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1456.0625	0.0000	stim_present_ccw_hor	9	ATX	1	10	798	0	0	0	1	0.6390	0
+1456.6719	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1457.3047	0.0000	stim_present_cw_ver	10	ATX	1	10	799	0	1	0	0	0.6810	0
+1457.9551	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1458.5801	0.0000	stim_present_ccw_ver	8	ATX	1	10	800	1	0	1	1	0.8140	0
+1459.3633	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1459.9883	0.0000	stim_present_ccw_hor	9	ATX	1	10	801	0	0	0	1	1.3390	0
+1461.2969	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1461.9062	0.0000	stim_absent	12	ATX	1	10	802	1	2	-1	1	n/a	0
+1463.8887	0.0000	stim_absent	12	ATX	1	10	803	0	2	-1	1	n/a	0
+1465.8730	0.0000	stim_present_cw_ver	10	ATX	1	10	804	0	1	1	1	0.8630	0
+1466.7070	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1467.2637	0.0000	stim_present_ccw_ver	8	ATX	1	10	805	1	0	1	1	0.6380	0
+1467.8730	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1468.4805	0.0000	stim_present_ccw_hor	9	ATX	1	10	806	0	0	0	1	0.6630	0
+1469.1152	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1469.7734	0.0000	stim_present_cw_ver	10	ATX	1	10	807	0	1	1	1	0.6640	0
+1470.4062	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1471.0156	0.0000	stim_present_cw_ver	10	ATX	1	10	808	0	1	0	0	0.6890	0
+1471.6738	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1472.2656	0.0000	stim_absent	12	ATX	1	10	809	0	2	-1	1	n/a	0
+1474.2734	0.0000	stim_absent	12	ATX	1	10	810	1	2	-1	1	n/a	0
+1476.3496	0.0000	stim_present_ccw_hor	9	ATX	1	10	811	0	0	1	0	0.9130	0
+1477.2324	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1477.8398	0.0000	stim_present_ccw_hor	9	ATX	1	10	812	0	0	0	1	0.6060	0
+1478.4160	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1479.0488	0.0000	stim_present_ccw_ver	8	ATX	1	10	813	1	0	1	1	0.6650	0
+1479.6836	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1480.3164	0.0000	stim_absent	12	ATX	1	10	814	1	2	-1	1	n/a	0
+1482.2988	0.0000	stim_absent	12	ATX	1	10	815	1	2	-1	1	n/a	0
+1484.3086	0.0000	stim_absent	12	ATX	1	10	816	1	2	-1	1	n/a	0
+1486.2910	0.0000	stim_present_cw_ver	10	ATX	1	10	817	0	1	1	1	0.6810	0
+1486.9434	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1487.5254	0.0000	stim_absent	12	ATX	1	10	818	1	2	-1	1	n/a	0
+1489.5332	0.0000	stim_absent	12	ATX	1	10	819	0	2	-1	1	n/a	0
+1491.5918	0.0000	stim_present_cw_ver	10	ATX	1	10	820	0	1	1	1	0.6640	0
+1492.2266	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1492.8848	0.0000	stim_present_cw_ver	10	ATX	1	10	821	0	1	1	1	0.6390	0
+1493.4941	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1494.0762	0.0000	stim_present_ccw_ver	8	ATX	1	10	822	1	0	1	1	0.8060	0
+1494.8516	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1495.4590	0.0000	stim_present_cw_hor	11	ATX	1	10	823	1	1	0	1	0.6380	0
+1496.0684	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1496.6270	0.0000	stim_absent	12	ATX	1	10	824	0	2	-1	1	n/a	0
+1498.5859	0.0000	stim_present_cw_hor	11	ATX	1	10	825	1	1	1	0	0.6130	0
+1499.1699	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1499.7520	0.0000	stim_absent	12	ATX	1	10	826	0	2	-1	1	n/a	0
+1501.7598	0.0000	stim_present_cw_hor	11	ATX	1	10	827	1	1	0	1	0.8630	0
+1502.5938	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1503.1699	0.0000	stim_absent	12	ATX	1	10	828	0	2	-1	1	n/a	0
+1505.1523	0.0000	stim_absent	12	ATX	1	10	829	1	2	-1	1	n/a	0
+1507.1113	0.0000	stim_present_cw_ver	10	ATX	1	10	830	0	1	1	1	0.8640	0
+1507.9453	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1508.5273	0.0000	stim_absent	12	ATX	1	10	831	1	2	-1	1	n/a	0
+1510.5625	0.0000	stim_present_ccw_hor	9	ATX	1	10	832	0	0	0	1	0.9140	0
+1511.4453	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1512.1035	0.0000	stim_present_ccw_ver	8	ATX	1	10	833	1	0	1	1	0.9390	0
+1513.0137	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1513.6465	0.0000	stim_absent	12	ATX	1	10	834	0	2	-1	1	n/a	0
+1515.6035	0.0000	stim_present_cw_hor	11	ATX	1	10	835	1	1	0	1	0.8640	0
+1516.4375	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1517.0703	0.0000	stim_present_ccw_hor	9	ATX	1	10	836	0	0	0	1	0.6640	0
+1517.7051	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1518.3125	0.0000	stim_present_ccw_ver	8	ATX	1	10	837	1	0	1	1	0.8310	0
+1519.1133	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1519.6973	0.0000	stim_absent	12	ATX	1	10	838	0	2	-1	1	n/a	0
+1521.6543	0.0000	stim_absent	12	ATX	1	10	839	0	2	-1	1	n/a	0
+1523.6641	0.0000	stim_present_cw_hor	11	ATX	1	10	840	1	1	1	0	0.6380	0
+1524.2734	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1524.8555	0.0000	stim_present_ccw_ver	8	ATX	1	10	841	1	0	1	1	0.5890	0
+1525.4141	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1525.9727	0.0000	stim_present_cw_hor	11	ATX	1	10	842	1	1	0	1	0.8140	0
+1526.7559	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1527.3887	0.0000	stim_absent	12	ATX	1	10	843	1	2	-1	1	n/a	0
+1529.3730	0.0000	stim_absent	12	ATX	1	10	844	1	2	-1	1	n/a	0
+1531.3574	0.0000	stim_present_cw_hor	11	ATX	1	10	845	1	1	1	0	0.6390	0
+1531.9648	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1532.5234	0.0000	stim_absent	12	ATX	1	10	846	0	2	-1	1	n/a	0
+1534.5312	0.0000	stim_present_cw_hor	11	ATX	1	10	847	1	1	0	1	0.9130	0
+1535.4160	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1535.9980	0.0000	stim_absent	12	ATX	1	10	848	0	2	-1	1	n/a	0
+1537.9668	0.0000	stim_absent	12	ATX	1	10	849	0	2	-1	1	n/a	0
+1540.0078	0.0000	stim_present_cw_hor	11	ATX	1	10	850	1	1	1	0	0.6640	0
+1540.6426	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1543.1016	0.0000	stim_present_cw_ver	10	ATX	1	11	851	0	1	1	1	0.6390	0
+1543.7090	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1544.3418	0.0000	stim_absent	12	ATX	1	11	852	0	2	-1	1	n/a	0
+1546.3516	0.0000	stim_absent	12	ATX	1	11	853	1	2	-1	1	n/a	0
+1548.4082	0.0000	stim_present_ccw_ver	8	ATX	1	11	854	1	0	1	1	0.6380	0
+1549.0176	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1549.6523	0.0000	stim_absent	12	ATX	1	11	855	0	2	-1	1	n/a	0
+1551.6777	0.0000	stim_present_cw_hor	11	ATX	1	11	856	1	1	0	1	0.7380	0
+1552.3867	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1552.9688	0.0000	stim_present_ccw_ver	8	ATX	1	11	857	1	0	1	1	0.6140	0
+1553.5527	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1554.1348	0.0000	stim_present_ccw_ver	8	ATX	1	11	858	1	0	1	1	0.6140	0
+1554.7188	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1555.3105	0.0000	stim_present_cw_ver	10	ATX	1	11	859	0	1	1	1	0.5890	0
+1555.8711	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1556.5098	0.0000	stim_present_ccw_hor	9	ATX	1	11	860	0	0	0	1	0.6640	0
+1557.1445	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1557.7852	0.0000	stim_present_cw_ver	10	ATX	1	11	861	0	1	1	1	0.5390	0
+1558.2949	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1558.9531	0.0000	stim_present_ccw_ver	8	ATX	1	11	862	1	0	1	1	0.6140	0
+1559.5371	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1560.1777	0.0000	stim_present_ccw_ver	8	ATX	1	11	863	1	0	1	1	0.5130	0
+1560.6621	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1561.2773	0.0000	stim_present_ccw_ver	8	ATX	1	11	864	1	0	1	1	0.5390	0
+1561.7871	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1562.4453	0.0000	stim_absent	12	ATX	1	11	865	0	2	-1	1	n/a	0
+1564.4629	0.0000	stim_present_ccw_hor	9	ATX	1	11	866	0	0	0	1	0.7380	0
+1565.1719	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1565.7793	0.0000	stim_present_cw_ver	10	ATX	1	11	867	0	1	1	1	0.6390	0
+1566.3887	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1566.9551	0.0000	stim_absent	12	ATX	1	11	868	1	2	-1	1	n/a	0
+1568.9043	0.0000	stim_absent	12	ATX	1	11	869	1	2	-1	1	n/a	0
+1570.9375	0.0000	stim_present_ccw_ver	8	ATX	1	11	870	1	0	1	1	0.5880	0
+1571.4961	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1572.1543	0.0000	stim_present_ccw_hor	9	ATX	1	11	871	0	0	0	1	0.6380	0
+1572.7637	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1573.3789	0.0000	stim_absent	12	ATX	1	11	872	0	2	-1	1	n/a	0
+1575.3965	0.0000	stim_absent	12	ATX	1	11	873	1	2	-1	1	n/a	0
+1577.3789	0.0000	stim_present_ccw_ver	8	ATX	1	11	874	1	0	1	1	0.5630	0
+1577.9141	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1578.5703	0.0000	stim_present_ccw_hor	9	ATX	1	11	875	0	0	0	1	0.6380	0
+1579.1797	0.0000	S 16	16	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1579.8125	0.0000	stim_absent	12	ATX	1	11	876	0	2	-1	1	n/a	0
+1581.7969	0.0000	stim_present_ccw_ver	8	ATX	1	11	877	1	0	1	1	0.5380	0
+1582.3047	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1582.9375	0.0000	stim_present_cw_ver	10	ATX	1	11	878	0	1	1	1	0.5380	0
+1583.4473	0.0000	S 17	17	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1584.1797	0.0000	stim_absent	12	ATX	1	11	879	1	2	-1	1	n/a	0
+1591.1934	0.0000	S 126	126	ATX	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a

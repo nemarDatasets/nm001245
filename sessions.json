@@ -1,0 +1,61 @@
+{
+  "drug_code": {
+    "Description": "Pharmacological crossover condition code for the session (unblinded from drug_order.xlsx)",
+    "Levels": {
+      "PLC": "Placebo (pill 1 = placebo at -4h, pill 2 = placebo at -2h; labeled PCB in upstream tables)",
+      "DNP": "Donepezil 5 mg (pill 1 = donepezil 5 mg at -4h, pill 2 = placebo at -2h)",
+      "ATX": "Atomoxetine 40 mg (pill 1 = placebo at -4h, pill 2 = atomoxetine 40 mg at -2h)"
+    }
+  },
+  "drug_condition": {
+    "Description": "Full pharmacological substance and oral dose administered"
+  },
+  "heart_rate_t0": {
+    "Description": "Resting heart rate before pill 1 intake (t0)",
+    "Units": "bpm"
+  },
+  "systolic_bp_t0": {
+    "Description": "Systolic blood pressure before pill 1 intake (t0)",
+    "Units": "mmHg"
+  },
+  "diastolic_bp_t0": {
+    "Description": "Diastolic blood pressure before pill 1 intake (t0)",
+    "Units": "mmHg"
+  },
+  "heart_rate_t1": {
+    "Description": "Heart rate prior to behavioral/EEG task onset (+4h after pill 1, t1)",
+    "Units": "bpm"
+  },
+  "systolic_bp_t1": {
+    "Description": "Systolic blood pressure prior to behavioral/EEG task onset (+4h, t1)",
+    "Units": "mmHg"
+  },
+  "diastolic_bp_t1": {
+    "Description": "Diastolic blood pressure prior to behavioral/EEG task onset (+4h, t1)",
+    "Units": "mmHg"
+  },
+  "heart_rate_t2": {
+    "Description": "Heart rate at end of experimental session (+7h after pill 1, t2)",
+    "Units": "bpm"
+  },
+  "systolic_bp_t2": {
+    "Description": "Systolic blood pressure at end of experimental session (+7h, t2)",
+    "Units": "mmHg"
+  },
+  "diastolic_bp_t2": {
+    "Description": "Diastolic blood pressure at end of experimental session (+7h, t2)",
+    "Units": "mmHg"
+  },
+  "min_pupil_baseline": {
+    "Description": "Minimum baseline pupil size during final 5 s of 15 s bright screen pre-task assessment",
+    "Units": "arbitrary EyeLink pupil area units"
+  },
+  "max_pupil_baseline": {
+    "Description": "Maximum baseline pupil size during final 5 s of 15 s dark screen pre-task assessment",
+    "Units": "arbitrary EyeLink pupil area units"
+  },
+  "pupil_range_baseline": {
+    "Description": "Dynamic baseline pupil range (max_pupil_baseline - min_pupil_baseline)",
+    "Units": "arbitrary EyeLink pupil area units"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "TaskName": "localizer",
+  "TaskDescription": "Visual Gabor tilt discrimination localizer task (full-opacity CW/CCW Gabor tilted +/-2 deg from diagonal on 2/3 of trials vs dynamic noise catch trials on 1/3 of trials; report horizontal 'S' vs vertical 'K').",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "EEGReference": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 512.0,
+  "EEGChannelCount": 66,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 2,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "AntiAliasingFilter": {
+      "LowCutoffFrequencyHz": 0.0,
+      "HighCutoffFrequencyHz": 104.0,
+      "Description": "BioSemi ActiveTwo DC-coupled 5th-order sinc anti-aliasing filter (-3 dB at 1/5th of 512 Hz)"
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 1447.0,
+  "InstitutionName": "University of Amsterdam"
+}

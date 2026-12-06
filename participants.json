@@ -1,0 +1,30 @@
+{
+  "sex": {
+    "Description": "Participant biological sex (all recruited participants were male per Nuiten et al., 2026)",
+    "Levels": {
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Participant age in years (individual ages not tabulated upstream; cohort range 18-30 years)",
+    "Units": "years"
+  },
+  "weight_kg": {
+    "Description": "Body mass measured at baseline",
+    "Units": "kg"
+  },
+  "height_cm": {
+    "Description": "Standing body height ('length' in upstream physiological table)",
+    "Units": "cm"
+  },
+  "bmi": {
+    "Description": "Body mass index",
+    "Units": "kg/m^2"
+  },
+  "treatment_order_group": {
+    "Description": "Counterbalanced crossover drug-sequence group code (A-F) from drug_order.xlsx"
+  },
+  "drug_sequence": {
+    "Description": "Chronological pharmacological order across ses-01, ses-02, and ses-03"
+  }
+}

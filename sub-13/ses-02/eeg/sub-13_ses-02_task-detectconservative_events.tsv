@@ -1,0 +1,1027 @@
+onset	duration	trial_type	trigger_code	drug_code	block	miniblock	trial_nr	stimulus_present	orientation	response	correct	response_time	fix_lost
+45.6230	0.0000	S 126	126	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+103.8281	0.0000	stim_present_cw	9	DNP	0	0	0	1	1	1	1	1.1006	0
+104.8965	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+105.5117	0.0000	stim_absent	10	DNP	0	0	1	0	1	1	0	1.1005	0
+106.5801	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+106.6133	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+107.6113	0.0000	stim_absent	10	DNP	0	0	2	0	0	1	0	1.0338	0
+108.6133	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+108.6465	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+109.5938	0.0000	stim_present_cw	9	DNP	0	0	3	1	1	0	0	1.2669	0
+110.8281	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+111.4453	0.0000	stim_present_ccw	8	DNP	0	0	4	1	0	1	1	1.1002	0
+112.5117	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+113.0938	0.0000	stim_absent	10	DNP	0	0	5	0	1	0	1	1.2656	0
+114.3281	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+114.9453	0.0000	stim_present_ccw	8	DNP	0	0	6	1	0	0	0	1.1669	0
+116.0781	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+116.6602	0.0000	stim_absent	10	DNP	0	0	7	0	1	1	0	1.2668	0
+117.8945	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+117.9297	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+118.8770	0.0000	stim_present_ccw	8	DNP	0	0	8	1	0	0	0	1.2669	0
+120.1113	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+120.6777	0.0000	stim_absent	10	DNP	0	0	9	0	1	1	0	1.3335	0
+121.9785	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+122.0117	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+122.9609	0.0000	stim_absent	10	DNP	0	0	10	0	1	0	1	1.3004	0
+124.2285	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+124.8105	0.0000	stim_present_ccw	8	DNP	0	0	11	1	0	1	1	1.2002	0
+125.9785	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+126.5273	0.0000	stim_absent	10	DNP	0	0	12	0	0	0	1	1.1999	0
+127.6953	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+128.3105	0.0000	stim_absent	10	DNP	0	0	13	0	1	0	1	1.2001	0
+129.4785	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+130.0605	0.0000	stim_present_cw	9	DNP	0	0	14	1	1	1	1	1.0342	0
+131.0625	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+131.6445	0.0000	stim_present_cw	9	DNP	0	0	15	1	1	1	1	1.2667	0
+132.8789	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+133.4277	0.0000	stim_present_ccw	8	DNP	0	0	16	1	0	1	1	1.2002	0
+134.5957	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+135.2109	0.0000	stim_present_ccw	8	DNP	0	0	17	1	0	-1	-1	1.4334	0
+136.6445	0.0000	S 33	33	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+137.3770	0.0000	stim_absent	10	DNP	0	0	18	0	1	1	0	1.0000	0
+138.3457	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+138.3789	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+139.3262	0.0000	stim_present_ccw	8	DNP	0	0	19	1	0	1	1	1.1671	0
+140.4609	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+141.0430	0.0000	stim_present_cw	9	DNP	0	0	20	1	1	0	0	1.1339	0
+142.1445	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+142.6934	0.0000	stim_absent	10	DNP	0	0	21	0	0	1	0	1.2672	0
+143.9277	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+143.9609	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+144.9102	0.0000	stim_present_cw	9	DNP	0	0	22	1	1	1	1	1.1005	0
+145.9785	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+146.5430	0.0000	stim_absent	10	DNP	0	0	23	0	0	0	1	1.1665	0
+147.6777	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+148.2598	0.0000	stim_absent	10	DNP	0	0	24	0	0	1	0	1.0668	0
+149.2949	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+149.3281	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+150.2773	0.0000	stim_present_ccw	8	DNP	0	0	25	1	0	0	0	1.1334	0
+151.3789	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+151.9941	0.0000	stim_absent	10	DNP	0	0	26	0	0	0	1	1.2337	0
+153.1953	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+153.7266	0.0000	stim_present_cw	9	DNP	0	0	27	1	1	0	0	1.1668	0
+154.8613	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+155.4434	0.0000	stim_present_ccw	8	DNP	0	0	28	1	0	0	0	1.2670	0
+156.6777	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+157.2930	0.0000	stim_absent	10	DNP	0	0	29	0	0	0	1	1.0666	0
+158.3281	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+158.9434	0.0000	stim_absent	10	DNP	0	0	30	0	1	1	0	1.0672	0
+159.9785	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+160.0117	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+160.9609	0.0000	stim_present_ccw	8	DNP	0	0	31	1	0	1	1	1.0335	0
+161.9609	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+162.5430	0.0000	stim_present_cw	9	DNP	0	0	32	1	1	1	1	1.3336	0
+163.8457	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+164.3926	0.0000	stim_absent	10	DNP	0	0	33	0	1	0	1	1.0667	0
+165.4277	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+165.9941	0.0000	stim_absent	10	DNP	0	0	34	0	1	0	1	1.1336	0
+167.0938	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+167.6426	0.0000	stim_present_ccw	8	DNP	0	0	35	1	0	1	1	1.1000	0
+168.7109	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+169.2441	0.0000	stim_absent	10	DNP	0	0	36	0	1	0	1	1.1335	0
+170.3438	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+170.9590	0.0000	stim_absent	10	DNP	0	0	37	0	0	0	1	1.1334	0
+172.0605	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+172.6758	0.0000	stim_absent	10	DNP	0	0	38	0	0	0	1	1.3002	0
+173.9453	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+174.5273	0.0000	stim_present_cw	9	DNP	0	0	39	1	1	1	1	0.9998	0
+175.4941	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+176.0430	0.0000	stim_present_ccw	8	DNP	0	0	40	1	0	1	1	1.0667	0
+177.0781	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+177.6934	0.0000	stim_absent	10	DNP	0	0	41	0	0	0	1	1.0335	0
+178.6953	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+179.2773	0.0000	stim_present_ccw	8	DNP	0	0	42	1	0	0	0	1.1667	0
+180.4102	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+180.9434	0.0000	stim_present_ccw	8	DNP	0	0	43	1	0	0	0	1.1671	0
+182.0781	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+182.6602	0.0000	stim_present_cw	9	DNP	0	0	44	1	1	1	1	0.9671	0
+183.5938	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+184.1758	0.0000	stim_present_ccw	8	DNP	0	0	45	1	0	1	1	1.0332	0
+185.1777	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+185.7090	0.0000	stim_absent	10	DNP	0	0	46	0	1	0	1	1.2336	0
+186.9102	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+187.4922	0.0000	stim_present_cw	9	DNP	0	0	47	1	1	1	1	1.1001	0
+188.5605	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+189.1426	0.0000	stim_present_cw	9	DNP	0	0	48	1	1	1	1	1.0335	0
+190.1445	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+190.6934	0.0000	stim_present_ccw	8	DNP	0	0	49	1	0	0	0	1.1338	0
+191.7949	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+192.3594	0.0000	stim_absent	10	DNP	0	0	50	0	1	0	1	1.2336	0
+193.5605	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+194.1602	0.0000	stim_present_ccw	8	DNP	0	0	51	1	0	1	1	1.0671	0
+195.1934	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+195.8105	0.0000	stim_absent	10	DNP	0	0	52	0	0	1	0	1.2667	0
+197.0449	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+197.0781	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+198.0273	0.0000	stim_absent	10	DNP	0	0	53	0	1	0	1	1.0335	0
+199.0273	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+199.6270	0.0000	stim_absent	10	DNP	0	0	54	0	0	0	1	1.3335	0
+200.9277	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+201.4766	0.0000	stim_absent	10	DNP	0	0	55	0	1	0	1	1.1335	0
+202.5781	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+203.1270	0.0000	stim_present_ccw	8	DNP	0	0	56	1	0	1	1	0.9667	0
+204.0605	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+204.6602	0.0000	stim_present_cw	9	DNP	0	0	57	1	1	1	1	1.0998	1
+205.7266	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+206.3086	0.0000	stim_absent	10	DNP	0	0	58	0	0	1	0	0.9004	0
+207.1777	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+207.2109	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+208.1426	0.0000	stim_present_ccw	8	DNP	0	0	59	1	0	0	0	0.8337	1
+208.9434	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+209.5430	0.0000	stim_absent	10	DNP	0	0	60	0	1	-1	-1	n/a	1
+210.9766	0.0000	S 33	33	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+211.7090	0.0000	stim_present_ccw	8	DNP	0	0	61	1	0	1	1	0.8334	0
+212.5098	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+213.0918	0.0000	stim_present_cw	9	DNP	0	0	62	1	1	1	1	1.1674	0
+214.2285	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+214.8086	0.0000	stim_absent	10	DNP	0	0	63	0	1	0	1	0.9670	0
+215.7441	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+216.3418	0.0000	stim_absent	10	DNP	0	0	64	0	0	0	1	1.0338	0
+217.3438	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+217.9434	0.0000	stim_present_ccw	8	DNP	0	0	65	1	0	1	1	1.0001	0
+218.9102	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+219.5254	0.0000	stim_present_cw	9	DNP	0	0	66	1	1	1	1	1.1333	1
+220.6270	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+221.2422	0.0000	stim_absent	10	DNP	0	0	67	0	1	0	1	0.8337	0
+222.0449	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+222.6270	0.0000	stim_present_ccw	8	DNP	0	0	68	1	0	0	0	1.1672	0
+223.7617	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+224.2930	0.0000	stim_present_ccw	8	DNP	0	0	69	1	0	0	0	1.1337	0
+225.3945	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+225.9590	0.0000	stim_present_ccw	8	DNP	0	0	70	1	0	0	0	1.1004	0
+227.0273	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+227.6270	0.0000	stim_present_cw	9	DNP	0	0	71	1	1	0	0	1.2335	0
+228.8281	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+229.4102	0.0000	stim_absent	10	DNP	0	0	72	0	0	0	1	1.1001	0
+230.4766	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+231.0586	0.0000	stim_absent	10	DNP	0	0	73	0	0	0	1	1.3329	0
+232.3613	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+232.9258	0.0000	stim_present_cw	9	DNP	0	0	74	1	1	1	1	0.9667	0
+233.8594	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+234.4434	0.0000	stim_present_ccw	8	DNP	0	0	75	1	0	1	1	1.1670	0
+235.5762	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+236.1582	0.0000	stim_absent	10	DNP	0	0	76	0	0	0	1	1.0669	0
+237.1934	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+237.7598	0.0000	stim_present_cw	9	DNP	0	0	77	1	1	1	1	1.0335	0
+238.7598	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+239.3418	0.0000	stim_absent	10	DNP	0	0	78	0	0	0	1	1.0336	0
+240.3438	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+240.9258	0.0000	stim_absent	10	DNP	0	0	79	0	1	1	0	1.1667	0
+242.0605	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+242.0938	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+268.2930	0.0000	stim_absent	10	DNP	0	1	80	0	0	0	1	0.8001	0
+269.0605	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+269.6250	0.0000	stim_present_cw	9	DNP	0	1	81	1	1	1	1	1.1003	0
+270.6934	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+271.2930	0.0000	stim_absent	10	DNP	0	1	82	0	0	0	1	1.4003	0
+272.6602	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+273.2246	0.0000	stim_present_cw	9	DNP	0	1	83	1	1	1	1	1.1332	0
+274.3262	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+274.8926	0.0000	stim_absent	10	DNP	0	1	84	0	0	0	1	0.9668	0
+275.8262	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+276.3594	0.0000	stim_absent	10	DNP	0	1	85	0	0	0	1	1.0668	0
+277.3926	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+278.0078	0.0000	stim_present_cw	9	DNP	0	1	86	1	1	1	1	0.9335	0
+278.9102	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+279.4590	0.0000	stim_absent	10	DNP	0	1	87	0	0	0	1	0.9669	0
+280.3926	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+280.9746	0.0000	stim_absent	10	DNP	0	1	88	0	1	0	1	1.0336	0
+281.9766	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+282.5742	0.0000	stim_present_ccw	8	DNP	0	1	89	1	0	1	1	0.8668	0
+283.4102	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+284.0254	0.0000	stim_present_cw	9	DNP	0	1	90	1	1	1	1	0.9671	0
+284.9590	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+285.5586	0.0000	stim_absent	10	DNP	0	1	91	0	1	0	1	0.9333	0
+286.4590	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+287.0254	0.0000	stim_absent	10	DNP	0	1	92	0	1	0	1	1.0001	0
+287.9922	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+288.5410	0.0000	stim_present_cw	9	DNP	0	1	93	1	1	1	1	0.9667	0
+289.4766	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+290.0586	0.0000	stim_absent	10	DNP	0	1	94	0	0	0	1	0.9335	0
+290.9590	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+291.5742	0.0000	stim_absent	10	DNP	0	1	95	0	1	0	1	0.9668	0
+292.5098	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+293.0918	0.0000	stim_present_ccw	8	DNP	0	1	96	1	0	0	0	1.2335	0
+294.2930	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+294.8242	0.0000	stim_present_ccw	8	DNP	0	1	97	1	0	1	1	0.9333	0
+295.7266	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+296.3418	0.0000	stim_present_ccw	8	DNP	0	1	98	1	0	1	1	1.0337	0
+297.3438	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+297.9414	0.0000	stim_absent	10	DNP	0	1	99	0	0	0	1	0.9999	0
+298.9102	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+299.5254	0.0000	stim_present_ccw	8	DNP	0	1	100	1	0	1	1	1.0001	0
+300.4922	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+301.1074	0.0000	stim_absent	10	DNP	0	1	101	0	0	0	1	1.0000	0
+302.0762	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+302.6914	0.0000	stim_absent	10	DNP	0	1	102	0	0	0	1	1.0335	0
+303.6934	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+304.2754	0.0000	stim_absent	10	DNP	0	1	103	0	0	0	1	1.0665	0
+305.3086	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+305.8574	0.0000	stim_present_cw	9	DNP	0	1	104	1	1	1	1	1.0000	0
+306.8262	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+307.4414	0.0000	stim_absent	10	DNP	0	1	105	0	1	0	1	1.2666	0
+308.6758	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+309.2246	0.0000	stim_absent	10	DNP	0	1	106	0	1	0	1	1.0343	0
+310.2266	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+310.8086	0.0000	stim_absent	10	DNP	0	1	107	0	0	0	1	1.2669	0
+312.0430	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+312.6582	0.0000	stim_absent	10	DNP	0	1	108	0	0	0	1	1.2659	0
+313.8926	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+314.4414	0.0000	stim_present_cw	9	DNP	0	1	109	1	1	1	1	1.0668	0
+315.4766	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+316.0410	0.0000	stim_absent	10	DNP	0	1	110	0	1	0	1	1.0669	0
+317.0762	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+317.6406	0.0000	stim_absent	10	DNP	0	1	111	0	1	0	1	1.1335	0
+318.7422	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+319.2910	0.0000	stim_present_ccw	8	DNP	0	1	112	1	0	1	1	1.2003	0
+320.4590	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+321.0254	0.0000	stim_absent	10	DNP	0	1	113	0	0	1	0	0.9668	0
+321.9590	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+321.9922	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+322.9414	0.0000	stim_absent	10	DNP	0	1	114	0	1	0	1	0.9665	0
+323.8770	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+324.4258	0.0000	stim_present_ccw	8	DNP	0	1	115	1	0	1	1	1.0003	0
+325.3926	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+326.0078	0.0000	stim_absent	10	DNP	0	1	116	0	0	1	0	1.0392	0
+327.0156	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+327.0469	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+327.9922	0.0000	stim_absent	10	DNP	0	1	117	0	0	0	1	0.8672	0
+328.8262	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+329.3906	0.0000	stim_present_ccw	8	DNP	0	1	118	1	0	1	1	0.9670	0
+330.3262	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+330.9238	0.0000	stim_absent	10	DNP	0	1	119	0	0	0	1	1.1002	0
+331.9922	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+332.5918	0.0000	stim_present_ccw	8	DNP	0	1	120	1	0	1	1	0.9336	0
+333.4922	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+334.0586	0.0000	stim_absent	10	DNP	0	1	121	0	0	0	1	1.2001	0
+335.2266	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+335.7754	0.0000	stim_present_ccw	8	DNP	0	1	122	1	0	1	1	1.0668	0
+336.8086	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+337.3750	0.0000	stim_present_ccw	8	DNP	0	1	123	1	0	1	1	1.0337	0
+338.3750	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+338.9082	0.0000	stim_absent	10	DNP	0	1	124	0	1	0	1	1.0336	0
+339.9102	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+340.5078	0.0000	stim_present_cw	9	DNP	0	1	125	1	1	0	0	1.0329	0
+341.5098	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+342.0410	0.0000	stim_absent	10	DNP	0	1	126	0	1	1	0	1.0337	0
+343.0430	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+343.0762	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+344.0078	0.0000	stim_absent	10	DNP	0	1	127	0	1	0	1	0.9334	0
+344.9082	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+345.4570	0.0000	stim_absent	10	DNP	0	1	128	0	0	0	1	1.1337	0
+346.5586	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+347.1074	0.0000	stim_present_cw	9	DNP	0	1	129	1	1	1	1	0.9000	0
+347.9766	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+348.5078	0.0000	stim_absent	10	DNP	0	1	130	0	0	0	1	1.3334	0
+349.8086	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+350.3574	0.0000	stim_absent	10	DNP	0	1	131	0	0	0	1	1.1002	0
+351.4258	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+351.9746	0.0000	stim_absent	10	DNP	0	1	132	0	1	0	1	1.1668	0
+353.1094	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+353.6914	0.0000	stim_present_ccw	8	DNP	0	1	133	1	0	1	1	1.0333	0
+354.6914	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+355.2910	0.0000	stim_present_ccw	8	DNP	0	1	134	1	0	1	1	0.9669	0
+356.2266	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+356.8066	0.0000	stim_absent	10	DNP	0	1	135	0	1	1	0	1.0001	0
+357.7754	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+357.8086	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+358.7578	0.0000	stim_absent	10	DNP	0	1	136	0	0	0	1	0.8335	0
+359.5586	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+360.1406	0.0000	stim_absent	10	DNP	0	1	137	0	0	0	1	1.0668	0
+361.1758	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+361.7246	0.0000	stim_absent	10	DNP	0	1	138	0	0	0	1	0.9669	0
+362.6582	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+363.1914	0.0000	stim_present_cw	9	DNP	0	1	139	1	1	0	0	1.1001	0
+364.2578	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+364.7910	0.0000	stim_absent	10	DNP	0	1	140	0	0	0	1	1.1001	0
+365.8594	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+366.3906	0.0000	stim_absent	10	DNP	0	1	141	0	0	1	0	1.3334	0
+367.6914	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+367.7266	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+368.6738	0.0000	stim_present_ccw	8	DNP	0	1	142	1	0	1	1	0.7999	0
+369.4414	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+369.9902	0.0000	stim_absent	10	DNP	0	1	143	0	0	0	1	0.9668	0
+370.9258	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+371.5234	0.0000	stim_present_cw	9	DNP	0	1	144	1	1	1	1	1.0337	0
+372.5254	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+373.1230	0.0000	stim_present_ccw	8	DNP	0	1	145	1	0	1	1	1.0668	0
+374.1582	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+374.7070	0.0000	stim_absent	10	DNP	0	1	146	0	1	0	1	1.0667	0
+375.7422	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+376.2910	0.0000	stim_absent	10	DNP	0	1	147	0	1	0	1	0.8668	0
+377.1250	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+377.6738	0.0000	stim_present_ccw	8	DNP	0	1	148	1	0	1	1	0.9003	0
+378.5430	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+379.1406	0.0000	stim_present_cw	9	DNP	0	1	149	1	1	0	0	0.9668	0
+380.0762	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+380.6738	0.0000	stim_present_cw	9	DNP	0	1	150	1	1	1	1	0.9004	0
+381.5430	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+382.1406	0.0000	stim_present_ccw	8	DNP	0	1	151	1	0	1	1	1.0666	0
+383.1758	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+383.7402	0.0000	stim_absent	10	DNP	0	1	152	0	1	0	1	0.9670	0
+384.6758	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+385.2070	0.0000	stim_absent	10	DNP	0	1	153	0	1	0	1	1.0002	0
+386.1758	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+386.7246	0.0000	stim_absent	10	DNP	0	1	154	0	1	0	1	1.0335	0
+387.7246	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+388.2578	0.0000	stim_present_ccw	8	DNP	0	1	155	1	0	1	1	0.9334	0
+389.1582	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+389.7246	0.0000	stim_present_cw	9	DNP	0	1	156	1	1	1	1	0.9004	0
+390.5918	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+391.1738	0.0000	stim_absent	10	DNP	0	1	157	0	0	0	1	0.9667	0
+392.1074	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+392.6406	0.0000	stim_absent	10	DNP	0	1	158	0	0	0	1	1.0669	0
+393.6758	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+394.2910	0.0000	stim_present_cw	9	DNP	0	1	159	1	1	1	1	0.9334	0
+395.1914	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+424.5918	0.0000	stim_absent	10	DNP	0	2	160	0	0	0	1	0.8011	0
+425.3594	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+425.9414	0.0000	stim_absent	10	DNP	0	2	161	0	0	1	0	0.8335	0
+426.7422	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+426.7754	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+427.7246	0.0000	stim_present_cw	9	DNP	0	2	162	1	1	1	1	1.0003	0
+428.6914	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+429.2734	0.0000	stim_absent	10	DNP	0	2	163	0	0	0	1	0.7672	0
+430.0078	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+430.5898	0.0000	stim_absent	10	DNP	0	2	164	0	1	0	1	0.8001	0
+431.3574	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+431.9395	0.0000	stim_present_cw	9	DNP	0	2	165	1	1	1	1	0.8004	0
+432.7090	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+433.2910	0.0000	stim_absent	10	DNP	0	2	166	0	1	0	1	0.8334	0
+434.0918	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+434.6738	0.0000	stim_present_cw	9	DNP	0	2	167	1	1	1	1	0.8336	0
+435.4746	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+436.0723	0.0000	stim_absent	10	DNP	0	2	168	0	0	0	1	0.7672	0
+436.8086	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+437.3906	0.0000	stim_absent	10	DNP	0	2	169	0	0	0	1	0.8333	0
+438.1914	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+438.7734	0.0000	stim_present_ccw	8	DNP	0	2	170	1	0	1	1	0.7331	0
+439.4746	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+440.0234	0.0000	stim_present_cw	9	DNP	0	2	171	1	1	1	1	0.8332	0
+440.8242	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+441.4062	0.0000	stim_absent	10	DNP	0	2	172	0	0	1	0	0.7668	0
+442.1406	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+442.1738	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+443.1230	0.0000	stim_absent	10	DNP	0	2	173	0	1	0	1	0.9668	0
+444.0586	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+444.5898	0.0000	stim_absent	10	DNP	0	2	174	0	1	1	0	1.1669	0
+445.7246	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+445.7578	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+446.6895	0.0000	stim_present_cw	9	DNP	0	2	175	1	1	1	1	0.9004	0
+447.5586	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+448.1562	0.0000	stim_absent	10	DNP	0	2	176	0	0	0	1	0.8336	0
+448.9570	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+449.4902	0.0000	stim_present_ccw	8	DNP	0	2	177	1	0	0	0	0.9669	0
+450.4238	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+451.0059	0.0000	stim_absent	10	DNP	0	2	178	0	1	0	1	0.9669	0
+451.9414	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+452.4902	0.0000	stim_absent	10	DNP	0	2	179	0	1	0	1	0.8336	0
+453.2910	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+453.8223	0.0000	stim_present_cw	9	DNP	0	2	180	1	1	1	1	0.7335	0
+454.5234	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+455.1406	0.0000	stim_absent	10	DNP	0	2	181	0	1	0	1	1.1334	0
+456.2402	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+456.7891	0.0000	stim_present_ccw	8	DNP	0	2	182	1	0	1	1	0.8002	0
+457.5586	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+458.1230	0.0000	stim_present_ccw	8	DNP	0	2	183	1	0	1	1	1.0668	0
+459.1582	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+459.7070	0.0000	stim_present_cw	9	DNP	0	2	184	1	1	1	1	0.8000	0
+460.4746	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+461.0898	0.0000	stim_present_cw	9	DNP	0	2	185	1	1	1	1	0.9999	0
+462.0566	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+462.6055	0.0000	stim_absent	10	DNP	0	2	186	0	0	0	1	0.9002	0
+463.4746	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+464.0566	0.0000	stim_absent	10	DNP	0	2	187	0	1	0	1	1.0667	0
+465.0898	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+465.6562	0.0000	stim_absent	10	DNP	0	2	188	0	0	0	1	1.0002	0
+466.6250	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+467.1738	0.0000	stim_present_cw	9	DNP	0	2	189	1	1	1	1	0.9334	0
+468.0742	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+468.6406	0.0000	stim_absent	10	DNP	0	2	190	0	0	0	1	1.0004	0
+469.6074	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+470.1738	0.0000	stim_absent	10	DNP	0	2	191	0	0	1	0	0.9669	0
+471.1074	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+471.1406	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+472.0723	0.0000	stim_present_cw	9	DNP	0	2	192	1	1	1	1	1.0002	0
+473.0410	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+473.6562	0.0000	stim_present_ccw	8	DNP	0	2	193	1	0	1	1	1.0001	0
+474.6230	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+475.2402	0.0000	stim_absent	10	DNP	0	2	194	0	1	0	1	0.9335	0
+476.1406	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+476.6895	0.0000	stim_present_ccw	8	DNP	0	2	195	1	0	1	1	1.0002	0
+477.6582	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+478.2734	0.0000	stim_absent	10	DNP	0	2	196	0	1	0	1	0.8667	0
+479.1074	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+479.6895	0.0000	stim_present_cw	9	DNP	0	2	197	1	1	1	1	0.9004	0
+480.5586	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+481.0898	0.0000	stim_present_cw	9	DNP	0	2	198	1	1	1	1	1.1003	1
+482.1582	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+482.6895	0.0000	stim_absent	10	DNP	0	2	199	0	1	0	1	0.9336	0
+483.5898	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+484.1387	0.0000	stim_absent	10	DNP	0	2	200	0	1	0	1	0.8001	0
+484.9062	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+485.4727	0.0000	stim_present_cw	9	DNP	0	2	201	1	1	1	1	1.0667	0
+486.5078	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+487.0723	0.0000	stim_absent	10	DNP	0	2	202	0	0	0	1	1.1335	0
+488.1738	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+488.7402	0.0000	stim_present_cw	9	DNP	0	2	203	1	1	1	1	0.9004	0
+489.6074	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+490.2051	0.0000	stim_present_ccw	8	DNP	0	2	204	1	0	0	0	0.9670	0
+491.1406	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+491.6719	0.0000	stim_present_cw	9	DNP	0	2	205	1	1	1	1	1.1336	0
+492.7734	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+493.3398	0.0000	stim_absent	10	DNP	0	2	206	0	0	0	1	1.0668	0
+494.3730	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+494.9902	0.0000	stim_absent	10	DNP	0	2	207	0	0	1	0	1.1003	0
+496.0566	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+496.0898	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+497.0234	0.0000	stim_present_cw	9	DNP	0	2	208	1	1	1	1	0.8670	0
+497.8574	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+498.4727	0.0000	stim_present_ccw	8	DNP	0	2	209	1	0	1	1	1.0335	0
+499.4746	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+500.0566	0.0000	stim_present_ccw	8	DNP	0	2	210	1	0	1	1	1.0002	0
+501.0234	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+501.5898	0.0000	stim_present_ccw	8	DNP	0	2	211	1	0	1	1	0.9004	0
+502.4570	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+503.0566	0.0000	stim_present_ccw	8	DNP	0	2	212	1	0	1	1	0.9338	0
+503.9570	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+504.5391	0.0000	stim_present_cw	9	DNP	0	2	213	1	1	1	1	0.9994	0
+505.5078	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+506.0898	0.0000	stim_absent	10	DNP	0	2	214	0	1	0	1	0.8667	0
+506.9238	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+507.5391	0.0000	stim_present_ccw	8	DNP	0	2	215	1	0	1	1	1.0336	0
+508.5410	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+509.0898	0.0000	stim_absent	10	DNP	0	2	216	0	0	1	0	1.1330	0
+510.1914	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+510.2246	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+511.1719	0.0000	stim_absent	10	DNP	0	2	217	0	1	0	1	1.0001	0
+512.1406	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+512.6895	0.0000	stim_present_cw	9	DNP	0	2	218	1	1	1	1	1.1005	0
+513.7578	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+514.3730	0.0000	stim_absent	10	DNP	0	2	219	0	1	0	1	1.1001	0
+515.4414	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+516.0234	0.0000	stim_absent	10	DNP	0	2	220	0	1	0	1	1.1335	0
+517.1230	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+517.7402	0.0000	stim_absent	10	DNP	0	2	221	0	1	0	1	1.2665	0
+518.9746	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+519.5566	0.0000	stim_present_ccw	8	DNP	0	2	222	1	0	1	1	0.9670	0
+520.4902	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+521.1055	0.0000	stim_present_cw	9	DNP	0	2	223	1	1	1	1	1.0669	0
+522.1406	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+522.7559	0.0000	stim_absent	10	DNP	0	2	224	0	1	0	1	0.9337	0
+523.6562	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+524.2402	0.0000	stim_present_ccw	8	DNP	0	2	225	1	0	1	1	0.9671	0
+525.1738	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+525.7891	0.0000	stim_present_ccw	8	DNP	0	2	226	1	0	1	1	0.9667	0
+526.7227	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+527.3398	0.0000	stim_present_cw	9	DNP	0	2	227	1	1	1	1	0.8339	0
+528.1406	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+528.7559	0.0000	stim_present_ccw	8	DNP	0	2	228	1	0	1	1	1.0001	0
+529.7227	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+530.3398	0.0000	stim_present_ccw	8	DNP	0	2	229	1	0	1	1	0.8335	0
+531.1406	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+531.6895	0.0000	stim_present_ccw	8	DNP	0	2	230	1	0	1	1	1.0671	0
+532.7227	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+533.2715	0.0000	stim_present_ccw	8	DNP	0	2	231	1	0	1	1	0.8668	0
+534.1074	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+534.6895	0.0000	stim_absent	10	DNP	0	2	232	0	1	0	1	0.9671	0
+535.6230	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+536.2383	0.0000	stim_present_cw	9	DNP	0	2	233	1	1	1	1	0.9669	0
+537.1738	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+537.7891	0.0000	stim_present_ccw	8	DNP	0	2	234	1	0	0	0	0.9336	0
+538.6895	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+539.3047	0.0000	stim_present_ccw	8	DNP	0	2	235	1	0	1	1	0.8999	0
+540.1738	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+540.7891	0.0000	stim_absent	10	DNP	0	2	236	0	1	0	1	0.9005	0
+541.6562	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+542.2715	0.0000	stim_present_ccw	8	DNP	0	2	237	1	0	1	1	0.9004	0
+543.1406	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+543.7559	0.0000	stim_present_cw	9	DNP	0	2	238	1	1	0	0	0.9334	0
+544.6562	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+545.2383	0.0000	stim_present_cw	9	DNP	0	2	239	1	1	1	1	1.0002	0
+546.2070	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+554.0723	0.0000	stim_absent	10	DNP	0	3	240	0	0	-1	-1	n/a	0
+555.5059	0.0000	S 33	33	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+556.2559	0.0000	stim_present_cw	9	DNP	0	3	241	1	1	1	1	0.8335	1
+557.0566	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+557.6055	0.0000	stim_present_cw	9	DNP	0	3	242	1	1	0	0	0.9672	0
+558.5410	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+559.1211	0.0000	stim_present_cw	9	DNP	0	3	243	1	1	1	1	0.8333	0
+559.9238	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+560.5391	0.0000	stim_absent	10	DNP	0	3	244	0	0	0	1	0.8338	0
+561.3398	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+561.8887	0.0000	stim_absent	10	DNP	0	3	245	0	0	0	1	1.2669	0
+563.1230	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+568.3086	0.0000	S 126	126	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+645.9473	0.0000	S 126	126	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+671.0039	0.0000	stim_present_ccw	8	DNP	1	4	246	1	0	0	0	1.0338	0
+672.0039	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+672.5527	0.0000	stim_absent	10	DNP	1	4	247	0	0	0	1	0.9006	0
+673.4219	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+674.0371	0.0000	stim_absent	10	DNP	1	4	248	0	0	0	1	0.7668	0
+674.7715	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+675.3359	0.0000	stim_absent	10	DNP	1	4	249	0	0	0	1	1.0333	0
+676.3379	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+676.8691	0.0000	stim_present_cw	9	DNP	1	4	250	1	1	0	0	1.0002	0
+677.8379	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+678.3867	0.0000	stim_present_cw	9	DNP	1	4	251	1	1	0	0	1.0336	0
+679.3887	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+679.9199	0.0000	stim_absent	10	DNP	1	4	252	0	0	0	1	1.1338	0
+681.0215	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+681.5859	0.0000	stim_absent	10	DNP	1	4	253	0	1	0	1	1.1364	0
+682.6895	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+683.2363	0.0000	stim_present_ccw	8	DNP	1	4	254	1	0	1	1	0.9334	0
+684.1387	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+684.7539	0.0000	stim_absent	10	DNP	1	4	255	0	0	0	1	0.9338	0
+685.6543	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+686.2695	0.0000	stim_absent	10	DNP	1	4	256	0	0	1	0	0.8669	0
+687.1035	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+687.1387	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+688.0859	0.0000	stim_present_cw	9	DNP	1	4	257	1	1	1	1	0.8670	0
+688.9219	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+689.5371	0.0000	stim_present_ccw	8	DNP	1	4	258	1	0	1	1	0.9669	0
+690.4707	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+691.0527	0.0000	stim_absent	10	DNP	1	4	259	0	1	0	1	0.8332	0
+691.8535	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+692.3867	0.0000	stim_absent	10	DNP	1	4	260	0	0	0	1	0.9668	0
+693.3203	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+693.8535	0.0000	stim_present_ccw	8	DNP	1	4	261	1	0	0	0	1.0002	0
+694.7207	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+695.3203	0.0000	stim_absent	10	DNP	1	4	262	0	1	0	1	1.1002	0
+696.3867	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+696.9688	0.0000	stim_absent	10	DNP	1	4	263	0	1	1	0	0.8337	0
+697.7715	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+697.8047	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+698.7363	0.0000	stim_present_cw	9	DNP	1	4	264	1	1	1	1	0.8000	0
+699.5039	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+700.1191	0.0000	stim_present_cw	9	DNP	1	4	265	1	1	1	1	0.7670	0
+700.8535	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+701.3867	0.0000	stim_absent	10	DNP	1	4	266	0	0	0	1	0.9670	0
+702.3203	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+702.9199	0.0000	stim_absent	10	DNP	1	4	267	0	0	1	0	0.8335	0
+703.7207	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+703.7539	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+704.6855	0.0000	stim_absent	10	DNP	1	4	268	0	0	1	0	0.8334	0
+705.4883	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+705.5215	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+706.4531	0.0000	stim_present_ccw	8	DNP	1	4	269	1	0	1	1	0.7669	0
+707.1875	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+707.7695	0.0000	stim_present_ccw	8	DNP	1	4	270	1	0	1	1	0.9335	0
+708.6699	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+709.2852	0.0000	stim_absent	10	DNP	1	4	271	0	1	0	1	0.8337	0
+710.0879	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+710.6855	0.0000	stim_absent	10	DNP	1	4	272	0	1	0	1	0.9335	0
+711.5879	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+712.2031	0.0000	stim_absent	10	DNP	1	4	273	0	0	0	1	0.8670	0
+713.0371	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+713.6035	0.0000	stim_present_ccw	8	DNP	1	4	274	1	0	1	1	0.8335	0
+714.4043	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+714.9863	0.0000	stim_absent	10	DNP	1	4	275	0	0	0	1	1.0334	0
+715.9863	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+716.5195	0.0000	stim_present_cw	9	DNP	1	4	276	1	1	1	1	0.9672	0
+717.4531	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+718.0527	0.0000	stim_present_ccw	8	DNP	1	4	277	1	0	1	1	1.0000	0
+719.0195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+719.6367	0.0000	stim_present_ccw	8	DNP	1	4	278	1	0	0	0	0.9668	0
+720.5703	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+721.1699	0.0000	stim_absent	10	DNP	1	4	279	0	0	1	0	0.9670	0
+722.1035	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+722.1367	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+723.0684	0.0000	stim_present_ccw	8	DNP	1	4	280	1	0	0	0	0.9668	0
+724.0039	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+724.6035	0.0000	stim_absent	10	DNP	1	4	281	0	1	0	1	1.0335	0
+725.6035	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+726.1855	0.0000	stim_absent	10	DNP	1	4	282	0	1	0	1	0.9004	0
+727.0547	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+727.6523	0.0000	stim_absent	10	DNP	1	4	283	0	0	0	1	0.9668	0
+728.5879	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+729.1855	0.0000	stim_present_cw	9	DNP	1	4	284	1	1	1	1	0.8668	0
+730.0195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+730.6367	0.0000	stim_present_cw	9	DNP	1	4	285	1	1	1	1	0.8667	0
+731.4707	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+732.0195	0.0000	stim_absent	10	DNP	1	4	286	0	0	1	0	0.8669	0
+732.8535	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+732.8867	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+733.8359	0.0000	stim_present_ccw	8	DNP	1	4	287	1	0	1	1	0.7998	0
+734.6035	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+735.1523	0.0000	stim_present_cw	9	DNP	1	4	288	1	1	1	1	0.8335	0
+735.9531	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+736.5352	0.0000	stim_present_cw	9	DNP	1	4	289	1	1	1	1	0.8003	0
+737.3027	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+737.8535	0.0000	stim_absent	10	DNP	1	4	290	0	0	1	0	0.9335	0
+738.7539	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+738.7871	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+739.7363	0.0000	stim_present_cw	9	DNP	1	4	291	1	1	1	1	0.7668	0
+740.4707	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+741.0527	0.0000	stim_absent	10	DNP	1	4	292	0	1	0	1	0.9667	0
+741.9863	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+742.5195	0.0000	stim_present_ccw	8	DNP	1	4	293	1	0	1	1	0.8668	0
+743.3535	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+743.9688	0.0000	stim_absent	10	DNP	1	4	294	0	0	0	1	0.9334	0
+744.8711	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+745.4199	0.0000	stim_absent	10	DNP	1	4	295	0	1	0	1	0.7671	0
+746.1543	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+746.7520	0.0000	stim_absent	10	DNP	1	4	296	0	0	0	1	0.8002	0
+747.5195	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+748.1348	0.0000	stim_absent	10	DNP	1	4	297	0	0	0	1	0.9002	0
+749.0039	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+749.5352	0.0000	stim_present_ccw	8	DNP	1	4	298	1	0	1	1	0.8003	0
+750.3027	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+750.9199	0.0000	stim_present_ccw	8	DNP	1	4	299	1	0	1	1	0.8666	0
+751.7539	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+752.3027	0.0000	stim_present_ccw	8	DNP	1	4	300	1	0	1	1	0.8001	0
+753.0703	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+753.6855	0.0000	stim_absent	10	DNP	1	4	301	0	0	1	0	1.0331	0
+754.6875	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+754.7207	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+755.6523	0.0000	stim_absent	10	DNP	1	4	302	0	0	0	1	0.9002	0
+756.5195	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+757.1191	0.0000	stim_present_cw	9	DNP	1	4	303	1	1	1	1	0.7333	0
+757.8203	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+758.3848	0.0000	stim_present_ccw	8	DNP	1	4	304	1	0	1	1	0.8337	0
+759.1875	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+759.7695	0.0000	stim_absent	10	DNP	1	4	305	0	1	0	1	0.8335	0
+760.5703	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+761.1680	0.0000	stim_present_cw	9	DNP	1	4	306	1	1	1	1	0.8335	0
+761.9707	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+762.5527	0.0000	stim_absent	10	DNP	1	4	307	0	0	0	1	0.8999	0
+763.4199	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+763.9512	0.0000	stim_present_ccw	8	DNP	1	4	308	1	0	1	1	0.9669	0
+764.8867	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+765.4688	0.0000	stim_absent	10	DNP	1	4	309	0	0	1	0	1.0334	0
+766.4707	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+766.5039	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+767.4355	0.0000	stim_present_ccw	8	DNP	1	4	310	1	0	0	0	0.8001	0
+768.2031	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+768.8184	0.0000	stim_absent	10	DNP	1	4	311	0	0	0	1	0.8337	0
+769.6211	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+770.2188	0.0000	stim_present_ccw	8	DNP	1	4	312	1	0	1	1	0.9666	0
+771.1523	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+771.6855	0.0000	stim_absent	10	DNP	1	4	313	0	0	0	1	0.9668	0
+772.6191	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+773.2188	0.0000	stim_absent	10	DNP	1	4	314	0	0	0	1	0.9667	0
+774.1523	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+774.7344	0.0000	stim_present_cw	9	DNP	1	4	315	1	1	1	1	0.9671	0
+775.6699	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+776.2852	0.0000	stim_absent	10	DNP	1	4	316	0	0	0	1	0.9334	0
+777.1855	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+777.8027	0.0000	stim_absent	10	DNP	1	4	317	0	0	0	1	0.9003	0
+778.6699	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+779.2012	0.0000	stim_present_cw	9	DNP	1	4	318	1	1	1	1	0.7667	0
+779.9375	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+780.4688	0.0000	stim_absent	10	DNP	1	4	319	0	1	0	1	0.8669	0
+781.3027	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+781.8691	0.0000	stim_absent	10	DNP	1	4	320	0	1	0	1	0.8667	0
+782.7031	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+783.2676	0.0000	stim_absent	10	DNP	1	4	321	0	0	0	1	0.8666	0
+784.1035	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+784.6523	0.0000	stim_absent	10	DNP	1	4	322	0	1	0	1	0.9000	0
+785.5195	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+786.1191	0.0000	stim_present_ccw	8	DNP	1	4	323	1	0	1	1	0.9001	0
+786.9863	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+787.5859	0.0000	stim_present_ccw	8	DNP	1	4	324	1	0	1	1	0.8336	0
+788.3867	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+788.9180	0.0000	stim_present_ccw	8	DNP	1	4	325	1	0	1	1	0.7999	0
+789.6855	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+808.5859	0.0000	stim_present_ccw	8	DNP	1	5	326	1	0	1	1	0.9340	0
+809.4863	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+810.0684	0.0000	stim_absent	10	DNP	1	5	327	0	0	1	0	1.2332	0
+811.2695	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+811.3027	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+812.2344	0.0000	stim_absent	10	DNP	1	5	328	0	1	0	1	0.8670	0
+813.0703	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+813.6855	0.0000	stim_absent	10	DNP	1	5	329	0	1	0	1	0.8335	0
+814.4863	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+815.0352	0.0000	stim_present_cw	9	DNP	1	5	330	1	1	1	1	0.8669	0
+815.8691	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+816.4863	0.0000	stim_present_ccw	8	DNP	1	5	331	1	0	1	1	0.9331	0
+817.3867	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+818.0020	0.0000	stim_absent	10	DNP	1	5	332	0	0	0	1	1.0000	0
+818.9688	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+819.5859	0.0000	stim_present_ccw	8	DNP	1	5	333	1	0	1	1	0.9667	0
+820.5195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+821.1348	0.0000	stim_present_ccw	8	DNP	1	5	334	1	0	1	1	0.9005	0
+822.0039	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+822.6191	0.0000	stim_absent	10	DNP	1	5	335	0	1	1	0	0.9336	0
+823.5195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+823.5527	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+824.5020	0.0000	stim_present_ccw	8	DNP	1	5	336	1	0	1	1	0.8671	0
+825.3359	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+825.9180	0.0000	stim_present_cw	9	DNP	1	5	337	1	1	1	1	0.8001	0
+826.6855	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+827.2676	0.0000	stim_absent	10	DNP	1	5	338	0	1	0	1	0.6333	0
+827.8691	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+828.4512	0.0000	stim_absent	10	DNP	1	5	339	0	0	0	1	1.0000	0
+829.4199	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+829.9688	0.0000	stim_absent	10	DNP	1	5	340	0	1	0	1	0.8334	0
+830.7695	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+831.3848	0.0000	stim_present_cw	9	DNP	1	5	341	1	1	1	1	0.8331	0
+832.1855	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+832.8008	0.0000	stim_present_ccw	8	DNP	1	5	342	1	0	0	0	0.9003	0
+833.6699	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+834.2520	0.0000	stim_present_cw	9	DNP	1	5	343	1	1	1	1	0.7998	0
+835.0195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+835.6348	0.0000	stim_present_ccw	8	DNP	1	5	344	1	0	1	1	0.9003	0
+836.5020	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+837.0840	0.0000	stim_absent	10	DNP	1	5	345	0	1	0	1	0.8337	0
+837.8867	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+838.5020	0.0000	stim_absent	10	DNP	1	5	346	0	1	1	0	0.9338	0
+839.4023	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+839.4355	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+840.3848	0.0000	stim_absent	10	DNP	1	5	347	0	1	0	1	0.8667	0
+841.2188	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+841.8340	0.0000	stim_absent	10	DNP	1	5	348	0	1	1	0	0.9335	0
+842.7363	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+842.7695	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+843.7168	0.0000	stim_present_ccw	8	DNP	1	5	349	1	0	1	1	0.9668	0
+844.6523	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+845.1836	0.0000	stim_absent	10	DNP	1	5	350	0	1	0	1	0.8671	0
+846.0195	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+846.6348	0.0000	stim_absent	10	DNP	1	5	351	0	0	0	1	1.0328	0
+847.6348	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+848.2168	0.0000	stim_absent	10	DNP	1	5	352	0	1	0	1	0.8999	0
+849.0859	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+849.6172	0.0000	stim_present_ccw	8	DNP	1	5	353	1	0	0	0	0.9000	0
+850.4863	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+851.1016	0.0000	stim_absent	10	DNP	1	5	354	0	1	1	0	0.9335	0
+852.0020	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+852.0352	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+852.9844	0.0000	stim_absent	10	DNP	1	5	355	0	0	0	1	0.7346	0
+853.6855	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+854.2344	0.0000	stim_present_ccw	8	DNP	1	5	356	1	0	1	1	0.9668	0
+855.1699	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+855.7520	0.0000	stim_present_cw	9	DNP	1	5	357	1	1	0	0	0.9669	0
+856.6855	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+857.2344	0.0000	stim_absent	10	DNP	1	5	358	0	0	0	1	0.8668	0
+858.0684	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+858.6836	0.0000	stim_present_ccw	8	DNP	1	5	359	1	0	0	0	1.0002	0
+859.6523	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+860.2676	0.0000	stim_present_ccw	8	DNP	1	5	360	1	0	1	1	0.9001	0
+861.1348	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+861.7344	0.0000	stim_present_ccw	8	DNP	1	5	361	1	0	1	1	0.9665	0
+862.6680	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+863.2168	0.0000	stim_present_ccw	8	DNP	1	5	362	1	0	1	1	0.8668	0
+864.0527	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+864.6680	0.0000	stim_present_ccw	8	DNP	1	5	363	1	0	1	1	0.7001	0
+865.3359	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+865.9336	0.0000	stim_absent	10	DNP	1	5	364	0	0	0	1	0.9335	0
+866.8359	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+867.3848	0.0000	stim_absent	10	DNP	1	5	365	0	0	0	1	0.9670	0
+868.3184	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+868.9004	0.0000	stim_present_cw	9	DNP	1	5	366	1	1	1	1	0.8002	0
+869.6680	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+870.2168	0.0000	stim_present_ccw	8	DNP	1	5	367	1	0	1	1	0.9999	0
+871.1855	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+871.7344	0.0000	stim_absent	10	DNP	1	5	368	0	0	0	1	0.9003	0
+872.6016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+873.1348	0.0000	stim_absent	10	DNP	1	5	369	0	0	0	1	1.0003	0
+874.1016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+874.6680	0.0000	stim_absent	10	DNP	1	5	370	0	1	0	1	0.9335	0
+875.5684	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+876.1836	0.0000	stim_present_cw	9	DNP	1	5	371	1	1	1	1	0.8669	0
+877.0195	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+877.6348	0.0000	stim_absent	10	DNP	1	5	372	0	0	1	0	0.8666	0
+878.4688	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+878.5020	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+879.4512	0.0000	stim_absent	10	DNP	1	5	373	0	1	0	1	0.8001	0
+880.2188	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+880.8340	0.0000	stim_absent	10	DNP	1	5	374	0	0	0	1	1.0334	0
+881.8359	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+882.4336	0.0000	stim_present_cw	9	DNP	1	5	375	1	1	1	1	0.8666	0
+883.2676	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+883.8848	0.0000	stim_present_ccw	8	DNP	1	5	376	1	0	1	1	1.0000	0
+884.8516	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+885.4668	0.0000	stim_present_cw	9	DNP	1	5	377	1	1	1	1	0.8332	0
+886.2676	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+886.8008	0.0000	stim_present_cw	9	DNP	1	5	378	1	1	0	0	0.8336	0
+887.6016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+888.2012	0.0000	stim_present_ccw	8	DNP	1	5	379	1	0	0	0	1.0337	0
+889.2012	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+889.8008	0.0000	stim_absent	10	DNP	1	5	380	0	1	1	0	0.8335	0
+890.6016	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+890.6348	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+891.5664	0.0000	stim_present_cw	9	DNP	1	5	381	1	1	1	1	0.7670	0
+892.3027	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+892.9004	0.0000	stim_present_ccw	8	DNP	1	5	382	1	0	1	1	0.8336	0
+893.7012	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+894.2344	0.0000	stim_absent	10	DNP	1	5	383	0	1	0	1	0.8338	0
+895.0352	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+895.6348	0.0000	stim_absent	10	DNP	1	5	384	0	1	0	1	1.0003	0
+896.6016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+897.2168	0.0000	stim_present_ccw	8	DNP	1	5	385	1	0	1	1	0.8670	0
+898.0527	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+898.6328	0.0000	stim_absent	10	DNP	1	5	386	0	0	0	1	0.9336	0
+899.5352	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+900.0996	0.0000	stim_absent	10	DNP	1	5	387	0	1	0	1	1.0332	0
+901.1016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+901.7012	0.0000	stim_absent	10	DNP	1	5	388	0	0	0	1	0.8339	0
+902.5020	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+903.0840	0.0000	stim_absent	10	DNP	1	5	389	0	0	0	1	1.0667	0
+904.1191	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+904.7344	0.0000	stim_absent	10	DNP	1	5	390	0	0	0	1	0.9004	0
+905.6016	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+906.1328	0.0000	stim_present_ccw	8	DNP	1	5	391	1	0	1	1	0.9003	0
+907.0020	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+907.5332	0.0000	stim_absent	10	DNP	1	5	392	0	0	1	0	0.9667	0
+908.4688	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+908.5020	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+909.4336	0.0000	stim_present_cw	9	DNP	1	5	393	1	1	1	1	1.3669	0
+910.7676	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+911.3496	0.0000	stim_present_ccw	8	DNP	1	5	394	1	0	0	0	0.9003	0
+912.2188	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+912.8008	0.0000	stim_present_ccw	8	DNP	1	5	395	1	0	0	0	1.0668	0
+913.8340	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+914.4512	0.0000	stim_absent	10	DNP	1	5	396	0	0	0	1	1.1002	0
+915.5176	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+916.1172	0.0000	stim_present_cw	9	DNP	1	5	397	1	1	1	1	0.8000	0
+916.8848	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+917.5000	0.0000	stim_absent	10	DNP	1	5	398	0	0	0	1	0.9002	0
+918.3672	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+918.9512	0.0000	stim_present_ccw	8	DNP	1	5	399	1	0	0	0	1.0667	0
+919.9844	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+920.5508	0.0000	stim_present_cw	9	DNP	1	5	400	1	1	1	1	0.7325	0
+921.2520	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+921.8164	0.0000	stim_present_ccw	8	DNP	1	5	401	1	0	1	1	0.9334	0
+922.7188	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+923.2676	0.0000	stim_absent	10	DNP	1	5	402	0	1	0	1	0.9003	0
+924.1348	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+924.7168	0.0000	stim_absent	10	DNP	1	5	403	0	0	0	1	0.8669	0
+925.5508	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+926.0996	0.0000	stim_absent	10	DNP	1	5	404	0	1	1	0	0.7666	0
+926.8340	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+926.8691	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+927.8223	0.0000	stim_absent	10	DNP	1	5	405	0	1	1	0	0.8003	0
+928.5898	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+928.6230	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+952.6172	0.0000	stim_present_cw	9	DNP	1	6	406	1	1	1	1	0.8671	0
+953.4512	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+954.0332	0.0000	stim_present_cw	9	DNP	1	6	407	1	1	0	0	0.9334	0
+954.9336	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+955.5488	0.0000	stim_present_ccw	8	DNP	1	6	408	1	0	0	0	0.9002	0
+956.4180	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+957.0176	0.0000	stim_present_cw	9	DNP	1	6	409	1	1	1	1	0.7335	0
+957.7188	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+958.3340	0.0000	stim_present_ccw	8	DNP	1	6	410	1	0	1	1	1.1670	0
+959.4688	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+960.0840	0.0000	stim_present_ccw	8	DNP	1	6	411	1	0	0	0	0.9002	0
+960.9512	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+961.4824	0.0000	stim_present_cw	9	DNP	1	6	412	1	1	1	1	0.7331	0
+962.1836	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+962.8008	0.0000	stim_absent	10	DNP	1	6	413	0	0	1	0	0.9334	0
+963.7012	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+963.7344	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+964.6836	0.0000	stim_present_ccw	8	DNP	1	6	414	1	0	1	1	0.6335	0
+965.2852	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+965.8164	0.0000	stim_absent	10	DNP	1	6	415	0	1	0	1	0.8008	0
+966.5840	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+967.1328	0.0000	stim_absent	10	DNP	1	6	416	0	0	0	1	0.8332	0
+967.9336	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+968.5156	0.0000	stim_absent	10	DNP	1	6	417	0	0	1	0	0.8336	0
+969.3184	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+969.3516	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+970.2832	0.0000	stim_absent	10	DNP	1	6	418	0	1	0	1	0.8002	0
+971.0508	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+971.6172	0.0000	stim_absent	10	DNP	1	6	419	0	0	0	1	0.9338	0
+972.5176	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+973.1328	0.0000	stim_present_cw	9	DNP	1	6	420	1	1	1	1	0.7667	0
+973.8672	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+974.4668	0.0000	stim_absent	10	DNP	1	6	421	0	0	1	0	0.6668	0
+975.1016	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+975.1348	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+976.0840	0.0000	stim_absent	10	DNP	1	6	422	0	0	0	1	0.8001	0
+976.8516	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+977.4004	0.0000	stim_present_ccw	8	DNP	1	6	423	1	0	1	1	0.7001	0
+978.0684	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+978.6660	0.0000	stim_present_cw	9	DNP	1	6	424	1	1	1	1	0.6337	0
+979.2676	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+979.8496	0.0000	stim_present_ccw	8	DNP	1	6	425	1	0	1	1	0.7002	0
+980.5176	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+981.1328	0.0000	stim_absent	10	DNP	1	6	426	0	1	0	1	0.8336	0
+981.9336	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+982.5156	0.0000	stim_present_cw	9	DNP	1	6	427	1	1	1	1	0.8334	0
+983.3184	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+983.9004	0.0000	stim_absent	10	DNP	1	6	428	0	1	0	1	0.8001	0
+984.6680	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+985.2324	0.0000	stim_present_cw	9	DNP	1	6	429	1	1	1	1	0.7335	0
+985.9336	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+986.5156	0.0000	stim_present_cw	9	DNP	1	6	430	1	1	1	1	0.8336	0
+987.3164	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+987.8672	0.0000	stim_present_cw	9	DNP	1	6	431	1	1	1	1	0.8337	0
+988.6680	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+989.1992	0.0000	stim_absent	10	DNP	1	6	432	0	1	0	1	0.8001	0
+989.9668	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+990.5332	0.0000	stim_absent	10	DNP	1	6	433	0	0	1	0	0.8667	0
+991.3672	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+991.4004	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+992.3496	0.0000	stim_present_cw	9	DNP	1	6	434	1	1	1	1	0.7667	0
+993.0840	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+993.6836	0.0000	stim_absent	10	DNP	1	6	435	0	1	0	1	0.7334	0
+994.3828	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+994.9316	0.0000	stim_absent	10	DNP	1	6	436	0	1	1	0	0.9002	0
+995.8008	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+995.8340	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+996.7832	0.0000	stim_present_ccw	8	DNP	1	6	437	1	0	1	1	0.9336	0
+997.6836	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+998.2500	0.0000	stim_present_cw	9	DNP	1	6	438	1	1	1	1	0.7336	0
+998.9512	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+999.5156	0.0000	stim_absent	10	DNP	1	6	439	0	0	1	0	0.7668	0
+1000.2500	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1000.2832	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1001.2168	0.0000	stim_present_cw	9	DNP	1	6	440	1	1	1	1	0.6339	0
+1001.8184	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1002.4160	0.0000	stim_present_ccw	8	DNP	1	6	441	1	0	0	0	0.7335	0
+1003.1172	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1003.7324	0.0000	stim_absent	10	DNP	1	6	442	0	1	0	1	0.7666	0
+1004.4668	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1005.0664	0.0000	stim_absent	10	DNP	1	6	443	0	1	0	1	0.6336	0
+1005.6680	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1006.1992	0.0000	stim_present_cw	9	DNP	1	6	444	1	1	1	1	0.7670	0
+1006.9336	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1007.4668	0.0000	stim_present_cw	9	DNP	1	6	445	1	1	1	1	0.8328	0
+1008.2676	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1008.8652	0.0000	stim_absent	10	DNP	1	6	446	0	1	0	1	0.7329	0
+1009.5664	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1010.1504	0.0000	stim_absent	10	DNP	1	6	447	0	0	0	1	0.7669	0
+1010.8848	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1011.4668	0.0000	stim_absent	10	DNP	1	6	448	0	1	0	1	0.8665	0
+1012.3008	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1012.8828	0.0000	stim_absent	10	DNP	1	6	449	0	0	0	1	0.9002	0
+1013.7500	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1014.2832	0.0000	stim_present_ccw	8	DNP	1	6	450	1	0	1	1	0.7669	0
+1015.0176	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1015.6152	0.0000	stim_present_ccw	8	DNP	1	6	451	1	0	1	1	0.8002	0
+1016.3828	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1016.9316	0.0000	stim_absent	10	DNP	1	6	452	0	1	0	1	0.7666	0
+1017.6660	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1018.2148	0.0000	stim_absent	10	DNP	1	6	453	0	1	1	0	0.7999	0
+1018.9844	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1019.0176	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1019.9668	0.0000	stim_present_cw	9	DNP	1	6	454	1	1	1	1	0.7334	0
+1020.6680	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1021.2832	0.0000	stim_present_ccw	8	DNP	1	6	455	1	0	1	1	1.0002	0
+1022.2500	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1022.7988	0.0000	stim_absent	10	DNP	1	6	456	0	0	0	1	0.7669	0
+1023.5332	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1024.1152	0.0000	stim_absent	10	DNP	1	6	457	0	1	0	1	0.9999	0
+1025.0840	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1025.6328	0.0000	stim_absent	10	DNP	1	6	458	0	1	0	1	0.8000	0
+1026.4004	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1026.9648	0.0000	stim_present_ccw	8	DNP	1	6	459	1	0	0	0	1.1668	0
+1028.0996	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1028.6836	0.0000	stim_absent	10	DNP	1	6	460	0	1	0	1	1.0329	0
+1029.6836	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1030.2324	0.0000	stim_present_cw	9	DNP	1	6	461	1	1	1	1	0.7338	0
+1030.9336	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1031.4824	0.0000	stim_absent	10	DNP	1	6	462	0	1	1	0	0.7999	0
+1032.2500	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1032.2832	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1033.2324	0.0000	stim_present_ccw	8	DNP	1	6	463	1	0	0	0	0.8337	0
+1034.0332	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1034.6328	0.0000	stim_absent	10	DNP	1	6	464	0	1	0	1	0.8343	0
+1035.4336	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1035.9824	0.0000	stim_absent	10	DNP	1	6	465	0	0	0	1	0.8002	0
+1036.7500	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1037.2988	0.0000	stim_present_cw	9	DNP	1	6	466	1	1	1	1	0.8001	0
+1038.0664	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1038.6836	0.0000	stim_present_ccw	8	DNP	1	6	467	1	0	1	1	0.7992	0
+1039.4512	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1039.9980	0.0000	stim_present_cw	9	DNP	1	6	468	1	1	1	1	0.8665	0
+1040.8340	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1041.4492	0.0000	stim_present_ccw	8	DNP	1	6	469	1	0	0	0	0.7996	0
+1042.2168	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1042.8320	0.0000	stim_present_ccw	8	DNP	1	6	470	1	0	1	1	1.0003	0
+1043.8008	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1044.3496	0.0000	stim_absent	10	DNP	1	6	471	0	1	0	1	0.9332	0
+1045.2500	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1045.7988	0.0000	stim_present_ccw	8	DNP	1	6	472	1	0	1	1	0.9672	0
+1046.7344	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1047.3496	0.0000	stim_present_ccw	8	DNP	1	6	473	1	0	1	1	0.9002	0
+1048.2168	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1048.7656	0.0000	stim_absent	10	DNP	1	6	474	0	1	0	1	0.8335	0
+1049.5664	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1050.1152	0.0000	stim_present_ccw	8	DNP	1	6	475	1	0	1	1	0.7999	0
+1050.8848	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1051.4980	0.0000	stim_absent	10	DNP	1	6	476	0	1	0	1	0.8339	0
+1052.3008	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1052.8496	0.0000	stim_absent	10	DNP	1	6	477	0	1	0	1	0.9674	0
+1053.7832	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1054.3320	0.0000	stim_present_ccw	8	DNP	1	6	478	1	0	1	1	0.8666	0
+1055.1660	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1055.7480	0.0000	stim_present_cw	9	DNP	1	6	479	1	1	1	1	0.9335	0
+1056.6504	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1057.2324	0.0000	stim_absent	10	DNP	1	6	480	0	1	0	1	0.7336	0
+1057.9336	0.0000	S 17	17	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1058.4824	0.0000	stim_absent	10	DNP	1	6	481	0	1	1	0	1.0664	0
+1059.5176	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1059.5508	0.0000	S 32	32	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1060.4980	0.0000	stim_present_ccw	8	DNP	1	6	482	1	0	1	1	0.8669	0
+1061.3340	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1061.9492	0.0000	stim_present_cw	9	DNP	1	6	483	1	1	1	1	0.7333	0
+1062.6504	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1063.2324	0.0000	stim_present_cw	9	DNP	1	6	484	1	1	1	1	0.7337	0
+1063.9336	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1064.5488	0.0000	stim_present_cw	9	DNP	1	6	485	1	1	1	1	0.6335	0
+1065.1504	0.0000	S 19	19	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+1070.3691	0.0000	S 126	126	DNP	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
