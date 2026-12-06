@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "S.A. Nuiten": {},
+    "S. van Gaal": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21942/uva.31297489.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-026-09776-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001245",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001245",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21942/uva.31305955.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Raw data (behavioral, eye-tracking, and EEG).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "37.04 GB (506 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw behavioral, eye-tracking-derived, and 72-channel BioSemi EEG recordings from 28 healthy male volunteers in a within-subject, randomized, double-blind, placebo-controlled pharmacological crossover study. The study tested how catecholaminergic (atomoxetine) and cholinergic (donepezil) modulation affects perceptual sensitivity and strategic decision bias. Each participant completed three sessions with three tasks each: two Gabor detection tasks with conservative or liberal bias manipulations and a Gabor tilt-discrimination localizer.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 2 earlobe references, 4 EOG and 2 ECG channels). Participants completed three sessions separated by at least 7 days, each with placebo, atomoxetine 40 mg, or donepezil 5 mg. Visual Gabor-in-dynamic-noise yes/no detection tasks used aversive auditory punishment for false alarms or misses. Cardiovascular vitals and baseline pupil metrics were also collected. Recordings were converted from MNE FIFF to BrainVision format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "pharmacology"
+    },
+    {
+      "term": "atomoxetine"
+    },
+    {
+      "term": "donepezil"
+    },
+    {
+      "term": "decision bias"
+    },
+    {
+      "term": "arousal"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "perceptual decision-making"
+    }
+  ],
+  "source_hash": "f58301da450126654f50cd22e0e687fae58ba47bf528d0d72949b9b51a1e0a26"
+}
