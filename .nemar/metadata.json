@@ -1,10 +1,52 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
+  "description": "Continuous 72-channel BioSemi ActiveTwo EEG recorded from 28 healthy male volunteers in a within-subject, randomized, double-blind, placebo-controlled pharmacological crossover study. Participants received atomoxetine (catecholaminergic), donepezil (cholinergic), or placebo across three sessions while performing visual Gabor detection tasks with different punishment contingencies, plus a localizer task. The dataset includes trial-level behavioral events, session-level cardiovascular vitals, and baseline pupil summary metrics, and is used to study how neuromodulatory arousal shapes perceptual sensitivity and decision bias.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz (64 scalp electrodes, 2 earlobe references, 4 EOG channels, 2 ECG inputs) across 3 sessions separated by at least 7 days, with 3 tasks per session (conservative detection, liberal detection, localizer). Sessions followed a randomized, double-blind crossover design with atomoxetine 40 mg, donepezil 5 mg, or placebo. Cardiovascular vitals were taken at three timepoints and baseline bright/dark pupil metrics were collected before the tasks. Recordings were converted to BrainVision format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "S.A. Nuiten": {},
+    "S.A. Nuiten": {
+      "orcid": "0000-0002-9248-166X",
+      "affiliations": [
+        {
+          "name": "University of Amsterdam",
+          "identifier": "https://ror.org/04dkp9463",
+          "scheme": "ROR"
+        }
+      ]
+    },
     "S. van Gaal": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "pharmacology crossover"
+    },
+    {
+      "term": "atomoxetine"
+    },
+    {
+      "term": "donepezil"
+    },
+    {
+      "term": "decision bias"
+    },
+    {
+      "term": "arousal"
+    },
+    {
+      "term": "pupillometry"
+    },
+    {
+      "term": "Pupil",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011680"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.21942/uva.31297489.v1",
@@ -32,14 +74,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "37.04 GB (506 files)"
   ],
@@ -50,35 +89,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw behavioral, eye-tracking-derived, and 72-channel BioSemi EEG recordings from 28 healthy male volunteers in a within-subject, randomized, double-blind, placebo-controlled pharmacological crossover study. The study tested how catecholaminergic (atomoxetine) and cholinergic (donepezil) modulation affects perceptual sensitivity and strategic decision bias. Each participant completed three sessions with three tasks each: two Gabor detection tasks with conservative or liberal bias manipulations and a Gabor tilt-discrimination localizer.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 2 earlobe references, 4 EOG and 2 ECG channels). Participants completed three sessions separated by at least 7 days, each with placebo, atomoxetine 40 mg, or donepezil 5 mg. Visual Gabor-in-dynamic-noise yes/no detection tasks used aversive auditory punishment for false alarms or misses. Cardiovascular vitals and baseline pupil metrics were also collected. Recordings were converted from MNE FIFF to BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "pharmacology"
-    },
-    {
-      "term": "atomoxetine"
-    },
-    {
-      "term": "donepezil"
-    },
-    {
-      "term": "decision bias"
-    },
-    {
-      "term": "arousal"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "perceptual decision-making"
-    }
-  ],
-  "source_hash": "f58301da450126654f50cd22e0e687fae58ba47bf528d0d72949b9b51a1e0a26"
+  "source_hash": "0422af9cf8ffd4a7755bb1194add3e05de7c743a5432b280fcc9a8f27c6eb309"
 }
