@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Raw data (behavioral, eye-tracking, and EEG).`.
+Automated signal quality and feasibility summary for `Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

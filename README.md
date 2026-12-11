@@ -1,4 +1,12 @@
-# Raw data (behavioral, eye-tracking, and EEG).
+# Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries
+
+## Upstream Citation
+
+- **Upstream title**: Raw data (behavioral, eye-tracking, and EEG).
+- **Upstream creators**: S.A. Nuiten, S. van Gaal
+- **Pinned dataset release**: DOI `10.21942/uva.31297489.v1`, Version `1` (https://uvaauas.figshare.com/articles/dataset/Raw_data_behavioral_eye-tracking_and_EEG_/31297489/1)
+- **Primary publication**: Nuiten, S. A. et al. (2026). *Communications Biology*. https://doi.org/10.1038/s42003-026-09776-8
+- **BIDS conversion scope**: BrainVision `IEEE_FLOAT_32` conversion of the 252 continuous 512 Hz 72-channel BioSemi ActiveTwo EEG recordings (`28` participants x `3` sessions x `3` tasks, `74.93 h`), integrated trial-level behavioral events (`*_events.tsv`), and session-level pharmacology, cardiovascular vitals, and baseline bright/dark pupil summary metrics (`participants.tsv`, `*_sessions.tsv`); proprietary SR Research EyeLink raw eye-tracking binaries and standalone spreadsheets remain at `10.21942/uva.31297489.v1`.
 
 ## Overview
 

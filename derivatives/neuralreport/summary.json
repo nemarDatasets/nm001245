@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T10:26:45+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Raw data (behavioral, eye-tracking, and EEG).",
+  "dataset_title": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
