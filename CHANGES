@@ -1,4 +1,4 @@
-1.0.1 2026-12-11
+1.0.1	2026-12-15
   - Updated dataset_description.json Name, README heading, and NeuralReport summary title to accurately describe the BrainVision BioSemi EEG subset, integrated behavioral events, and baseline pupil summaries (resolving return UID=222509 while preserving full upstream title 'Raw data (behavioral, eye-tracking, and EEG).' and DOI 10.21942/uva.31297489.v1 Version 1 in SourceDatasets and README).
   - Added non-annex text/HTML .gitattributes and CC-BY-4.0 LICENSE with zero annex object changes.
 
