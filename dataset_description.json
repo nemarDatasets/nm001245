@@ -1,27 +1,27 @@
 {
-  "Name": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "License": "CC-BY-4.0",
-  "Version": "1.0.1",
-  "Authors": [
-    "S.A. Nuiten",
-    "S. van Gaal"
-  ],
-  "EthicsApprovals": [
-    "This study was approved by the Medical Ethical Committee of the Amsterdam University Medical Center and the local ethics committee of the University of Amsterdam. All ethical regulations relevant to human research participants were followed."
-  ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s42003-026-09776-8",
-    "https://doi.org/10.21942/uva.31305955.v1",
-    "https://uvaauas.figshare.com/articles/dataset/Raw_data_behavioral_eye-tracking_and_EEG_/31297489/1"
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.21942/uva.31297489.v1",
-      "URL": "https://uvaauas.figshare.com/articles/dataset/Raw_data_behavioral_eye-tracking_and_EEG_/31297489/1",
-      "Version": "1"
-    }
-  ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+    "Name": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "License": "CC-BY-4.0",
+    "Version": "1.0.2",
+    "Authors": [
+        "S.A. Nuiten",
+        "S. van Gaal"
+    ],
+    "EthicsApprovals": [
+        "This study was approved by the Medical Ethical Committee of the Amsterdam University Medical Center and the local ethics committee of the University of Amsterdam. All ethical regulations relevant to human research participants were followed."
+    ],
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1038/s42003-026-09776-8",
+        "https://doi.org/10.21942/uva.31305955.v1",
+        "https://uvaauas.figshare.com/articles/dataset/Raw_data_behavioral_eye-tracking_and_EEG_/31297489/1"
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.21942/uva.31297489.v1",
+            "URL": "https://uvaauas.figshare.com/articles/dataset/Raw_data_behavioral_eye-tracking_and_EEG_/31297489/1",
+            "Version": "1"
+        }
+    ],
+    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
