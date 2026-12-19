@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Pharmacological Crossover BioSemi EEG with Behavioral Events and Baseline Pupil Summaries",
-  "description": "Continuous 72-channel BioSemi ActiveTwo EEG from 28 healthy male volunteers in a randomized, double-blind, placebo-controlled pharmacological crossover study. Participants received atomoxetine (catecholaminergic), donepezil (cholinergic), or placebo across three sessions while performing visual Gabor detection and localizer tasks. The BIDS dataset includes trial-level behavioral events, session-level cardiovascular vitals, and baseline pupil summary metrics. It supports research on how arousal neuromodulation shapes perceptual sensitivity and decision bias.",
-  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 2 earlobe references, 4 EOG, 2 ECG channels) across 252 runs (28 participants x 3 sessions x 3 tasks). Sessions were separated by at least 7 days. Tasks were visual yes/no Gabor-in-dynamic-noise detection with aversive auditory punishment after false alarms (conservative) or misses (liberal), plus a Gabor tilt discrimination and noise localizer. Participants received placebo, atomoxetine 40 mg, or donepezil 5 mg. Cardiovascular vitals were taken at three timepoints per session, with pre-task baseline pupil metrics.",
+  "description": "Continuous 72-channel BioSemi ActiveTwo EEG recorded from 28 healthy male volunteers in a within-subject, randomized, double-blind, placebo-controlled pharmacological crossover study. The study tested the effects of atomoxetine (catecholaminergic) and donepezil (cholinergic) on perceptual sensitivity and strategic decision bias during visual detection tasks. The dataset includes trial-level behavioral events, session-level cardiovascular vitals, and baseline pupil summary metrics, organized in BIDS format.",
+  "methods_description": "EEG was recorded at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 2 earlobe references, 4 EOG and 2 ECG channels). Each participant completed three sessions, separated by at least 7 days, with placebo, atomoxetine 40 mg or donepezil 5 mg. Each session included three tasks: conservative and liberal Gabor-in-noise detection with auditory punishment, and a Gabor tilt discrimination localizer. Cardiovascular vitals were measured at three time points, and baseline bright/dark pupil metrics were taken before each task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,9 @@
       "term": "donepezil"
     },
     {
-      "term": "decision bias"
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
       "term": "arousal"
@@ -42,13 +44,7 @@
       "term": "pupillometry"
     },
     {
-      "term": "neuromodulation"
-    },
-    {
-      "term": "perceptual decision making"
-    },
-    {
-      "term": "cognitive neuroscience"
+      "term": "perceptual detection"
     }
   ],
   "related_identifiers": [
@@ -96,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a9feb68a7f2fd4bef7e5fa0c6030fce22026e345efb620b9df8315656f4b8074"
+  "source_hash": "da4147a46356d7fff9eb9af232470ed72d4bcf06be908ac20402088e6668b3e2"
 }
